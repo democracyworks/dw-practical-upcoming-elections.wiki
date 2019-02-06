@@ -34,9 +34,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
 1. 2019-02-15
     1. `ocd-division/country:us/state:nj/place:lindenwold`
     1. `ocd-division/country:us/state:nj/place:pennington`
-    1. `ocd-division/country:us/state:nj/place:westville`1. 2019-03-03
-    1. `ocd-division/country:us/state:ma/place:lexington`
-    1. `ocd-division/country:us/state:ma/place:orange`
+    1. `ocd-division/country:us/state:nj/place:westville`
 1. 2019-02-18
     1. `ocd-division/country:us/state:fl/place:golden_beach`
     1. `ocd-division/country:us/state:wi/place:barron`
@@ -59,11 +57,29 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:il/place:peoria`
     1. `ocd-division/country:us/state:il/place:waukegan`
     1. `ocd-division/country:us/state:ny/place:new_york`
+1. 2019-03-03
+    1. `ocd-division/country:us/state:ma/place:lexington`
+    1. `ocd-division/country:us/state:ma/place:orange`
+    1. `ocd-division/country:us/state:md/place:williamsport`
 1. 2019-03-04
     1. `ocd-division/country:us/state:ca/place:clovis`
+    1. `ocd-division/country:us/state:ca/place:glendora`
+    1. `ocd-division/country:us/state:ca/place:hidden_hills`
+    1. `ocd-division/country:us/state:ca/place:huntington_park`
+    1. `ocd-division/country:us/state:ca/place:manhattan_beach`
+    1. `ocd-division/country:us/state:ca/place:montebello`
+    1. `ocd-division/country:us/state:ca/place:palos_verdes_estates`
+    1. `ocd-division/country:us/state:ca/place:redondo_beach`
+    1. `ocd-division/country:us/state:ca/place:signal_hill`
+    1. `ocd-division/country:us/state:ca/place:west_hollywood`
     1. `ocd-division/country:us/state:co/place:aspen`
+    1. `ocd-division/country:us/state:fl/place:fort_myers_beach`
+    1. `ocd-division/country:us/state:fl/place:tampa`
+    1. `ocd-division/country:us/state:fl/place:welaka`
     1. `ocd-division/country:us/state:ma/place:wellesley`
     1. `ocd-division/country:us/state:ma/place:westborough`
+    1. `ocd-division/country:us/state:md/place:accident`
+    1. `ocd-division/country:us/state:md/place:charlestown`
     1. `ocd-division/country:us/state:mo/place:st_louis`
     1. `ocd-division/country:us/state:ok/place:jennings`
     1. `ocd-division/country:us/state:ok/place:pryor_creek`
@@ -209,10 +225,59 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:vt/place:winooski`
     1. `ocd-division/country:us/state:vt/place:woodford`
     1. `ocd-division/country:us/state:vt/place:worcester`
+    1. `ocd-division/country:us/state:wv/place:belington`
 1. 2019-03-08
     1. `ocd-division/country:us/state:ma/place:bedford`
 1. 2019-03-11
+    1. `ocd-division/country:us/state:az/place:goodyear`
+    1. `ocd-division/country:us/state:az/place:phoenix`
+    1. `ocd-division/country:us/state:fl/place:belle_isle`
+    1. `ocd-division/country:us/state:fl/place:belleair_beach`
+    1. `ocd-division/country:us/state:fl/place:boynton_beach`
+    1. `ocd-division/country:us/state:fl/place:cinco_bayou`
+    1. `ocd-division/country:us/state:fl/place:coral_springs`
+    1. `ocd-division/country:us/state:fl/place:crestview`
+    1. `ocd-division/country:us/state:fl/place:deerfield_beach`
+    1. `ocd-division/country:us/state:fl/place:destin`
+    1. `ocd-division/country:us/state:fl/place:edgewood`
+    1. `ocd-division/country:us/state:fl/place:fort_lauderdale`
+    1. `ocd-division/country:us/state:fl/place:fort_walton_beach`
+    1. `ocd-division/country:us/state:fl/place:gulfport`
+    1. `ocd-division/country:us/state:fl/place:highland_beach`
+    1. `ocd-division/country:us/state:fl/place:hollywood`
+    1. `ocd-division/country:us/state:fl/place:indian_rocks_beach`
+    1. `ocd-division/country:us/state:fl/place:inglis`
+    1. `ocd-division/country:us/state:fl/place:juno_beach`
+    1. `ocd-division/country:us/state:fl/place:jupiter`
+    1. `ocd-division/country:us/state:fl/place:lake_park`
+    1. `ocd-division/country:us/state:fl/place:lake_worth`
+    1. `ocd-division/country:us/state:fl/place:laurel_hill`
+    1. `ocd-division/country:us/state:fl/place:longboat_key`
+    1. `ocd-division/country:us/state:fl/place:loxahatchee_groves`
+    1. `ocd-division/country:us/state:fl/place:madeira_beach`
+    1. `ocd-division/country:us/state:fl/place:maitland`
+    1. `ocd-division/country:us/state:fl/place:miramar`
+    1. `ocd-division/country:us/state:fl/place:ocean_ridge`
+    1. `ocd-division/country:us/state:fl/place:ocoee`
+    1. `ocd-division/country:us/state:fl/place:oldsmar`
+    1. `ocd-division/country:us/state:fl/place:pahokee`
+    1. `ocd-division/country:us/state:fl/place:palm_beach`
+    1. `ocd-division/country:us/state:fl/place:palm_beach_gardens`
+    1. `ocd-division/country:us/state:fl/place:palm_springs`
+    1. `ocd-division/country:us/state:fl/place:pembroke_park`
+    1. `ocd-division/country:us/state:fl/place:riviera_beach`
+    1. `ocd-division/country:us/state:fl/place:shalimar`
+    1. `ocd-division/country:us/state:fl/place:south_palm_beach`
+    1. `ocd-division/country:us/state:fl/place:tarpon_springs`
+    1. `ocd-division/country:us/state:fl/place:tequesta`
+    1. `ocd-division/country:us/state:fl/place:west_palm_beach`
+    1. `ocd-division/country:us/state:fl/place:windermere`
+    1. `ocd-division/country:us/state:fl/place:winter_park`
+    1. `ocd-division/country:us/state:md/place:millington`
     1. `ocd-division/country:us/state:mn/place:albert_lea`
+1. 2019-03-18
+    1. `ocd-division/country:us/state:fl/place:gainesville`
+    1. `ocd-division/country:us/state:md/place:forest_heights`
 1. 2019-03-22
     1. `ocd-division/country:us/state:ma/place:duxbury`
 1. 2019-03-24
@@ -221,6 +286,9 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:ma/place:medfield`
     1. `ocd-division/country:us/state:ma/place:sudbury`
 1. 2019-03-25
+    1. `ocd-division/country:us/state:fl/place:bonifay`
+    1. `ocd-division/country:us/state:fl/place:pinecrest`
+    1. `ocd-division/country:us/state:ks/place:pretty_prairie`
     1. `ocd-division/country:us/state:ma/place:acton`
     1. `ocd-division/country:us/state:ma/place:andover`
     1. `ocd-division/country:us/state:ma/place:concord`

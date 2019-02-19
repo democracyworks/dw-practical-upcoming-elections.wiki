@@ -1,52 +1,7 @@
 The following OCD-IDs will return an upcoming election until the dates they are listed under...
 
-1. 2019-02-11
-    1. `ocd-division/country:us/state:ne/place:st_edward`
-    1. `ocd-division/country:us/state:ne/place:wauneta`
-    1. `ocd-division/country:us/state:ok/place:ada`
-    1. `ocd-division/country:us/state:ok/place:altus`
-    1. `ocd-division/country:us/state:ok/place:bethany`
-    1. `ocd-division/country:us/state:ok/place:bixby`
-    1. `ocd-division/country:us/state:ok/place:bristow`
-    1. `ocd-division/country:us/state:ok/place:chandler`
-    1. `ocd-division/country:us/state:ok/place:edmond`
-    1. `ocd-division/country:us/state:ok/place:elk_city`
-    1. `ocd-division/country:us/state:ok/place:enid`
-    1. `ocd-division/country:us/state:ok/place:konawa`
-    1. `ocd-division/country:us/state:ok/place:nichols_hills`
-    1. `ocd-division/country:us/state:ok/place:nicoma_park`
-    1. `ocd-division/country:us/state:ok/place:norman`
-    1. `ocd-division/country:us/state:ok/place:okmulgee`
-    1. `ocd-division/country:us/state:ok/place:pawhuska`
-    1. `ocd-division/country:us/state:ok/place:ponca_city`
-    1. `ocd-division/country:us/state:ok/place:pryor_creek`
-    1. `ocd-division/country:us/state:ok/place:seminole`
-    1. `ocd-division/country:us/state:ok/place:tahlequah`
-    1. `ocd-division/country:us/state:ok/place:yukon`
-    1. `ocd-division/country:us/state:sc/place:denmark`
-    1. `ocd-division/country:us/state:sc/place:north_augusta`
-    1. `ocd-division/country:us/state:sc/place:west_union`
-    1. `ocd-division/country:us/state:wa/place:aberdeen`
-    1. `ocd-division/country:us/state:wa/place:asotin`
-    1. `ocd-division/country:us/state:wa/place:colton`
-    1. `ocd-division/country:us/state:wa/place:port_townsend`
-    1. `ocd-division/country:us/state:wa/place:spokane`
-1. 2019-02-15
-    1. `ocd-division/country:us/state:nj/place:lindenwold`
-    1. `ocd-division/country:us/state:nj/place:pennington`
-    1. `ocd-division/country:us/state:nj/place:westville`
-1. 2019-02-18
-    1. `ocd-division/country:us/state:fl/place:golden_beach`
-    1. `ocd-division/country:us/state:wi/place:barron`
-    1. `ocd-division/country:us/state:wi/place:bloomfield`
-    1. `ocd-division/country:us/state:wi/place:brooklyn`
-    1. `ocd-division/country:us/state:wi/place:green_bay`
-    1. `ocd-division/country:us/state:wi/place:madison`
-    1. `ocd-division/country:us/state:wi/place:mequon`
-    1. `ocd-division/country:us/state:wi/place:owen`
-    1. `ocd-division/country:us/state:wi/place:park_falls`
-    1. `ocd-division/country:us/state:wi/place:watertown`
 1. 2019-02-20
+    1. `ocd-division/country:us/state:tn/place:rossville`
     1. `ocd-division/country:us/state:tn/place:rossville`
 1. 2019-02-25
     1. `ocd-division/country:us/state:fl/place:vero_beach`
@@ -60,6 +15,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
 1. 2019-03-03
     1. `ocd-division/country:us/state:ma/place:lexington`
     1. `ocd-division/country:us/state:ma/place:orange`
+    1. `ocd-division/country:us/state:ma/place:petersham`
     1. `ocd-division/country:us/state:md/place:williamsport`
 1. 2019-03-04
     1. `ocd-division/country:us/state:ca/place:clovis`
@@ -81,6 +37,8 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:md/place:accident`
     1. `ocd-division/country:us/state:md/place:charlestown`
     1. `ocd-division/country:us/state:mo/place:st_louis`
+    1. `ocd-division/country:us/state:nh/place:concord`
+    1. `ocd-division/country:us/state:nh/place:nashua`
     1. `ocd-division/country:us/state:ok/place:jennings`
     1. `ocd-division/country:us/state:ok/place:pryor_creek`
     1. `ocd-division/country:us/state:sc/place:clinton`
@@ -226,6 +184,8 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:vt/place:woodford`
     1. `ocd-division/country:us/state:vt/place:worcester`
     1. `ocd-division/country:us/state:wv/place:belington`
+1. 2019-03-06
+    1. `ocd-division/country:us/state:tn/place:oakland`
 1. 2019-03-08
     1. `ocd-division/country:us/state:ma/place:bedford`
 1. 2019-03-11
@@ -237,7 +197,6 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:fl/place:cinco_bayou`
     1. `ocd-division/country:us/state:fl/place:coral_springs`
     1. `ocd-division/country:us/state:fl/place:crestview`
-    1. `ocd-division/country:us/state:fl/place:deerfield_beach`
     1. `ocd-division/country:us/state:fl/place:destin`
     1. `ocd-division/country:us/state:fl/place:edgewood`
     1. `ocd-division/country:us/state:fl/place:fort_lauderdale`
@@ -273,11 +232,151 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:fl/place:west_palm_beach`
     1. `ocd-division/country:us/state:fl/place:windermere`
     1. `ocd-division/country:us/state:fl/place:winter_park`
+    1. `ocd-division/country:us/state:id/place:dalton_gardens`
+    1. `ocd-division/country:us/state:id/place:elk_river`
     1. `ocd-division/country:us/state:md/place:millington`
     1. `ocd-division/country:us/state:mn/place:albert_lea`
+    1. `ocd-division/country:us/state:nh/place:acworth`
+    1. `ocd-division/country:us/state:nh/place:alexandria`
+    1. `ocd-division/country:us/state:nh/place:allenstown`
+    1. `ocd-division/country:us/state:nh/place:alstead`
+    1. `ocd-division/country:us/state:nh/place:alton`
+    1. `ocd-division/country:us/state:nh/place:amherst`
+    1. `ocd-division/country:us/state:nh/place:antrim`
+    1. `ocd-division/country:us/state:nh/place:auburn`
+    1. `ocd-division/country:us/state:nh/place:barnstead`
+    1. `ocd-division/country:us/state:nh/place:bedford`
+    1. `ocd-division/country:us/state:nh/place:belmont`
+    1. `ocd-division/country:us/state:nh/place:bennington`
+    1. `ocd-division/country:us/state:nh/place:bethlehem`
+    1. `ocd-division/country:us/state:nh/place:boscawen`
+    1. `ocd-division/country:us/state:nh/place:bow`
+    1. `ocd-division/country:us/state:nh/place:bradford`
+    1. `ocd-division/country:us/state:nh/place:brentwood`
+    1. `ocd-division/country:us/state:nh/place:bridgewater`
+    1. `ocd-division/country:us/state:nh/place:bristol`
+    1. `ocd-division/country:us/state:nh/place:brookfield`
+    1. `ocd-division/country:us/state:nh/place:brookline`
+    1. `ocd-division/country:us/state:nh/place:campton`
+    1. `ocd-division/country:us/state:nh/place:canaan`
+    1. `ocd-division/country:us/state:nh/place:candia`
+    1. `ocd-division/country:us/state:nh/place:canterbury`
+    1. `ocd-division/country:us/state:nh/place:carroll`
+    1. `ocd-division/country:us/state:nh/place:center_harbor`
+    1. `ocd-division/country:us/state:nh/place:charlestown`
+    1. `ocd-division/country:us/state:nh/place:clarksville`
+    1. `ocd-division/country:us/state:nh/place:croydon`
+    1. `ocd-division/country:us/state:nh/place:dalton`
+    1. `ocd-division/country:us/state:nh/place:danbury`
+    1. `ocd-division/country:us/state:nh/place:danville`
+    1. `ocd-division/country:us/state:nh/place:deerfield`
+    1. `ocd-division/country:us/state:nh/place:deering`
+    1. `ocd-division/country:us/state:nh/place:derry`
+    1. `ocd-division/country:us/state:nh/place:dixville`
+    1. `ocd-division/country:us/state:nh/place:dorchester`
+    1. `ocd-division/country:us/state:nh/place:dublin`
+    1. `ocd-division/country:us/state:nh/place:dummer`
+    1. `ocd-division/country:us/state:nh/place:durham`
+    1. `ocd-division/country:us/state:nh/place:east_kingston`
+    1. `ocd-division/country:us/state:nh/place:eaton`
+    1. `ocd-division/country:us/state:nh/place:effingham`
+    1. `ocd-division/country:us/state:nh/place:enfield`
+    1. `ocd-division/country:us/state:nh/place:epping`
+    1. `ocd-division/country:us/state:nh/place:epsom`
+    1. `ocd-division/country:us/state:nh/place:errol`
+    1. `ocd-division/country:us/state:nh/place:exeter`
+    1. `ocd-division/country:us/state:nh/place:farmington`
+    1. `ocd-division/country:us/state:nh/place:francestown`
+    1. `ocd-division/country:us/state:nh/place:freedom`
+    1. `ocd-division/country:us/state:nh/place:gilford`
+    1. `ocd-division/country:us/state:nh/place:gilmanton`
+    1. `ocd-division/country:us/state:nh/place:gilsum`
+    1. `ocd-division/country:us/state:nh/place:goffstown`
+    1. `ocd-division/country:us/state:nh/place:gorham`
+    1. `ocd-division/country:us/state:nh/place:goshen`
+    1. `ocd-division/country:us/state:nh/place:grafton`
+    1. `ocd-division/country:us/state:nh/place:greenfield`
+    1. `ocd-division/country:us/state:nh/place:greenland`
+    1. `ocd-division/country:us/state:nh/place:groton`
+    1. `ocd-division/country:us/state:nh/place:hampton`
+    1. `ocd-division/country:us/state:nh/place:hampton_falls`
+    1. `ocd-division/country:us/state:nh/place:henniker`
+    1. `ocd-division/country:us/state:nh/place:hill`
+    1. `ocd-division/country:us/state:nh/place:hillsborough`
+    1. `ocd-division/country:us/state:nh/place:hinsdale`
+    1. `ocd-division/country:us/state:nh/place:holderness`
+    1. `ocd-division/country:us/state:nh/place:hollis`
+    1. `ocd-division/country:us/state:nh/place:hooksett`
+    1. `ocd-division/country:us/state:nh/place:hopkinton`
+    1. `ocd-division/country:us/state:nh/place:hudson`
+    1. `ocd-division/country:us/state:nh/place:jaffrey`
+    1. `ocd-division/country:us/state:nh/place:kensington`
+    1. `ocd-division/country:us/state:nh/place:kingston`
+    1. `ocd-division/country:us/state:nh/place:lancaster`
+    1. `ocd-division/country:us/state:nh/place:lebanon`
+    1. `ocd-division/country:us/state:nh/place:lee`
+    1. `ocd-division/country:us/state:nh/place:lincoln`
+    1. `ocd-division/country:us/state:nh/place:litchfield`
+    1. `ocd-division/country:us/state:nh/place:londonderry`
+    1. `ocd-division/country:us/state:nh/place:loudon`
+    1. `ocd-division/country:us/state:nh/place:lyman`
+    1. `ocd-division/country:us/state:nh/place:madison`
+    1. `ocd-division/country:us/state:nh/place:mason`
+    1. `ocd-division/country:us/state:nh/place:milford`
+    1. `ocd-division/country:us/state:nh/place:milton`
+    1. `ocd-division/country:us/state:nh/place:mont_vernon`
+    1. `ocd-division/country:us/state:nh/place:moultonborough`
+    1. `ocd-division/country:us/state:nh/place:new_boston`
+    1. `ocd-division/country:us/state:nh/place:new_durham`
+    1. `ocd-division/country:us/state:nh/place:new_hampton`
+    1. `ocd-division/country:us/state:nh/place:north_hampton`
+    1. `ocd-division/country:us/state:nh/place:northfield`
+    1. `ocd-division/country:us/state:nh/place:northumberland`
+    1. `ocd-division/country:us/state:nh/place:northwood`
+    1. `ocd-division/country:us/state:nh/place:ossipee`
+    1. `ocd-division/country:us/state:nh/place:pelham`
+    1. `ocd-division/country:us/state:nh/place:pittsfield`
+    1. `ocd-division/country:us/state:nh/place:plaistow`
+    1. `ocd-division/country:us/state:nh/place:plymouth`
+    1. `ocd-division/country:us/state:nh/place:raymond`
+    1. `ocd-division/country:us/state:nh/place:richmond`
+    1. `ocd-division/country:us/state:nh/place:rindge`
+    1. `ocd-division/country:us/state:nh/place:roxbury`
+    1. `ocd-division/country:us/state:nh/place:rumney`
+    1. `ocd-division/country:us/state:nh/place:rye`
+    1. `ocd-division/country:us/state:nh/place:salem`
+    1. `ocd-division/country:us/state:nh/place:salisbury`
+    1. `ocd-division/country:us/state:nh/place:sanbornton`
+    1. `ocd-division/country:us/state:nh/place:sandown`
+    1. `ocd-division/country:us/state:nh/place:sandwich`
+    1. `ocd-division/country:us/state:nh/place:seabrook`
+    1. `ocd-division/country:us/state:nh/place:shelburne`
+    1. `ocd-division/country:us/state:nh/place:stewartstown`
+    1. `ocd-division/country:us/state:nh/place:strafford`
+    1. `ocd-division/country:us/state:nh/place:stratham`
+    1. `ocd-division/country:us/state:nh/place:sutton`
+    1. `ocd-division/country:us/state:nh/place:tamworth`
+    1. `ocd-division/country:us/state:nh/place:temple`
+    1. `ocd-division/country:us/state:nh/place:thornton`
+    1. `ocd-division/country:us/state:nh/place:tilton`
+    1. `ocd-division/country:us/state:nh/place:troy`
+    1. `ocd-division/country:us/state:nh/place:tuftonboro`
+    1. `ocd-division/country:us/state:nh/place:unity`
+    1. `ocd-division/country:us/state:nh/place:warren`
+    1. `ocd-division/country:us/state:nh/place:waterville_valley`
+    1. `ocd-division/country:us/state:nh/place:webster`
+    1. `ocd-division/country:us/state:nh/place:wentworth`
+    1. `ocd-division/country:us/state:nh/place:whitefield`
+    1. `ocd-division/country:us/state:nh/place:wilton`
+    1. `ocd-division/country:us/state:nh/place:windham`
+    1. `ocd-division/country:us/state:nh/place:wolfeboro`
+    1. `ocd-division/country:us/state:nh/place:woodstock`
+    1. `ocd-division/country:us/state:or/place:corvallis`
+    1. `ocd-division/country:us/state:or/place:port_orford`
+1. 2019-03-12
+    1. `ocd-division/country:us/state:md/place:forest_heights`
 1. 2019-03-18
     1. `ocd-division/country:us/state:fl/place:gainesville`
-    1. `ocd-division/country:us/state:md/place:forest_heights`
 1. 2019-03-22
     1. `ocd-division/country:us/state:ma/place:duxbury`
 1. 2019-03-24
@@ -295,5 +394,93 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:ma/place:natick`
     1. `ocd-division/country:us/state:ma/place:north_andover`
     1. `ocd-division/country:us/state:ma/place:winchester`
+1. 2019-03-31
+    1. `ocd-division/country:us/state:ma/place:acushnet`
+    1. `ocd-division/country:us/state:ma/place:athol`
+    1. `ocd-division/country:us/state:ma/place:barre`
+    1. `ocd-division/country:us/state:ma/place:blackstone`
+    1. `ocd-division/country:us/state:ma/place:fairhaven`
+    1. `ocd-division/country:us/state:ma/place:freetown`
+    1. `ocd-division/country:us/state:ma/place:lakeville`
+    1. `ocd-division/country:us/state:ma/place:millville`
+    1. `ocd-division/country:us/state:ma/place:nantucket`
+    1. `ocd-division/country:us/state:ma/place:norwood`
+    1. `ocd-division/country:us/state:ma/place:plainville`
+    1. `ocd-division/country:us/state:ma/place:rehoboth`
+    1. `ocd-division/country:us/state:ma/place:royalston`
+    1. `ocd-division/country:us/state:ma/place:seekonk`
+1. 2019-04-01
+    1. `ocd-division/country:us/state:ma/place:belmont`
+    1. `ocd-division/country:us/state:ma/place:canton`
+    1. `ocd-division/country:us/state:ma/place:chelmsford`
+    1. `ocd-division/country:us/state:ma/place:dartmouth`
+    1. `ocd-division/country:us/state:ma/place:melrose`
+    1. `ocd-division/country:us/state:ma/place:milford`
+    1. `ocd-division/country:us/state:ma/place:north_attleborough`
+    1. `ocd-division/country:us/state:ma/place:reading`
+    1. `ocd-division/country:us/state:ma/place:stoneham`
+    1. `ocd-division/country:us/state:ma/place:wareham`
+1. 2019-04-05
+    1. `ocd-division/country:us/state:ma/place:arlington`
+    1. `ocd-division/country:us/state:ma/place:billerica`
+    1. `ocd-division/country:us/state:ma/place:burlington`
+    1. `ocd-division/country:us/state:ma/place:dighton`
+    1. `ocd-division/country:us/state:ma/place:east_bridgewater`
+    1. `ocd-division/country:us/state:ma/place:hamilton`
+    1. `ocd-division/country:us/state:ma/place:holbrook`
+    1. `ocd-division/country:us/state:ma/place:middleborough`
+    1. `ocd-division/country:us/state:ma/place:tewksbury`
+1. 2019-04-07
+    1. `ocd-division/country:us/state:ma/place:hardwick`
+    1. `ocd-division/country:us/state:ma/place:somerset`
+    1. `ocd-division/country:us/state:ma/place:sturbridge`
+    1. `ocd-division/country:us/state:ma/place:swansea`
+    1. `ocd-division/country:us/state:ma/place:ware`
+1. 2019-04-08
+    1. `ocd-division/country:us/state:ma/place:avon`
+    1. `ocd-division/country:us/state:ma/place:hadley`
+    1. `ocd-division/country:us/state:ma/place:lynnfield`
+    1. `ocd-division/country:us/state:ma/place:needham`
+    1. `ocd-division/country:us/state:ma/place:south_hadley`
+    1. `ocd-division/country:us/state:ma/place:stoughton`
+    1. `ocd-division/country:us/state:ma/place:westport`
+    1. `ocd-division/country:us/state:nh/place:conway`
+1. 2019-04-09
+    1. `ocd-division/country:us/state:ma/place:rochester`
+1. 2019-04-10
+    1. `ocd-division/country:us/state:ma/place:edgartown`
+    1. `ocd-division/country:us/state:ma/place:oak_bluffs`
+    1. `ocd-division/country:us/state:ma/place:wenham`
+    1. `ocd-division/country:us/state:ma/place:west_tisbury`
+1. 2019-04-12
+    1. `ocd-division/country:us/state:ma/place:dedham`
+    1. `ocd-division/country:us/state:ma/place:west_bridgewater`
+1. 2019-04-21
+    1. `ocd-division/country:us/state:ma/place:ashby`
+    1. `ocd-division/country:us/state:ma/place:ayer`
+    1. `ocd-division/country:us/state:ma/place:pepperell`
+    1. `ocd-division/country:us/state:ma/place:townsend`
 1. 2019-04-22
+    1. `ocd-division/country:us/state:ma/place:easton`
+    1. `ocd-division/country:us/state:ma/place:norton`
+    1. `ocd-division/country:us/state:ma/place:tisbury`
+    1. `ocd-division/country:us/state:ma/place:wakefield`
     1. `ocd-division/country:us/state:ma/place:wayland`
+1. 2019-04-26
+    1. `ocd-division/country:us/state:ma/place:abington`
+    1. `ocd-division/country:us/state:ma/place:bridgewater`
+    1. `ocd-division/country:us/state:ma/place:carver`
+    1. `ocd-division/country:us/state:ma/place:hingham`
+    1. `ocd-division/country:us/state:ma/place:kingston`
+    1. `ocd-division/country:us/state:ma/place:nahant`
+    1. `ocd-division/country:us/state:ma/place:raynham`
+    1. `ocd-division/country:us/state:ma/place:wilmington`
+1. 2019-04-28
+    1. `ocd-division/country:us/state:ma/place:wellfleet`
+1. 2019-04-29
+    1. `ocd-division/country:us/state:ma/place:ashburnham`
+    1. `ocd-division/country:us/state:ma/place:millbury`
+    1. `ocd-division/country:us/state:ma/place:milton`
+    1. `ocd-division/country:us/state:ma/place:swampscott`
+    1. `ocd-division/country:us/state:ma/place:westminster`
+    1. `ocd-division/country:us/state:ma/place:westwood`

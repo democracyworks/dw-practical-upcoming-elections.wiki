@@ -1,17 +1,5 @@
 The following OCD-IDs will return an upcoming election until the dates they are listed under...
 
-1. 2019-02-20
-    1. `ocd-division/country:us/state:tn/place:rossville`
-    1. `ocd-division/country:us/state:tn/place:rossville`
-1. 2019-02-25
-    1. `ocd-division/country:us/state:fl/place:vero_beach`
-    1. `ocd-division/country:us/state:fl/place:yankeetown`
-    1. `ocd-division/country:us/state:il/place:chicago`
-    1. `ocd-division/country:us/state:il/place:cicero`
-    1. `ocd-division/country:us/state:il/place:kewanee`
-    1. `ocd-division/country:us/state:il/place:peoria`
-    1. `ocd-division/country:us/state:il/place:waukegan`
-    1. `ocd-division/country:us/state:ny/place:new_york`
 1. 2019-03-03
     1. `ocd-division/country:us/state:ma/place:lexington`
     1. `ocd-division/country:us/state:ma/place:orange`

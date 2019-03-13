@@ -1,7 +1,5 @@
 The following OCD-IDs will return an upcoming election until the dates they are listed under...
 
-1. 2019-03-12
-    1. `ocd-division/country:us/state:md/place:forest_heights`
 1. 2019-03-15
     1. `ocd-division/country:us/state:wv/place:ceredo`
 1. 2019-03-18

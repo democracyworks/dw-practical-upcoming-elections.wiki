@@ -1,603 +1,5 @@
 The following OCD-IDs will return an upcoming election until the dates they are listed under...
 
-1. 2019-03-29
-    1. `ocd-division/country:us/state:la/place:covington`
-    1. `ocd-division/country:us/state:la/place:creola`
-    1. `ocd-division/country:us/state:la/place:gretna`
-    1. `ocd-division/country:us/state:la/place:jeanerette`
-    1. `ocd-division/country:us/state:la/place:kinder`
-    1. `ocd-division/country:us/state:la/place:pine_prairie`
-    1. `ocd-division/country:us/state:la/place:sarepta`
-    1. `ocd-division/country:us/state:la/place:scott`
-    1. `ocd-division/country:us/state:la/place:st_gabriel`
-    1. `ocd-division/country:us/state:la/place:sun`
-    1. `ocd-division/country:us/state:la/place:zwolle`
-1. 2019-03-31
-    1. `ocd-division/country:us/state:ma/place:acushnet`
-    1. `ocd-division/country:us/state:ma/place:athol`
-    1. `ocd-division/country:us/state:ma/place:barre`
-    1. `ocd-division/country:us/state:ma/place:blackstone`
-    1. `ocd-division/country:us/state:ma/place:fairhaven`
-    1. `ocd-division/country:us/state:ma/place:freetown`
-    1. `ocd-division/country:us/state:ma/place:lakeville`
-    1. `ocd-division/country:us/state:ma/place:millville`
-    1. `ocd-division/country:us/state:ma/place:nantucket`
-    1. `ocd-division/country:us/state:ma/place:norwood`
-    1. `ocd-division/country:us/state:ma/place:plainville`
-    1. `ocd-division/country:us/state:ma/place:rehoboth`
-    1. `ocd-division/country:us/state:ma/place:royalston`
-    1. `ocd-division/country:us/state:ma/place:seekonk`
-1. 2019-04-01
-    1. `ocd-division/country:us/state:fl/place:bartow`
-    1. `ocd-division/country:us/state:fl/place:davenport`
-    1. `ocd-division/country:us/state:fl/place:edgewater`
-    1. `ocd-division/country:us/state:fl/place:el_portal`
-    1. `ocd-division/country:us/state:fl/place:fort_meade`
-    1. `ocd-division/country:us/state:fl/place:frostproof`
-    1. `ocd-division/country:us/state:fl/place:haines_city`
-    1. `ocd-division/country:us/state:fl/place:lake_alfred`
-    1. `ocd-division/country:us/state:fl/place:lake_wales`
-    1. `ocd-division/country:us/state:fl/place:polk_city`
-    1. `ocd-division/country:us/state:il`
-    1. `ocd-division/country:us/state:ma/place:belmont`
-    1. `ocd-division/country:us/state:ma/place:canton`
-    1. `ocd-division/country:us/state:ma/place:chelmsford`
-    1. `ocd-division/country:us/state:ma/place:dartmouth`
-    1. `ocd-division/country:us/state:ma/place:melrose`
-    1. `ocd-division/country:us/state:ma/place:milford`
-    1. `ocd-division/country:us/state:ma/place:north_attleborough`
-    1. `ocd-division/country:us/state:ma/place:reading`
-    1. `ocd-division/country:us/state:ma/place:stoneham`
-    1. `ocd-division/country:us/state:ma/place:wareham`
-    1. `ocd-division/country:us/state:mo/place:adrian`
-    1. `ocd-division/country:us/state:mo/place:advance`
-    1. `ocd-division/country:us/state:mo/place:allenville`
-    1. `ocd-division/country:us/state:mo/place:alma`
-    1. `ocd-division/country:us/state:mo/place:altamont`
-    1. `ocd-division/country:us/state:mo/place:alton`
-    1. `ocd-division/country:us/state:mo/place:amoret`
-    1. `ocd-division/country:us/state:mo/place:anderson`
-    1. `ocd-division/country:us/state:mo/place:annapolis`
-    1. `ocd-division/country:us/state:mo/place:arbela`
-    1. `ocd-division/country:us/state:mo/place:arbyrd`
-    1. `ocd-division/country:us/state:mo/place:arcadia`
-    1. `ocd-division/country:us/state:mo/place:armstrong`
-    1. `ocd-division/country:us/state:mo/place:arrow_rock`
-    1. `ocd-division/country:us/state:mo/place:ash_grove`
-    1. `ocd-division/country:us/state:mo/place:ashland`
-    1. `ocd-division/country:us/state:mo/place:augusta`
-    1. `ocd-division/country:us/state:mo/place:aullville`
-    1. `ocd-division/country:us/state:mo/place:auxvasse`
-    1. `ocd-division/country:us/state:mo/place:ava`
-    1. `ocd-division/country:us/state:mo/place:avondale`
-    1. `ocd-division/country:us/state:mo/place:baker`
-    1. `ocd-division/country:us/state:mo/place:barnard`
-    1. `ocd-division/country:us/state:mo/place:barnett`
-    1. `ocd-division/country:us/state:mo/place:bates_city`
-    1. `ocd-division/country:us/state:mo/place:battlefield`
-    1. `ocd-division/country:us/state:mo/place:bell_city`
-    1. `ocd-division/country:us/state:mo/place:benton`
-    1. `ocd-division/country:us/state:mo/place:berger`
-    1. `ocd-division/country:us/state:mo/place:bernie`
-    1. `ocd-division/country:us/state:mo/place:bertrand`
-    1. `ocd-division/country:us/state:mo/place:bethany`
-    1. `ocd-division/country:us/state:mo/place:bethel`
-    1. `ocd-division/country:us/state:mo/place:bigelow`
-    1. `ocd-division/country:us/state:mo/place:billings`
-    1. `ocd-division/country:us/state:mo/place:birmingham`
-    1. `ocd-division/country:us/state:mo/place:bismarck`
-    1. `ocd-division/country:us/state:mo/place:blackburn`
-    1. `ocd-division/country:us/state:mo/place:blackwater`
-    1. `ocd-division/country:us/state:mo/place:blodgett`
-    1. `ocd-division/country:us/state:mo/place:bloomfield`
-    1. `ocd-division/country:us/state:mo/place:blue_springs`
-    1. `ocd-division/country:us/state:mo/place:blythedale`
-    1. `ocd-division/country:us/state:mo/place:bolivar`
-    1. `ocd-division/country:us/state:mo/place:boonville`
-    1. `ocd-division/country:us/state:mo/place:bourbon`
-    1. `ocd-division/country:us/state:mo/place:brandsville`
-    1. `ocd-division/country:us/state:mo/place:bronaugh`
-    1. `ocd-division/country:us/state:mo/place:brumley`
-    1. `ocd-division/country:us/state:mo/place:bunceton`
-    1. `ocd-division/country:us/state:mo/place:bunker`
-    1. `ocd-division/country:us/state:mo/place:burlington_junction`
-    1. `ocd-division/country:us/state:mo/place:butler`
-    1. `ocd-division/country:us/state:mo/place:cabool`
-    1. `ocd-division/country:us/state:mo/place:camden`
-    1. `ocd-division/country:us/state:mo/place:camdenton`
-    1. `ocd-division/country:us/state:mo/place:campbell`
-    1. `ocd-division/country:us/state:mo/place:cardwell`
-    1. `ocd-division/country:us/state:mo/place:carrollton`
-    1. `ocd-division/country:us/state:mo/place:caruthersville`
-    1. `ocd-division/country:us/state:mo/place:cassville`
-    1. `ocd-division/country:us/state:mo/place:centralia`
-    1. `ocd-division/country:us/state:mo/place:chaffee`
-    1. `ocd-division/country:us/state:mo/place:chamois`
-    1. `ocd-division/country:us/state:mo/place:charleston`
-    1. `ocd-division/country:us/state:mo/place:clarence`
-    1. `ocd-division/country:us/state:mo/place:clarkton`
-    1. `ocd-division/country:us/state:mo/place:claycomo`
-    1. `ocd-division/country:us/state:mo/place:clearmont`
-    1. `ocd-division/country:us/state:mo/place:clever`
-    1. `ocd-division/country:us/state:mo/place:coffey`
-    1. `ocd-division/country:us/state:mo/place:cole_camp`
-    1. `ocd-division/country:us/state:mo/place:columbia`
-    1. `ocd-division/country:us/state:mo/place:concordia`
-    1. `ocd-division/country:us/state:mo/place:conway`
-    1. `ocd-division/country:us/state:mo/place:cooter`
-    1. `ocd-division/country:us/state:mo/place:corder`
-    1. `ocd-division/country:us/state:mo/place:cottleville`
-    1. `ocd-division/country:us/state:mo/place:craig`
-    1. `ocd-division/country:us/state:mo/place:crocker`
-    1. `ocd-division/country:us/state:mo/place:crystal_lakes`
-    1. `ocd-division/country:us/state:mo/place:cuba`
-    1. `ocd-division/country:us/state:mo/place:dardenne_prairie`
-    1. `ocd-division/country:us/state:mo/place:deerfield`
-    1. `ocd-division/country:us/state:mo/place:delta`
-    1. `ocd-division/country:us/state:mo/place:des_arc`
-    1. `ocd-division/country:us/state:mo/place:desloge`
-    1. `ocd-division/country:us/state:mo/place:dexter`
-    1. `ocd-division/country:us/state:mo/place:diggins`
-    1. `ocd-division/country:us/state:mo/place:dixon`
-    1. `ocd-division/country:us/state:mo/place:doniphan`
-    1. `ocd-division/country:us/state:mo/place:doolittle`
-    1. `ocd-division/country:us/state:mo/place:drexel`
-    1. `ocd-division/country:us/state:mo/place:dudley`
-    1. `ocd-division/country:us/state:mo/place:eagleville`
-    1. `ocd-division/country:us/state:mo/place:east_prairie`
-    1. `ocd-division/country:us/state:mo/place:easton`
-    1. `ocd-division/country:us/state:mo/place:edgar_springs`
-    1. `ocd-division/country:us/state:mo/place:eldon`
-    1. `ocd-division/country:us/state:mo/place:ellington`
-    1. `ocd-division/country:us/state:mo/place:ellsinore`
-    1. `ocd-division/country:us/state:mo/place:emma`
-    1. `ocd-division/country:us/state:mo/place:essex`
-    1. `ocd-division/country:us/state:mo/place:evergreen`
-    1. `ocd-division/country:us/state:mo/place:everton`
-    1. `ocd-division/country:us/state:mo/place:excelsior_springs`
-    1. `ocd-division/country:us/state:mo/place:exeter`
-    1. `ocd-division/country:us/state:mo/place:fair_grove`
-    1. `ocd-division/country:us/state:mo/place:fair_play`
-    1. `ocd-division/country:us/state:mo/place:farber`
-    1. `ocd-division/country:us/state:mo/place:farmington`
-    1. `ocd-division/country:us/state:mo/place:fayette`
-    1. `ocd-division/country:us/state:mo/place:fisk`
-    1. `ocd-division/country:us/state:mo/place:flemington`
-    1. `ocd-division/country:us/state:mo/place:flint_hill`
-    1. `ocd-division/country:us/state:mo/place:fordland`
-    1. `ocd-division/country:us/state:mo/place:forest_city`
-    1. `ocd-division/country:us/state:mo/place:foristell`
-    1. `ocd-division/country:us/state:mo/place:fortescue`
-    1. `ocd-division/country:us/state:mo/place:foster`
-    1. `ocd-division/country:us/state:mo/place:franklin`
-    1. `ocd-division/country:us/state:mo/place:fredericktown`
-    1. `ocd-division/country:us/state:mo/place:fulton`
-    1. `ocd-division/country:us/state:mo/place:gallatin`
-    1. `ocd-division/country:us/state:mo/place:gerald`
-    1. `ocd-division/country:us/state:mo/place:gilman_city`
-    1. `ocd-division/country:us/state:mo/place:gladstone`
-    1. `ocd-division/country:us/state:mo/place:glasgow`
-    1. `ocd-division/country:us/state:mo/place:glenaire`
-    1. `ocd-division/country:us/state:mo/place:goodman`
-    1. `ocd-division/country:us/state:mo/place:gower`
-    1. `ocd-division/country:us/state:mo/place:graham`
-    1. `ocd-division/country:us/state:mo/place:grain_valley`
-    1. `ocd-division/country:us/state:mo/place:grand_pass`
-    1. `ocd-division/country:us/state:mo/place:grandin`
-    1. `ocd-division/country:us/state:mo/place:grandview`
-    1. `ocd-division/country:us/state:mo/place:granger`
-    1. `ocd-division/country:us/state:mo/place:gravois_mills`
-    1. `ocd-division/country:us/state:mo/place:greencastle`
-    1. `ocd-division/country:us/state:mo/place:greenfield`
-    1. `ocd-division/country:us/state:mo/place:greentop`
-    1. `ocd-division/country:us/state:mo/place:greenwood`
-    1. `ocd-division/country:us/state:mo/place:hallsville`
-    1. `ocd-division/country:us/state:mo/place:hannibal`
-    1. `ocd-division/country:us/state:mo/place:hartsburg`
-    1. `ocd-division/country:us/state:mo/place:hayti`
-    1. `ocd-division/country:us/state:mo/place:hayti_heights`
-    1. `ocd-division/country:us/state:mo/place:haywood_city`
-    1. `ocd-division/country:us/state:mo/place:henrietta`
-    1. `ocd-division/country:us/state:mo/place:higginsville`
-    1. `ocd-division/country:us/state:mo/place:high_hill`
-    1. `ocd-division/country:us/state:mo/place:holcomb`
-    1. `ocd-division/country:us/state:mo/place:holland`
-    1. `ocd-division/country:us/state:mo/place:holliday`
-    1. `ocd-division/country:us/state:mo/place:holt`
-    1. `ocd-division/country:us/state:mo/place:holts_summit`
-    1. `ocd-division/country:us/state:mo/place:homestead`
-    1. `ocd-division/country:us/state:mo/place:homestown`
-    1. `ocd-division/country:us/state:mo/place:hornersville`
-    1. `ocd-division/country:us/state:mo/place:houston`
-    1. `ocd-division/country:us/state:mo/place:humansville`
-    1. `ocd-division/country:us/state:mo/place:hume`
-    1. `ocd-division/country:us/state:mo/place:humphreys`
-    1. `ocd-division/country:us/state:mo/place:iberia`
-    1. `ocd-division/country:us/state:mo/place:iron_mountain_lake`
-    1. `ocd-division/country:us/state:mo/place:ironton`
-    1. `ocd-division/country:us/state:mo/place:jackson`
-    1. `ocd-division/country:us/state:mo/place:jameson`
-    1. `ocd-division/country:us/state:mo/place:jamesport`
-    1. `ocd-division/country:us/state:mo/place:jane`
-    1. `ocd-division/country:us/state:mo/place:jefferson_city`
-    1. `ocd-division/country:us/state:mo/place:kansas_city`
-    1. `ocd-division/country:us/state:mo/place:kearney`
-    1. `ocd-division/country:us/state:mo/place:kelso`
-    1. `ocd-division/country:us/state:mo/place:kennett`
-    1. `ocd-division/country:us/state:mo/place:kingdom_city`
-    1. `ocd-division/country:us/state:mo/place:koshkonong`
-    1. `ocd-division/country:us/state:mo/place:laddonia`
-    1. `ocd-division/country:us/state:mo/place:lake_lafayette`
-    1. `ocd-division/country:us/state:mo/place:lake_lotawana`
-    1. `ocd-division/country:us/state:mo/place:lake_ozark`
-    1. `ocd-division/country:us/state:mo/place:lake_st_louis`
-    1. `ocd-division/country:us/state:mo/place:lake_tapawingo`
-    1. `ocd-division/country:us/state:mo/place:lancaster`
-    1. `ocd-division/country:us/state:mo/place:laredo`
-    1. `ocd-division/country:us/state:mo/place:laurie`
-    1. `ocd-division/country:us/state:mo/place:lawson`
-    1. `ocd-division/country:us/state:mo/place:leadington`
-    1. `ocd-division/country:us/state:mo/place:leadwood`
-    1. `ocd-division/country:us/state:mo/place:lebanon`
-    1. `ocd-division/country:us/state:mo/place:leonard`
-    1. `ocd-division/country:us/state:mo/place:leslie`
-    1. `ocd-division/country:us/state:mo/place:lewis_and_clark_village`
-    1. `ocd-division/country:us/state:mo/place:lexington`
-    1. `ocd-division/country:us/state:mo/place:liberty`
-    1. `ocd-division/country:us/state:mo/place:licking`
-    1. `ocd-division/country:us/state:mo/place:lincoln`
-    1. `ocd-division/country:us/state:mo/place:linn`
-    1. `ocd-division/country:us/state:mo/place:lock_springs`
-    1. `ocd-division/country:us/state:mo/place:lockwood`
-    1. `ocd-division/country:us/state:mo/place:lone_jack`
-    1. `ocd-division/country:us/state:mo/place:madison`
-    1. `ocd-division/country:us/state:mo/place:maitland`
-    1. `ocd-division/country:us/state:mo/place:malden`
-    1. `ocd-division/country:us/state:mo/place:malta_bend`
-    1. `ocd-division/country:us/state:mo/place:mansfield`
-    1. `ocd-division/country:us/state:mo/place:marble_hill`
-    1. `ocd-division/country:us/state:mo/place:marshall`
-    1. `ocd-division/country:us/state:mo/place:marshfield`
-    1. `ocd-division/country:us/state:mo/place:maryville`
-    1. `ocd-division/country:us/state:mo/place:mayview`
-    1. `ocd-division/country:us/state:mo/place:mcbaine`
-    1. `ocd-division/country:us/state:mo/place:memphis`
-    1. `ocd-division/country:us/state:mo/place:mercer`
-    1. `ocd-division/country:us/state:mo/place:meta`
-    1. `ocd-division/country:us/state:mo/place:mexico`
-    1. `ocd-division/country:us/state:mo/place:miami`
-    1. `ocd-division/country:us/state:mo/place:milan`
-    1. `ocd-division/country:us/state:mo/place:miner`
-    1. `ocd-division/country:us/state:mo/place:miramiguoa_park`
-    1. `ocd-division/country:us/state:mo/place:missouri_city`
-    1. `ocd-division/country:us/state:mo/place:monroe_city`
-    1. `ocd-division/country:us/state:mo/place:montgomery_city`
-    1. `ocd-division/country:us/state:mo/place:morley`
-    1. `ocd-division/country:us/state:mo/place:mosby`
-    1. `ocd-division/country:us/state:mo/place:mound_city`
-    1. `ocd-division/country:us/state:mo/place:mount_leonard`
-    1. `ocd-division/country:us/state:mo/place:mount_moriah`
-    1. `ocd-division/country:us/state:mo/place:mountain_grove`
-    1. `ocd-division/country:us/state:mo/place:mountain_view`
-    1. `ocd-division/country:us/state:mo/place:neelyville`
-    1. `ocd-division/country:us/state:mo/place:nelson`
-    1. `ocd-division/country:us/state:mo/place:nevada`
-    1. `ocd-division/country:us/state:mo/place:new_bloomfield`
-    1. `ocd-division/country:us/state:mo/place:new_franklin`
-    1. `ocd-division/country:us/state:mo/place:new_haven`
-    1. `ocd-division/country:us/state:mo/place:new_melle`
-    1. `ocd-division/country:us/state:mo/place:noel`
-    1. `ocd-division/country:us/state:mo/place:norborne`
-    1. `ocd-division/country:us/state:mo/place:north_kansas_city`
-    1. `ocd-division/country:us/state:mo/place:norwood`
-    1. `ocd-division/country:us/state:mo/place:oak_grove`
-    1. `ocd-division/country:us/state:mo/place:oak_grove_village`
-    1. `ocd-division/country:us/state:mo/place:oaks`
-    1. `ocd-division/country:us/state:mo/place:oakview`
-    1. `ocd-division/country:us/state:mo/place:oakwood`
-    1. `ocd-division/country:us/state:mo/place:oakwood_park`
-    1. `ocd-division/country:us/state:mo/place:odessa`
-    1. `ocd-division/country:us/state:mo/place:oran`
-    1. `ocd-division/country:us/state:mo/place:orrick`
-    1. `ocd-division/country:us/state:mo/place:osage_beach`
-    1. `ocd-division/country:us/state:mo/place:ozark`
-    1. `ocd-division/country:us/state:mo/place:pacific`
-    1. `ocd-division/country:us/state:mo/place:palmyra`
-    1. `ocd-division/country:us/state:mo/place:paris`
-    1. `ocd-division/country:us/state:mo/place:park_hills`
-    1. `ocd-division/country:us/state:mo/place:parkway`
-    1. `ocd-division/country:us/state:mo/place:parnell`
-    1. `ocd-division/country:us/state:mo/place:passaic`
-    1. `ocd-division/country:us/state:mo/place:phillipsburg`
-    1. `ocd-division/country:us/state:mo/place:pickering`
-    1. `ocd-division/country:us/state:mo/place:piedmont`
-    1. `ocd-division/country:us/state:mo/place:pilot_grove`
-    1. `ocd-division/country:us/state:mo/place:pilot_knob`
-    1. `ocd-division/country:us/state:mo/place:pineville`
-    1. `ocd-division/country:us/state:mo/place:plato`
-    1. `ocd-division/country:us/state:mo/place:pleasant_valley`
-    1. `ocd-division/country:us/state:mo/place:pollock`
-    1. `ocd-division/country:us/state:mo/place:portage_des_sioux`
-    1. `ocd-division/country:us/state:mo/place:prairie_home`
-    1. `ocd-division/country:us/state:mo/place:prathersville`
-    1. `ocd-division/country:us/state:mo/place:princeton`
-    1. `ocd-division/country:us/state:mo/place:purdy`
-    1. `ocd-division/country:us/state:mo/place:puxico`
-    1. `ocd-division/country:us/state:mo/place:queen_city`
-    1. `ocd-division/country:us/state:mo/place:qulin`
-    1. `ocd-division/country:us/state:mo/place:randolph`
-    1. `ocd-division/country:us/state:mo/place:raymondville`
-    1. `ocd-division/country:us/state:mo/place:raytown`
-    1. `ocd-division/country:us/state:mo/place:republic`
-    1. `ocd-division/country:us/state:mo/place:rhineland`
-    1. `ocd-division/country:us/state:mo/place:rich_hill`
-    1. `ocd-division/country:us/state:mo/place:richards`
-    1. `ocd-division/country:us/state:mo/place:richland`
-    1. `ocd-division/country:us/state:mo/place:richmond`
-    1. `ocd-division/country:us/state:mo/place:ridgeway`
-    1. `ocd-division/country:us/state:mo/place:rocheport`
-    1. `ocd-division/country:us/state:mo/place:rockville`
-    1. `ocd-division/country:us/state:mo/place:rogersville`
-    1. `ocd-division/country:us/state:mo/place:rolla`
-    1. `ocd-division/country:us/state:mo/place:rush_hill`
-    1. `ocd-division/country:us/state:mo/place:rushville`
-    1. `ocd-division/country:us/state:mo/place:salem`
-    1. `ocd-division/country:us/state:mo/place:scott_city`
-    1. `ocd-division/country:us/state:mo/place:sedgewickville`
-    1. `ocd-division/country:us/state:mo/place:seligman`
-    1. `ocd-division/country:us/state:mo/place:senath`
-    1. `ocd-division/country:us/state:mo/place:seymour`
-    1. `ocd-division/country:us/state:mo/place:shelbina`
-    1. `ocd-division/country:us/state:mo/place:sheldon`
-    1. `ocd-division/country:us/state:mo/place:sibley`
-    1. `ocd-division/country:us/state:mo/place:sikeston`
-    1. `ocd-division/country:us/state:mo/place:skidmore`
-    1. `ocd-division/country:us/state:mo/place:slater`
-    1. `ocd-division/country:us/state:mo/place:smithville`
-    1. `ocd-division/country:us/state:mo/place:south_gorin`
-    1. `ocd-division/country:us/state:mo/place:southwest_city`
-    1. `ocd-division/country:us/state:mo/place:spickard`
-    1. `ocd-division/country:us/state:mo/place:springfield`
-    1. `ocd-division/country:us/state:mo/place:st_charles`
-    1. `ocd-division/country:us/state:mo/place:st_clair`
-    1. `ocd-division/country:us/state:mo/place:st_james`
-    1. `ocd-division/country:us/state:mo/place:st_louis`
-    1. `ocd-division/country:us/state:mo/place:st_martins`
-    1. `ocd-division/country:us/state:mo/place:st_paul`
-    1. `ocd-division/country:us/state:mo/place:st_peters`
-    1. `ocd-division/country:us/state:mo/place:st_thomas`
-    1. `ocd-division/country:us/state:mo/place:steele`
-    1. `ocd-division/country:us/state:mo/place:steelville`
-    1. `ocd-division/country:us/state:mo/place:stotesbury`
-    1. `ocd-division/country:us/state:mo/place:stoutland`
-    1. `ocd-division/country:us/state:mo/place:stover`
-    1. `ocd-division/country:us/state:mo/place:strafford`
-    1. `ocd-division/country:us/state:mo/place:sturgeon`
-    1. `ocd-division/country:us/state:mo/place:sullivan`
-    1. `ocd-division/country:us/state:mo/place:sunrise_beach`
-    1. `ocd-division/country:us/state:mo/place:sweet_springs`
-    1. `ocd-division/country:us/state:mo/place:syracuse`
-    1. `ocd-division/country:us/state:mo/place:thayer`
-    1. `ocd-division/country:us/state:mo/place:tindall`
-    1. `ocd-division/country:us/state:mo/place:trenton`
-    1. `ocd-division/country:us/state:mo/place:tuscumbia`
-    1. `ocd-division/country:us/state:mo/place:union`
-    1. `ocd-division/country:us/state:mo/place:unity_village`
-    1. `ocd-division/country:us/state:mo/place:van_buren`
-    1. `ocd-division/country:us/state:mo/place:vandalia`
-    1. `ocd-division/country:us/state:mo/place:vanduser`
-    1. `ocd-division/country:us/state:mo/place:versailles`
-    1. `ocd-division/country:us/state:mo/place:viburnum`
-    1. `ocd-division/country:us/state:mo/place:village_of_four_seasons`
-    1. `ocd-division/country:us/state:mo/place:walnut_grove`
-    1. `ocd-division/country:us/state:mo/place:wardell`
-    1. `ocd-division/country:us/state:mo/place:wardsville`
-    1. `ocd-division/country:us/state:mo/place:warsaw`
-    1. `ocd-division/country:us/state:mo/place:washburn`
-    1. `ocd-division/country:us/state:mo/place:washington`
-    1. `ocd-division/country:us/state:mo/place:waverly`
-    1. `ocd-division/country:us/state:mo/place:waynesville`
-    1. `ocd-division/country:us/state:mo/place:weldon_spring`
-    1. `ocd-division/country:us/state:mo/place:weldon_spring_heights`
-    1. `ocd-division/country:us/state:mo/place:wellsville`
-    1. `ocd-division/country:us/state:mo/place:wentzville`
-    1. `ocd-division/country:us/state:mo/place:west_alton`
-    1. `ocd-division/country:us/state:mo/place:west_plains`
-    1. `ocd-division/country:us/state:mo/place:westboro`
-    1. `ocd-division/country:us/state:mo/place:wheatland`
-    1. `ocd-division/country:us/state:mo/place:wheaton`
-    1. `ocd-division/country:us/state:mo/place:whitewater`
-    1. `ocd-division/country:us/state:mo/place:willard`
-    1. `ocd-division/country:us/state:mo/place:willow_springs`
-    1. `ocd-division/country:us/state:mo/place:windsor_place`
-    1. `ocd-division/country:us/state:mo/place:winston`
-    1. `ocd-division/country:us/state:mo/place:wood_heights`
-    1. `ocd-division/country:us/state:mo/place:wooldridge`
-    1. `ocd-division/country:us/state:mo/place:wyatt`
-    1. `ocd-division/country:us/state:ok/place:achille`
-    1. `ocd-division/country:us/state:ok/place:afton`
-    1. `ocd-division/country:us/state:ok/place:allen`
-    1. `ocd-division/country:us/state:ok/place:altus`
-    1. `ocd-division/country:us/state:ok/place:anadarko`
-    1. `ocd-division/country:us/state:ok/place:apache`
-    1. `ocd-division/country:us/state:ok/place:arkoma`
-    1. `ocd-division/country:us/state:ok/place:atoka`
-    1. `ocd-division/country:us/state:ok/place:barnsdall`
-    1. `ocd-division/country:us/state:ok/place:beaver`
-    1. `ocd-division/country:us/state:ok/place:beggs`
-    1. `ocd-division/country:us/state:ok/place:bennington`
-    1. `ocd-division/country:us/state:ok/place:bernice`
-    1. `ocd-division/country:us/state:ok/place:bethel_acres`
-    1. `ocd-division/country:us/state:ok/place:big_cabin`
-    1. `ocd-division/country:us/state:ok/place:billings`
-    1. `ocd-division/country:us/state:ok/place:binger`
-    1. `ocd-division/country:us/state:ok/place:blackwell`
-    1. `ocd-division/country:us/state:ok/place:blanchard`
-    1. `ocd-division/country:us/state:ok/place:bokchito`
-    1. `ocd-division/country:us/state:ok/place:bokoshe`
-    1. `ocd-division/country:us/state:ok/place:braggs`
-    1. `ocd-division/country:us/state:ok/place:braman`
-    1. `ocd-division/country:us/state:ok/place:bristow`
-    1. `ocd-division/country:us/state:ok/place:broken_arrow`
-    1. `ocd-division/country:us/state:ok/place:buffalo`
-    1. `ocd-division/country:us/state:ok/place:butler`
-    1. `ocd-division/country:us/state:ok/place:calvin`
-    1. `ocd-division/country:us/state:ok/place:canton`
-    1. `ocd-division/country:us/state:ok/place:carney`
-    1. `ocd-division/country:us/state:ok/place:catoosa`
-    1. `ocd-division/country:us/state:ok/place:cement`
-    1. `ocd-division/country:us/state:ok/place:checotah`
-    1. `ocd-division/country:us/state:ok/place:chelsea`
-    1. `ocd-division/country:us/state:ok/place:chickasha`
-    1. `ocd-division/country:us/state:ok/place:choctaw`
-    1. `ocd-division/country:us/state:ok/place:chouteau`
-    1. `ocd-division/country:us/state:ok/place:claremore`
-    1. `ocd-division/country:us/state:ok/place:clayton`
-    1. `ocd-division/country:us/state:ok/place:colcord`
-    1. `ocd-division/country:us/state:ok/place:comanche`
-    1. `ocd-division/country:us/state:ok/place:copan`
-    1. `ocd-division/country:us/state:ok/place:corn`
-    1. `ocd-division/country:us/state:ok/place:coweta`
-    1. `ocd-division/country:us/state:ok/place:crescent`
-    1. `ocd-division/country:us/state:ok/place:cushing`
-    1. `ocd-division/country:us/state:ok/place:custer_city`
-    1. `ocd-division/country:us/state:ok/place:davenport`
-    1. `ocd-division/country:us/state:ok/place:davis`
-    1. `ocd-division/country:us/state:ok/place:depew`
-    1. `ocd-division/country:us/state:ok/place:duncan`
-    1. `ocd-division/country:us/state:ok/place:durant`
-    1. `ocd-division/country:us/state:ok/place:elgin`
-    1. `ocd-division/country:us/state:ok/place:erick`
-    1. `ocd-division/country:us/state:ok/place:eufaula`
-    1. `ocd-division/country:us/state:ok/place:fairland`
-    1. `ocd-division/country:us/state:ok/place:fletcher`
-    1. `ocd-division/country:us/state:ok/place:forest_park`
-    1. `ocd-division/country:us/state:ok/place:forgan`
-    1. `ocd-division/country:us/state:ok/place:fort_cobb`
-    1. `ocd-division/country:us/state:ok/place:fort_gibson`
-    1. `ocd-division/country:us/state:ok/place:fort_towson`
-    1. `ocd-division/country:us/state:ok/place:gage`
-    1. `ocd-division/country:us/state:ok/place:geary`
-    1. `ocd-division/country:us/state:ok/place:geronimo`
-    1. `ocd-division/country:us/state:ok/place:glenpool`
-    1. `ocd-division/country:us/state:ok/place:goldsby`
-    1. `ocd-division/country:us/state:ok/place:goltry`
-    1. `ocd-division/country:us/state:ok/place:gore`
-    1. `ocd-division/country:us/state:ok/place:gotebo`
-    1. `ocd-division/country:us/state:ok/place:grove`
-    1. `ocd-division/country:us/state:ok/place:guymon`
-    1. `ocd-division/country:us/state:ok/place:haileyville`
-    1. `ocd-division/country:us/state:ok/place:harrah`
-    1. `ocd-division/country:us/state:ok/place:hartshorne`
-    1. `ocd-division/country:us/state:ok/place:haskell`
-    1. `ocd-division/country:us/state:ok/place:healdton`
-    1. `ocd-division/country:us/state:ok/place:henryetta`
-    1. `ocd-division/country:us/state:ok/place:hinton`
-    1. `ocd-division/country:us/state:ok/place:holdenville`
-    1. `ocd-division/country:us/state:ok/place:howe`
-    1. `ocd-division/country:us/state:ok/place:hulbert`
-    1. `ocd-division/country:us/state:ok/place:idabel`
-    1. `ocd-division/country:us/state:ok/place:indiahoma`
-    1. `ocd-division/country:us/state:ok/place:jay`
-    1. `ocd-division/country:us/state:ok/place:jones`
-    1. `ocd-division/country:us/state:ok/place:kansas`
-    1. `ocd-division/country:us/state:ok/place:kaw_city`
-    1. `ocd-division/country:us/state:ok/place:kellyville`
-    1. `ocd-division/country:us/state:ok/place:keota`
-    1. `ocd-division/country:us/state:ok/place:kiefer`
-    1. `ocd-division/country:us/state:ok/place:kingston`
-    1. `ocd-division/country:us/state:ok/place:kiowa`
-    1. `ocd-division/country:us/state:ok/place:lahoma`
-    1. `ocd-division/country:us/state:ok/place:langley`
-    1. `ocd-division/country:us/state:ok/place:lehigh`
-    1. `ocd-division/country:us/state:ok/place:lexington`
-    1. `ocd-division/country:us/state:ok/place:lindsay`
-    1. `ocd-division/country:us/state:ok/place:lone_grove`
-    1. `ocd-division/country:us/state:ok/place:luther`
-    1. `ocd-division/country:us/state:ok/place:marshall`
-    1. `ocd-division/country:us/state:ok/place:maud`
-    1. `ocd-division/country:us/state:ok/place:medicine_park`
-    1. `ocd-division/country:us/state:ok/place:meeker`
-    1. `ocd-division/country:us/state:ok/place:minco`
-    1. `ocd-division/country:us/state:ok/place:mounds`
-    1. `ocd-division/country:us/state:ok/place:mountain_view`
-    1. `ocd-division/country:us/state:ok/place:new_cordell`
-    1. `ocd-division/country:us/state:ok/place:newkirk`
-    1. `ocd-division/country:us/state:ok/place:nichols_hills`
-    1. `ocd-division/country:us/state:ok/place:norman`
-    1. `ocd-division/country:us/state:ok/place:north_enid`
-    1. `ocd-division/country:us/state:ok/place:nowata`
-    1. `ocd-division/country:us/state:ok/place:ochelata`
-    1. `ocd-division/country:us/state:ok/place:oilton`
-    1. `ocd-division/country:us/state:ok/place:okarche`
-    1. `ocd-division/country:us/state:ok/place:okemah`
-    1. `ocd-division/country:us/state:ok/place:okmulgee`
-    1. `ocd-division/country:us/state:ok/place:oologah`
-    1. `ocd-division/country:us/state:ok/place:panama`
-    1. `ocd-division/country:us/state:ok/place:pawhuska`
-    1. `ocd-division/country:us/state:ok/place:perkins`
-    1. `ocd-division/country:us/state:ok/place:perry`
-    1. `ocd-division/country:us/state:ok/place:piedmont`
-    1. `ocd-division/country:us/state:ok/place:pond_creek`
-    1. `ocd-division/country:us/state:ok/place:porter`
-    1. `ocd-division/country:us/state:ok/place:porum`
-    1. `ocd-division/country:us/state:ok/place:poteau`
-    1. `ocd-division/country:us/state:ok/place:prague`
-    1. `ocd-division/country:us/state:ok/place:pryor_creek`
-    1. `ocd-division/country:us/state:ok/place:quapaw`
-    1. `ocd-division/country:us/state:ok/place:rocky`
-    1. `ocd-division/country:us/state:ok/place:roff`
-    1. `ocd-division/country:us/state:ok/place:roland`
-    1. `ocd-division/country:us/state:ok/place:roosevelt`
-    1. `ocd-division/country:us/state:ok/place:rush_springs`
-    1. `ocd-division/country:us/state:ok/place:salina`
-    1. `ocd-division/country:us/state:ok/place:sentinel`
-    1. `ocd-division/country:us/state:ok/place:shady_point`
-    1. `ocd-division/country:us/state:ok/place:shattuck`
-    1. `ocd-division/country:us/state:ok/place:skiatook`
-    1. `ocd-division/country:us/state:ok/place:snyder`
-    1. `ocd-division/country:us/state:ok/place:soper`
-    1. `ocd-division/country:us/state:ok/place:south_coffeyville`
-    1. `ocd-division/country:us/state:ok/place:spavinaw`
-    1. `ocd-division/country:us/state:ok/place:spencer`
-    1. `ocd-division/country:us/state:ok/place:sperry`
-    1. `ocd-division/country:us/state:ok/place:spiro`
-    1. `ocd-division/country:us/state:ok/place:sulphur`
-    1. `ocd-division/country:us/state:ok/place:taft`
-    1. `ocd-division/country:us/state:ok/place:talihina`
-    1. `ocd-division/country:us/state:ok/place:temple`
-    1. `ocd-division/country:us/state:ok/place:terral`
-    1. `ocd-division/country:us/state:ok/place:tonkawa`
-    1. `ocd-division/country:us/state:ok/place:tyrone`
-    1. `ocd-division/country:us/state:ok/place:union_city`
-    1. `ocd-division/country:us/state:ok/place:valley_brook`
-    1. `ocd-division/country:us/state:ok/place:valliant`
-    1. `ocd-division/country:us/state:ok/place:velma`
-    1. `ocd-division/country:us/state:ok/place:verden`
-    1. `ocd-division/country:us/state:ok/place:vici`
-    1. `ocd-division/country:us/state:ok/place:vinita`
-    1. `ocd-division/country:us/state:ok/place:wagoner`
-    1. `ocd-division/country:us/state:ok/place:wanette`
-    1. `ocd-division/country:us/state:ok/place:warner`
-    1. `ocd-division/country:us/state:ok/place:warr_acres`
-    1. `ocd-division/country:us/state:ok/place:watonga`
-    1. `ocd-division/country:us/state:ok/place:waukomis`
-    1. `ocd-division/country:us/state:ok/place:waurika`
-    1. `ocd-division/country:us/state:ok/place:waynoka`
-    1. `ocd-division/country:us/state:ok/place:webbers_falls`
-    1. `ocd-division/country:us/state:ok/place:weleetka`
-    1. `ocd-division/country:us/state:ok/place:wellston`
-    1. `ocd-division/country:us/state:ok/place:west_siloam_springs`
-    1. `ocd-division/country:us/state:ok/place:westville`
-    1. `ocd-division/country:us/state:ok/place:wetumka`
-    1. `ocd-division/country:us/state:ok/place:wilburton`
-    1. `ocd-division/country:us/state:ok/place:wilson`
-    1. `ocd-division/country:us/state:ok/place:woodlawn_park`
-    1. `ocd-division/country:us/state:ok/place:wynnewood`
-    1. `ocd-division/country:us/state:ok/place:wynona`
-    1. `ocd-division/country:us/state:ok/place:yale`
-    1. `ocd-division/country:us/state:ok/place:yukon`
-    1. `ocd-division/country:us/state:wi`
 1. 2019-04-05
     1. `ocd-division/country:us/state:ma/place:arlington`
     1. `ocd-division/country:us/state:ma/place:billerica`
@@ -654,6 +56,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:ma/place:wenham`
     1. `ocd-division/country:us/state:ma/place:west_tisbury`
     1. `ocd-division/country:us/state:tn/place:spring_hill`
+    1. `ocd-division/country:us/state:tx/place:olton`
 1. 2019-04-12
     1. `ocd-division/country:us/state:ma/place:dedham`
     1. `ocd-division/country:us/state:ma/place:west_bridgewater`
@@ -725,21 +128,25 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:angus`
     1. `ocd-division/country:us/state:tx/place:anna`
     1. `ocd-division/country:us/state:tx/place:annetta`
+    1. `ocd-division/country:us/state:tx/place:anson`
     1. `ocd-division/country:us/state:tx/place:aransas_pass`
     1. `ocd-division/country:us/state:tx/place:arcola`
     1. `ocd-division/country:us/state:tx/place:argyle`
     1. `ocd-division/country:us/state:tx/place:arlington`
     1. `ocd-division/country:us/state:tx/place:asherton`
     1. `ocd-division/country:us/state:tx/place:athens`
+    1. `ocd-division/country:us/state:tx/place:atlanta`
     1. `ocd-division/country:us/state:tx/place:aurora`
     1. `ocd-division/country:us/state:tx/place:austwell`
     1. `ocd-division/country:us/state:tx/place:avery`
     1. `ocd-division/country:us/state:tx/place:azle`
     1. `ocd-division/country:us/state:tx/place:balch_springs`
+    1. `ocd-division/country:us/state:tx/place:balcones_heights`
     1. `ocd-division/country:us/state:tx/place:bangs`
     1. `ocd-division/country:us/state:tx/place:bartlett`
     1. `ocd-division/country:us/state:tx/place:bartonville`
     1. `ocd-division/country:us/state:tx/place:bastrop`
+    1. `ocd-division/country:us/state:tx/place:bay_city`
     1. `ocd-division/country:us/state:tx/place:bayou_vista`
     1. `ocd-division/country:us/state:tx/place:beasley`
     1. `ocd-division/country:us/state:tx/place:beaumont`
@@ -752,10 +159,12 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:big_spring`
     1. `ocd-division/country:us/state:tx/place:bishop`
     1. `ocd-division/country:us/state:tx/place:blanket`
+    1. `ocd-division/country:us/state:tx/place:blossom`
     1. `ocd-division/country:us/state:tx/place:blue_mound`
     1. `ocd-division/country:us/state:tx/place:blum`
     1. `ocd-division/country:us/state:tx/place:bogata`
     1. `ocd-division/country:us/state:tx/place:bonham`
+    1. `ocd-division/country:us/state:tx/place:brackettville`
     1. `ocd-division/country:us/state:tx/place:brazoria`
     1. `ocd-division/country:us/state:tx/place:brazos_country`
     1. `ocd-division/country:us/state:tx/place:breckenridge`
@@ -771,6 +180,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:bulverde`
     1. `ocd-division/country:us/state:tx/place:burkburnett`
     1. `ocd-division/country:us/state:tx/place:carrizo_springs`
+    1. `ocd-division/country:us/state:tx/place:castle_hills`
     1. `ocd-division/country:us/state:tx/place:castroville`
     1. `ocd-division/country:us/state:tx/place:cedar_hill`
     1. `ocd-division/country:us/state:tx/place:cedar_park`
@@ -799,6 +209,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:crandall`
     1. `ocd-division/country:us/state:tx/place:crawford`
     1. `ocd-division/country:us/state:tx/place:crosbyton`
+    1. `ocd-division/country:us/state:tx/place:cross_plains`
     1. `ocd-division/country:us/state:tx/place:cross_roads`
     1. `ocd-division/country:us/state:tx/place:crowell`
     1. `ocd-division/country:us/state:tx/place:daingerfield`
@@ -835,6 +246,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:el_campo`
     1. `ocd-division/country:us/state:tx/place:eldorado`
     1. `ocd-division/country:us/state:tx/place:elkhart`
+    1. `ocd-division/country:us/state:tx/place:elmendorf`
     1. `ocd-division/country:us/state:tx/place:euless`
     1. `ocd-division/country:us/state:tx/place:eureka`
     1. `ocd-division/country:us/state:tx/place:everman`
@@ -860,7 +272,9 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:garden_ridge`
     1. `ocd-division/country:us/state:tx/place:garland`
     1. `ocd-division/country:us/state:tx/place:gholson`
+    1. `ocd-division/country:us/state:tx/place:gladewater`
     1. `ocd-division/country:us/state:tx/place:glen_rose`
+    1. `ocd-division/country:us/state:tx/place:gonzales`
     1. `ocd-division/country:us/state:tx/place:grand_prairie`
     1. `ocd-division/country:us/state:tx/place:granger`
     1. `ocd-division/country:us/state:tx/place:grapevine`
@@ -873,11 +287,14 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:hamilton`
     1. `ocd-division/country:us/state:tx/place:hardin`
     1. `ocd-division/country:us/state:tx/place:harker_heights`
+    1. `ocd-division/country:us/state:tx/place:haskell`
     1. `ocd-division/country:us/state:tx/place:hearne`
     1. `ocd-division/country:us/state:tx/place:heath`
+    1. `ocd-division/country:us/state:tx/place:helotes`
     1. `ocd-division/country:us/state:tx/place:hewitt`
     1. `ocd-division/country:us/state:tx/place:hitchcock`
     1. `ocd-division/country:us/state:tx/place:holliday`
+    1. `ocd-division/country:us/state:tx/place:hollywood_park`
     1. `ocd-division/country:us/state:tx/place:hondo`
     1. `ocd-division/country:us/state:tx/place:honey_grove`
     1. `ocd-division/country:us/state:tx/place:hubbard`
@@ -912,8 +329,10 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:kermit`
     1. `ocd-division/country:us/state:tx/place:kerrville`
     1. `ocd-division/country:us/state:tx/place:kilgore`
+    1. `ocd-division/country:us/state:tx/place:kilgore`
     1. `ocd-division/country:us/state:tx/place:killeen`
     1. `ocd-division/country:us/state:tx/place:kingsville`
+    1. `ocd-division/country:us/state:tx/place:kirby`
     1. `ocd-division/country:us/state:tx/place:kirbyville`
     1. `ocd-division/country:us/state:tx/place:kosse`
     1. `ocd-division/country:us/state:tx/place:krugerville`
@@ -923,12 +342,14 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:la_villa`
     1. `ocd-division/country:us/state:tx/place:ladonia`
     1. `ocd-division/country:us/state:tx/place:lake_worth`
+    1. `ocd-division/country:us/state:tx/place:lakeport`
     1. `ocd-division/country:us/state:tx/place:lakeview`
     1. `ocd-division/country:us/state:tx/place:lakeway`
     1. `ocd-division/country:us/state:tx/place:lamesa`
     1. `ocd-division/country:us/state:tx/place:lampasas`
     1. `ocd-division/country:us/state:tx/place:league_city`
     1. `ocd-division/country:us/state:tx/place:leander`
+    1. `ocd-division/country:us/state:tx/place:leon_valley`
     1. `ocd-division/country:us/state:tx/place:levelland`
     1. `ocd-division/country:us/state:tx/place:lewisville`
     1. `ocd-division/country:us/state:tx/place:liberty`
@@ -974,6 +395,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:new_hope`
     1. `ocd-division/country:us/state:tx/place:north_richland_hills`
     1. `ocd-division/country:us/state:tx/place:odem`
+    1. `ocd-division/country:us/state:tx/place:olmos_park`
     1. `ocd-division/country:us/state:tx/place:omaha`
     1. `ocd-division/country:us/state:tx/place:onalaska`
     1. `ocd-division/country:us/state:tx/place:orange`
@@ -1018,19 +440,23 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:rio_hondo`
     1. `ocd-division/country:us/state:tx/place:river_oaks`
     1. `ocd-division/country:us/state:tx/place:robert_lee`
+    1. `ocd-division/country:us/state:tx/place:rockdale`
     1. `ocd-division/country:us/state:tx/place:rocksprings`
     1. `ocd-division/country:us/state:tx/place:rogers`
     1. `ocd-division/country:us/state:tx/place:rosenberg`
     1. `ocd-division/country:us/state:tx/place:round_rock`
     1. `ocd-division/country:us/state:tx/place:round_top`
     1. `ocd-division/country:us/state:tx/place:rowlett`
+    1. `ocd-division/country:us/state:tx/place:rule`
     1. `ocd-division/country:us/state:tx/place:sabinal`
     1. `ocd-division/country:us/state:tx/place:saginaw`
     1. `ocd-division/country:us/state:tx/place:salado`
+    1. `ocd-division/country:us/state:tx/place:san_antonio`
     1. `ocd-division/country:us/state:tx/place:san_diego`
     1. `ocd-division/country:us/state:tx/place:san_felipe`
     1. `ocd-division/country:us/state:tx/place:san_juan`
     1. `ocd-division/country:us/state:tx/place:san_perlita`
+    1. `ocd-division/country:us/state:tx/place:san_saba`
     1. `ocd-division/country:us/state:tx/place:santa_fe`
     1. `ocd-division/country:us/state:tx/place:savoy`
     1. `ocd-division/country:us/state:tx/place:scottsville`
@@ -1039,6 +465,8 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:sealy`
     1. `ocd-division/country:us/state:tx/place:seven_points`
     1. `ocd-division/country:us/state:tx/place:seymour`
+    1. `ocd-division/country:us/state:tx/place:shamrock`
+    1. `ocd-division/country:us/state:tx/place:shavano_park`
     1. `ocd-division/country:us/state:tx/place:shenandoah`
     1. `ocd-division/country:us/state:tx/place:silsbee`
     1. `ocd-division/country:us/state:tx/place:simonton`
@@ -1046,6 +474,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:smithville`
     1. `ocd-division/country:us/state:tx/place:smyer`
     1. `ocd-division/country:us/state:tx/place:snyder`
+    1. `ocd-division/country:us/state:tx/place:somerset`
     1. `ocd-division/country:us/state:tx/place:sonora`
     1. `ocd-division/country:us/state:tx/place:south_houston`
     1. `ocd-division/country:us/state:tx/place:southlake`
@@ -1066,6 +495,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:teague`
     1. `ocd-division/country:us/state:tx/place:temple`
     1. `ocd-division/country:us/state:tx/place:tenaha`
+    1. `ocd-division/country:us/state:tx/place:thorndale`
     1. `ocd-division/country:us/state:tx/place:three_rivers`
     1. `ocd-division/country:us/state:tx/place:timpson`
     1. `ocd-division/country:us/state:tx/place:tioga`
@@ -1076,8 +506,10 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:tuscola`
     1. `ocd-division/country:us/state:tx/place:tye`
     1. `ocd-division/country:us/state:tx/place:tyler`
+    1. `ocd-division/country:us/state:tx/place:universal_city`
     1. `ocd-division/country:us/state:tx/place:valley_mills`
     1. `ocd-division/country:us/state:tx/place:valley_view`
+    1. `ocd-division/country:us/state:tx/place:van_horn`
     1. `ocd-division/country:us/state:tx/place:vega`
     1. `ocd-division/country:us/state:tx/place:venus`
     1. `ocd-division/country:us/state:tx/place:victoria`
@@ -1091,12 +523,14 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:west_university_place`
     1. `ocd-division/country:us/state:tx/place:westworth_village`
     1. `ocd-division/country:us/state:tx/place:white_deer`
+    1. `ocd-division/country:us/state:tx/place:whiteface`
     1. `ocd-division/country:us/state:tx/place:whitewright`
     1. `ocd-division/country:us/state:tx/place:whitney`
     1. `ocd-division/country:us/state:tx/place:willis`
     1. `ocd-division/country:us/state:tx/place:willow_park`
     1. `ocd-division/country:us/state:tx/place:wilmer`
     1. `ocd-division/country:us/state:tx/place:wimberley`
+    1. `ocd-division/country:us/state:tx/place:windcrest`
     1. `ocd-division/country:us/state:tx/place:winfield`
     1. `ocd-division/country:us/state:tx/place:wink`
     1. `ocd-division/country:us/state:tx/place:winnsboro`
@@ -1106,8 +540,12 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:wylie`
     1. `ocd-division/country:us/state:tx/place:yorktown`
     1. `ocd-division/country:us/state:tx/place:zavalla`
+1. 2019-05-05
+    1. `ocd-division/country:us/state:ct/place:bethany`
 1. 2019-05-06
     1. `ocd-division/country:us/state:ar/place:greenwood`
+    1. `ocd-division/country:us/state:fl/place:cedar_key`
+    1. `ocd-division/country:us/state:ia/place:dexter`
     1. `ocd-division/country:us/state:in/place:albany`
     1. `ocd-division/country:us/state:in/place:alexandria`
     1. `ocd-division/country:us/state:in/place:anderson`
@@ -1213,6 +651,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:in/place:princes_lakes`
     1. `ocd-division/country:us/state:in/place:princeton`
     1. `ocd-division/country:us/state:in/place:redkey`
+    1. `ocd-division/country:us/state:in/place:richmond`
     1. `ocd-division/country:us/state:in/place:riley`
     1. `ocd-division/country:us/state:in/place:rochester`
     1. `ocd-division/country:us/state:in/place:rockport`
@@ -1245,10 +684,24 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:in/place:wilkinson`
     1. `ocd-division/country:us/state:in/place:winchester`
     1. `ocd-division/country:us/state:in/place:winona_lake`
+    1. `ocd-division/country:us/state:mi/place:au_gres`
+    1. `ocd-division/country:us/state:mi/place:bangor`
+    1. `ocd-division/country:us/state:mi/place:brighton`
+    1. `ocd-division/country:us/state:mi/place:burlington`
+    1. `ocd-division/country:us/state:mi/place:edwardsburg`
+    1. `ocd-division/country:us/state:mi/place:estral_beach`
+    1. `ocd-division/country:us/state:mi/place:grant`
+    1. `ocd-division/country:us/state:mi/place:highland_park`
+    1. `ocd-division/country:us/state:mi/place:linden`
+    1. `ocd-division/country:us/state:mi/place:ubly`
+    1. `ocd-division/country:us/state:mi/place:woodhaven`
+    1. `ocd-division/country:us/state:mi/place:wyandotte`
     1. `ocd-division/country:us/state:oh/place:akron`
+    1. `ocd-division/country:us/state:oh/place:attica`
     1. `ocd-division/country:us/state:oh/place:barberton`
     1. `ocd-division/country:us/state:oh/place:beavercreek`
     1. `ocd-division/country:us/state:oh/place:belpre`
+    1. `ocd-division/country:us/state:oh/place:bowling_green`
     1. `ocd-division/country:us/state:oh/place:bratenahl`
     1. `ocd-division/country:us/state:oh/place:broadview_heights`
     1. `ocd-division/country:us/state:oh/place:brunswick`
@@ -1258,16 +711,20 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:oh/place:chardon`
     1. `ocd-division/country:us/state:oh/place:circleville`
     1. `ocd-division/country:us/state:oh/place:coalton`
+    1. `ocd-division/country:us/state:oh/place:columbiana`
     1. `ocd-division/country:us/state:oh/place:columbus`
     1. `ocd-division/country:us/state:oh/place:cuyahoga_falls`
     1. `ocd-division/country:us/state:oh/place:dayton`
     1. `ocd-division/country:us/state:oh/place:delphos`
+    1. `ocd-division/country:us/state:oh/place:east_palestine`
     1. `ocd-division/country:us/state:oh/place:euclid`
     1. `ocd-division/country:us/state:oh/place:fairborn`
     1. `ocd-division/country:us/state:oh/place:findlay`
+    1. `ocd-division/country:us/state:oh/place:fostoria`
     1. `ocd-division/country:us/state:oh/place:gahanna`
     1. `ocd-division/country:us/state:oh/place:green`
     1. `ocd-division/country:us/state:oh/place:greenville`
+    1. `ocd-division/country:us/state:oh/place:hanoverton`
     1. `ocd-division/country:us/state:oh/place:harrison`
     1. `ocd-division/country:us/state:oh/place:hicksville`
     1. `ocd-division/country:us/state:oh/place:hilliard`
@@ -1276,9 +733,14 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:oh/place:lagrange`
     1. `ocd-division/country:us/state:oh/place:lakemore`
     1. `ocd-division/country:us/state:oh/place:lancaster`
+    1. `ocd-division/country:us/state:oh/place:leetonia`
+    1. `ocd-division/country:us/state:oh/place:lisbon`
     1. `ocd-division/country:us/state:oh/place:london`
     1. `ocd-division/country:us/state:oh/place:lorain`
+    1. `ocd-division/country:us/state:oh/place:mansfield`
     1. `ocd-division/country:us/state:oh/place:mayfield`
+    1. `ocd-division/country:us/state:oh/place:minerva`
+    1. `ocd-division/country:us/state:oh/place:montpelier`
     1. `ocd-division/country:us/state:oh/place:moraine`
     1. `ocd-division/country:us/state:oh/place:napoleon`
     1. `ocd-division/country:us/state:oh/place:new_carlisle`
@@ -1289,9 +751,13 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:oh/place:norwalk`
     1. `ocd-division/country:us/state:oh/place:oakwood`
     1. `ocd-division/country:us/state:oh/place:oberlin`
+    1. `ocd-division/country:us/state:oh/place:orrville`
+    1. `ocd-division/country:us/state:oh/place:perrysburg`
     1. `ocd-division/country:us/state:oh/place:plymouth`
     1. `ocd-division/country:us/state:oh/place:riverside`
     1. `ocd-division/country:us/state:oh/place:rochester`
+    1. `ocd-division/country:us/state:oh/place:salem`
+    1. `ocd-division/country:us/state:oh/place:salineville`
     1. `ocd-division/country:us/state:oh/place:seven_hills`
     1. `ocd-division/country:us/state:oh/place:sharonville`
     1. `ocd-division/country:us/state:oh/place:springdale`
@@ -1299,6 +765,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:oh/place:stow`
     1. `ocd-division/country:us/state:oh/place:strongsville`
     1. `ocd-division/country:us/state:oh/place:sugarcreek`
+    1. `ocd-division/country:us/state:oh/place:summitville`
     1. `ocd-division/country:us/state:oh/place:swanton`
     1. `ocd-division/country:us/state:oh/place:tallmadge`
     1. `ocd-division/country:us/state:oh/place:toronto`
@@ -1306,11 +773,15 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:oh/place:twinsburg`
     1. `ocd-division/country:us/state:oh/place:uhrichsville`
     1. `ocd-division/country:us/state:oh/place:union`
+    1. `ocd-division/country:us/state:oh/place:upper_sandusky`
     1. `ocd-division/country:us/state:oh/place:van_wert`
     1. `ocd-division/country:us/state:oh/place:warren`
+    1. `ocd-division/country:us/state:oh/place:washingtonville`
     1. `ocd-division/country:us/state:oh/place:waverly`
     1. `ocd-division/country:us/state:oh/place:wellston`
+    1. `ocd-division/country:us/state:oh/place:wellsville`
     1. `ocd-division/country:us/state:oh/place:willshire`
+    1. `ocd-division/country:us/state:oh/place:wilmington`
     1. `ocd-division/country:us/state:oh/place:xenia`
     1. `ocd-division/country:us/state:sc/place:chester`
     1. `ocd-division/country:us/state:sc/place:meggett`
@@ -1327,3 +798,9 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tn/place:pigeon_forge`
 1. 2019-05-17
     1. `ocd-division/country:us/state:tn/place:mcewen`
+1. 2019-05-20
+    1. `ocd-division/country:us/state:tn/place:bluff_city`
+    1. `ocd-division/country:us/state:tn/place:bolivar`
+    1. `ocd-division/country:us/state:tn/place:bristol`
+    1. `ocd-division/country:us/state:tn/place:gatlinburg`
+    1. `ocd-division/country:us/state:tn/place:kingsport`

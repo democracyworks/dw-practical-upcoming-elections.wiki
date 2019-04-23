@@ -1,91 +1,5 @@
 The following OCD-IDs will return an upcoming election until the dates they are listed under...
 
-1. 2019-04-05
-    1. `ocd-division/country:us/state:ma/place:arlington`
-    1. `ocd-division/country:us/state:ma/place:billerica`
-    1. `ocd-division/country:us/state:ma/place:burlington`
-    1. `ocd-division/country:us/state:ma/place:dighton`
-    1. `ocd-division/country:us/state:ma/place:east_bridgewater`
-    1. `ocd-division/country:us/state:ma/place:hamilton`
-    1. `ocd-division/country:us/state:ma/place:holbrook`
-    1. `ocd-division/country:us/state:ma/place:middleborough`
-    1. `ocd-division/country:us/state:ma/place:tewksbury`
-    1. `ocd-division/country:us/state:tn/place:jacksboro`
-1. 2019-04-07
-    1. `ocd-division/country:us/state:ma/place:granville`
-    1. `ocd-division/country:us/state:ma/place:hardwick`
-    1. `ocd-division/country:us/state:ma/place:somerset`
-    1. `ocd-division/country:us/state:ma/place:sturbridge`
-    1. `ocd-division/country:us/state:ma/place:swansea`
-    1. `ocd-division/country:us/state:ma/place:ware`
-1. 2019-04-08
-    1. `ocd-division/country:us/state:ar/place:fayetteville`
-    1. `ocd-division/country:us/state:ar/place:lowell`
-    1. `ocd-division/country:us/state:fl/place:alachua`
-    1. `ocd-division/country:us/state:fl/place:coral_gables`
-    1. `ocd-division/country:us/state:fl/place:defuniak_springs`
-    1. `ocd-division/country:us/state:fl/place:graceville`
-    1. `ocd-division/country:us/state:fl/place:miami_shores`
-    1. `ocd-division/country:us/state:fl/place:new_port_richey`
-    1. `ocd-division/country:us/state:fl/place:newberry`
-    1. `ocd-division/country:us/state:fl/place:port_richey`
-    1. `ocd-division/country:us/state:fl/place:sneads`
-    1. `ocd-division/country:us/state:fl/place:winter_park`
-    1. `ocd-division/country:us/state:fl/place:zephyrhills`
-    1. `ocd-division/country:us/state:ma/place:avon`
-    1. `ocd-division/country:us/state:ma/place:hadley`
-    1. `ocd-division/country:us/state:ma/place:lynnfield`
-    1. `ocd-division/country:us/state:ma/place:needham`
-    1. `ocd-division/country:us/state:ma/place:south_hadley`
-    1. `ocd-division/country:us/state:ma/place:stoughton`
-    1. `ocd-division/country:us/state:ma/place:westport`
-    1. `ocd-division/country:us/state:ne/place:lincoln`
-    1. `ocd-division/country:us/state:nh/place:conway`
-    1. `ocd-division/country:us/state:sd/place:brandon`
-    1. `ocd-division/country:us/state:sd/place:brookings`
-    1. `ocd-division/country:us/state:sd/place:ethan`
-    1. `ocd-division/country:us/state:sd/place:madison`
-    1. `ocd-division/country:us/state:sd/place:spearfish`
-    1. `ocd-division/country:us/state:sd/place:sturgis`
-    1. `ocd-division/country:us/state:sd/place:yankton`
-1. 2019-04-09
-    1. `ocd-division/country:us/state:ma/place:rochester`
-1. 2019-04-10
-    1. `ocd-division/country:us/state:ma/place:edgartown`
-    1. `ocd-division/country:us/state:ma/place:oak_bluffs`
-    1. `ocd-division/country:us/state:ma/place:wenham`
-    1. `ocd-division/country:us/state:ma/place:west_tisbury`
-    1. `ocd-division/country:us/state:tn/place:spring_hill`
-    1. `ocd-division/country:us/state:tx/place:olton`
-1. 2019-04-12
-    1. `ocd-division/country:us/state:ma/place:dedham`
-    1. `ocd-division/country:us/state:ma/place:west_bridgewater`
-1. 2019-04-15
-    1. `ocd-division/country:us/state:ca/place:compton`
-    1. `ocd-division/country:us/state:fl/place:lynn_haven`
-    1. `ocd-division/country:us/state:fl/place:mexico_beach`
-    1. `ocd-division/country:us/state:fl/place:panama_city`
-    1. `ocd-division/country:us/state:fl/place:panama_city_beach`
-    1. `ocd-division/country:us/state:fl/place:parker`
-1. 2019-04-16
-    1. `ocd-division/country:us/state:tn/place:dayton`
-1. 2019-04-21
-    1. `ocd-division/country:us/state:ma/place:ashby`
-    1. `ocd-division/country:us/state:ma/place:ayer`
-    1. `ocd-division/country:us/state:ma/place:pepperell`
-    1. `ocd-division/country:us/state:ma/place:townsend`
-1. 2019-04-22
-    1. `ocd-division/country:us/state:fl/place:tampa`
-    1. `ocd-division/country:us/state:fl/place:white_springs`
-    1. `ocd-division/country:us/state:ma/place:easton`
-    1. `ocd-division/country:us/state:ma/place:norton`
-    1. `ocd-division/country:us/state:ma/place:tisbury`
-    1. `ocd-division/country:us/state:ma/place:wakefield`
-    1. `ocd-division/country:us/state:ma/place:wayland`
-    1. `ocd-division/country:us/state:wa/place:fircrest`
-    1. `ocd-division/country:us/state:wa/place:marysville`
-    1. `ocd-division/country:us/state:wa/place:mount_vernon`
-    1. `ocd-division/country:us/state:wa/place:west_richland`
 1. 2019-04-26
     1. `ocd-division/country:us/state:ma/place:abington`
     1. `ocd-division/country:us/state:ma/place:bridgewater`
@@ -100,9 +14,11 @@ The following OCD-IDs will return an upcoming election until the dates they are 
 1. 2019-04-28
     1. `ocd-division/country:us/state:ma/place:wellfleet`
 1. 2019-04-29
+    1. `ocd-division/country:us/state:fl/place:alachua`
     1. `ocd-division/country:us/state:fl/place:greensboro`
     1. `ocd-division/country:us/state:fl/place:gretna`
     1. `ocd-division/country:us/state:fl/place:havana`
+    1. `ocd-division/country:us/state:fl/place:miami_shores`
     1. `ocd-division/country:us/state:fl/place:port_orange`
     1. `ocd-division/country:us/state:ma/place:ashburnham`
     1. `ocd-division/country:us/state:ma/place:millbury`
@@ -114,6 +30,17 @@ The following OCD-IDs will return an upcoming election until the dates they are 
 1. 2019-05-01
     1. `ocd-division/country:us/state:tn/place:sevierville`
 1. 2019-05-03
+    1. `ocd-division/country:us/state:la/place:eunice`
+    1. `ocd-division/country:us/state:la/place:jonesboro`
+    1. `ocd-division/country:us/state:la/place:leesville`
+    1. `ocd-division/country:us/state:la/place:st_gabriel`
+    1. `ocd-division/country:us/state:ma/place:charlton`
+    1. `ocd-division/country:us/state:ma/place:chester`
+    1. `ocd-division/country:us/state:ma/place:goshen`
+    1. `ocd-division/country:us/state:ma/place:middlefield`
+    1. `ocd-division/country:us/state:ma/place:sunderland`
+    1. `ocd-division/country:us/state:ma/place:weston`
+    1. `ocd-division/country:us/state:ma/place:worthington`
     1. `ocd-division/country:us/state:tx/place:abilene`
     1. `ocd-division/country:us/state:tx/place:addison`
     1. `ocd-division/country:us/state:tx/place:agua_dulce`
@@ -329,7 +256,6 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:kermit`
     1. `ocd-division/country:us/state:tx/place:kerrville`
     1. `ocd-division/country:us/state:tx/place:kilgore`
-    1. `ocd-division/country:us/state:tx/place:kilgore`
     1. `ocd-division/country:us/state:tx/place:killeen`
     1. `ocd-division/country:us/state:tx/place:kingsville`
     1. `ocd-division/country:us/state:tx/place:kirby`
@@ -542,8 +468,31 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:tx/place:zavalla`
 1. 2019-05-05
     1. `ocd-division/country:us/state:ct/place:bethany`
+    1. `ocd-division/country:us/state:ma/place:adams`
+    1. `ocd-division/country:us/state:ma/place:bernardston`
+    1. `ocd-division/country:us/state:ma/place:brookfield`
+    1. `ocd-division/country:us/state:ma/place:buckland`
+    1. `ocd-division/country:us/state:ma/place:cheshire`
+    1. `ocd-division/country:us/state:ma/place:chesterfield`
+    1. `ocd-division/country:us/state:ma/place:colrain`
+    1. `ocd-division/country:us/state:ma/place:dalton`
+    1. `ocd-division/country:us/state:ma/place:deerfield`
+    1. `ocd-division/country:us/state:ma/place:dracut`
+    1. `ocd-division/country:us/state:ma/place:florida`
+    1. `ocd-division/country:us/state:ma/place:foxborough`
+    1. `ocd-division/country:us/state:ma/place:lenox`
+    1. `ocd-division/country:us/state:ma/place:merrimac`
+    1. `ocd-division/country:us/state:ma/place:millis`
+    1. `ocd-division/country:us/state:ma/place:monroe`
+    1. `ocd-division/country:us/state:ma/place:montgomery`
+    1. `ocd-division/country:us/state:ma/place:new_salem`
+    1. `ocd-division/country:us/state:ma/place:webster`
+    1. `ocd-division/country:us/state:ma/place:wendell`
+    1. `ocd-division/country:us/state:ma/place:williamsburg`
+    1. `ocd-division/country:us/state:ma/place:winchendon`
 1. 2019-05-06
     1. `ocd-division/country:us/state:ar/place:greenwood`
+    1. `ocd-division/country:us/state:co/place:denver`
     1. `ocd-division/country:us/state:fl/place:cedar_key`
     1. `ocd-division/country:us/state:ia/place:dexter`
     1. `ocd-division/country:us/state:in/place:albany`
@@ -579,11 +528,13 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:in/place:columbus`
     1. `ocd-division/country:us/state:in/place:covington`
     1. `ocd-division/country:us/state:in/place:crawfordsville`
+    1. `ocd-division/country:us/state:in/place:crown_point`
     1. `ocd-division/country:us/state:in/place:culver`
     1. `ocd-division/country:us/state:in/place:cumberland`
     1. `ocd-division/country:us/state:in/place:danville`
     1. `ocd-division/country:us/state:in/place:delphi`
     1. `ocd-division/country:us/state:in/place:dunkirk`
+    1. `ocd-division/country:us/state:in/place:east_chicago`
     1. `ocd-division/country:us/state:in/place:eaton`
     1. `ocd-division/country:us/state:in/place:edinburgh`
     1. `ocd-division/country:us/state:in/place:elkhart`
@@ -595,15 +546,19 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:in/place:fort_wayne`
     1. `ocd-division/country:us/state:in/place:fortville`
     1. `ocd-division/country:us/state:in/place:franklin`
+    1. `ocd-division/country:us/state:in/place:gary`
     1. `ocd-division/country:us/state:in/place:gaston`
     1. `ocd-division/country:us/state:in/place:goshen`
     1. `ocd-division/country:us/state:in/place:grabill`
     1. `ocd-division/country:us/state:in/place:greendale`
     1. `ocd-division/country:us/state:in/place:greensburg`
     1. `ocd-division/country:us/state:in/place:greenville`
+    1. `ocd-division/country:us/state:in/place:hammond`
     1. `ocd-division/country:us/state:in/place:hanover`
     1. `ocd-division/country:us/state:in/place:hartford_city`
     1. `ocd-division/country:us/state:in/place:hebron`
+    1. `ocd-division/country:us/state:in/place:highland`
+    1. `ocd-division/country:us/state:in/place:hobart`
     1. `ocd-division/country:us/state:in/place:huntington`
     1. `ocd-division/country:us/state:in/place:jasonville`
     1. `ocd-division/country:us/state:in/place:jasper`
@@ -616,15 +571,18 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:in/place:la_fontaine`
     1. `ocd-division/country:us/state:in/place:la_porte`
     1. `ocd-division/country:us/state:in/place:lafayette`
+    1. `ocd-division/country:us/state:in/place:lake_station`
     1. `ocd-division/country:us/state:in/place:lawrenceburg`
     1. `ocd-division/country:us/state:in/place:ligonier`
     1. `ocd-division/country:us/state:in/place:linton`
     1. `ocd-division/country:us/state:in/place:logansport`
     1. `ocd-division/country:us/state:in/place:loogootee`
+    1. `ocd-division/country:us/state:in/place:lowell`
     1. `ocd-division/country:us/state:in/place:madison`
     1. `ocd-division/country:us/state:in/place:marion`
     1. `ocd-division/country:us/state:in/place:martinsville`
     1. `ocd-division/country:us/state:in/place:mccordsville`
+    1. `ocd-division/country:us/state:in/place:merrillville`
     1. `ocd-division/country:us/state:in/place:michigan_city`
     1. `ocd-division/country:us/state:in/place:middlebury`
     1. `ocd-division/country:us/state:in/place:mishawaka`
@@ -634,6 +592,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:in/place:mooresville`
     1. `ocd-division/country:us/state:in/place:morristown`
     1. `ocd-division/country:us/state:in/place:muncie`
+    1. `ocd-division/country:us/state:in/place:munster`
     1. `ocd-division/country:us/state:in/place:nappanee`
     1. `ocd-division/country:us/state:in/place:new_haven`
     1. `ocd-division/country:us/state:in/place:new_palestine`
@@ -657,6 +616,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:in/place:rockport`
     1. `ocd-division/country:us/state:in/place:rushville`
     1. `ocd-division/country:us/state:in/place:santa_claus`
+    1. `ocd-division/country:us/state:in/place:schererville`
     1. `ocd-division/country:us/state:in/place:scottsburg`
     1. `ocd-division/country:us/state:in/place:seelyville`
     1. `ocd-division/country:us/state:in/place:sellersburg`
@@ -666,6 +626,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:in/place:shirley`
     1. `ocd-division/country:us/state:in/place:south_bend`
     1. `ocd-division/country:us/state:in/place:spring_lake`
+    1. `ocd-division/country:us/state:in/place:st_john`
     1. `ocd-division/country:us/state:in/place:syracuse`
     1. `ocd-division/country:us/state:in/place:tell_city`
     1. `ocd-division/country:us/state:in/place:terre_haute`
@@ -683,7 +644,21 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:in/place:whitestown`
     1. `ocd-division/country:us/state:in/place:wilkinson`
     1. `ocd-division/country:us/state:in/place:winchester`
+    1. `ocd-division/country:us/state:in/place:winfield`
     1. `ocd-division/country:us/state:in/place:winona_lake`
+    1. `ocd-division/country:us/state:ma/place:bellingham`
+    1. `ocd-division/country:us/state:ma/place:brookline`
+    1. `ocd-division/country:us/state:ma/place:carlisle`
+    1. `ocd-division/country:us/state:ma/place:danvers`
+    1. `ocd-division/country:us/state:ma/place:harvard`
+    1. `ocd-division/country:us/state:ma/place:maynard`
+    1. `ocd-division/country:us/state:ma/place:norfolk`
+    1. `ocd-division/country:us/state:ma/place:north_reading`
+    1. `ocd-division/country:us/state:ma/place:shirley`
+    1. `ocd-division/country:us/state:ma/place:shrewsbury`
+    1. `ocd-division/country:us/state:ma/place:warren`
+    1. `ocd-division/country:us/state:ma/place:west_brookfield`
+    1. `ocd-division/country:us/state:ma/place:westford`
     1. `ocd-division/country:us/state:mi/place:au_gres`
     1. `ocd-division/country:us/state:mi/place:bangor`
     1. `ocd-division/country:us/state:mi/place:brighton`
@@ -696,6 +671,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:mi/place:ubly`
     1. `ocd-division/country:us/state:mi/place:woodhaven`
     1. `ocd-division/country:us/state:mi/place:wyandotte`
+    1. `ocd-division/country:us/state:ne/place:lincoln`
     1. `ocd-division/country:us/state:oh/place:akron`
     1. `ocd-division/country:us/state:oh/place:attica`
     1. `ocd-division/country:us/state:oh/place:barberton`
@@ -791,16 +767,165 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:va/place:vienna`
 1. 2019-05-07
     1. `ocd-division/country:us/state:tn/place:waverly`
+1. 2019-05-08
+    1. `ocd-division/country:us/state:ma/place:sandwich`
+    1. `ocd-division/country:us/state:ma/place:topsfield`
+1. 2019-05-10
+    1. `ocd-division/country:us/state:ma/place:berkley`
+    1. `ocd-division/country:us/state:ma/place:blandford`
+    1. `ocd-division/country:us/state:ma/place:cohasset`
+    1. `ocd-division/country:us/state:ma/place:hanover`
+    1. `ocd-division/country:us/state:ma/place:littleton`
+1. 2019-05-12
+    1. `ocd-division/country:us/state:ma/place:berlin`
+    1. `ocd-division/country:us/state:ma/place:bolton`
+    1. `ocd-division/country:us/state:ma/place:boylston`
+    1. `ocd-division/country:us/state:ma/place:cummington`
+    1. `ocd-division/country:us/state:ma/place:essex`
+    1. `ocd-division/country:us/state:ma/place:georgetown`
+    1. `ocd-division/country:us/state:ma/place:hancock`
+    1. `ocd-division/country:us/state:ma/place:holden`
+    1. `ocd-division/country:us/state:ma/place:hudson`
+    1. `ocd-division/country:us/state:ma/place:lancaster`
+    1. `ocd-division/country:us/state:ma/place:lee`
+    1. `ocd-division/country:us/state:ma/place:new_marlborough`
+    1. `ocd-division/country:us/state:ma/place:paxton`
+    1. `ocd-division/country:us/state:ma/place:rutland`
+    1. `ocd-division/country:us/state:ma/place:sheffield`
+    1. `ocd-division/country:us/state:ma/place:sterling`
+    1. `ocd-division/country:us/state:ma/place:windsor`
 1. 2019-05-13
     1. `ocd-division/country:us/state:fl/place:north_miami`
+    1. `ocd-division/country:us/state:fl/place:sweetwater`
+    1. `ocd-division/country:us/state:ma/place:dennis`
+    1. `ocd-division/country:us/state:ma/place:east_brookfield`
+    1. `ocd-division/country:us/state:ma/place:great_barrington`
+    1. `ocd-division/country:us/state:ma/place:hopedale`
+    1. `ocd-division/country:us/state:ma/place:mansfield`
+    1. `ocd-division/country:us/state:ma/place:marblehead`
+    1. `ocd-division/country:us/state:ma/place:mendon`
+    1. `ocd-division/country:us/state:ma/place:newbury`
+    1. `ocd-division/country:us/state:ma/place:northborough`
+    1. `ocd-division/country:us/state:ma/place:rowley`
+    1. `ocd-division/country:us/state:ma/place:salisbury`
+    1. `ocd-division/country:us/state:ma/place:sherborn`
+    1. `ocd-division/country:us/state:ma/place:southborough`
+    1. `ocd-division/country:us/state:ma/place:southwick`
+    1. `ocd-division/country:us/state:ma/place:stow`
+    1. `ocd-division/country:us/state:ma/place:truro`
+    1. `ocd-division/country:us/state:ma/place:tyngsborough`
+    1. `ocd-division/country:us/state:ma/place:upton`
+    1. `ocd-division/country:us/state:ma/place:williamstown`
+    1. `ocd-division/country:us/state:ne/place:decatur`
+    1. `ocd-division/country:us/state:ne/place:lexington`
+    1. `ocd-division/country:us/state:ne/place:oakland`
+    1. `ocd-division/country:us/state:nj/place:avalon`
+    1. `ocd-division/country:us/state:nj/place:mount_ephraim`
+    1. `ocd-division/country:us/state:nj/place:passaic`
+    1. `ocd-division/country:us/state:nj/place:sea_isle_city`
+    1. `ocd-division/country:us/state:ok/place:cedar_valley`
+    1. `ocd-division/country:us/state:ok/place:covington`
+    1. `ocd-division/country:us/state:ok/place:dewey`
+    1. `ocd-division/country:us/state:ok/place:gore`
+    1. `ocd-division/country:us/state:ok/place:mannford`
+    1. `ocd-division/country:us/state:ok/place:muskogee`
+    1. `ocd-division/country:us/state:ok/place:shawnee`
+    1. `ocd-division/country:us/state:ok/place:wagoner`
+    1. `ocd-division/country:us/state:ok/place:wapanucka`
     1. `ocd-division/country:us/state:sc/place:bishopville`
     1. `ocd-division/country:us/state:sc/place:forest_acres`
     1. `ocd-division/country:us/state:tn/place:pigeon_forge`
+1. 2019-05-14
+    1. `ocd-division/country:us/state:ma/place:aquinnah`
+    1. `ocd-division/country:us/state:ma/place:savoy`
+1. 2019-05-15
+    1. `ocd-division/country:us/state:ma/place:chatham`
+    1. `ocd-division/country:us/state:ma/place:conway`
 1. 2019-05-17
+    1. `ocd-division/country:us/state:ma/place:halifax`
+    1. `ocd-division/country:us/state:ma/place:hanson`
+    1. `ocd-division/country:us/state:ma/place:huntington`
+    1. `ocd-division/country:us/state:ma/place:leyden`
+    1. `ocd-division/country:us/state:ma/place:lunenburg`
+    1. `ocd-division/country:us/state:ma/place:norwell`
+    1. `ocd-division/country:us/state:ma/place:pembroke`
+    1. `ocd-division/country:us/state:ma/place:plymouth`
+    1. `ocd-division/country:us/state:ma/place:plympton`
+    1. `ocd-division/country:us/state:ma/place:scituate`
+    1. `ocd-division/country:us/state:ma/place:whitman`
+    1. `ocd-division/country:us/state:ma/place:wilbraham`
     1. `ocd-division/country:us/state:tn/place:mcewen`
+1. 2019-05-19
+    1. `ocd-division/country:us/state:ma/place:belchertown`
+    1. `ocd-division/country:us/state:ma/place:dover`
+    1. `ocd-division/country:us/state:ma/place:gill`
+    1. `ocd-division/country:us/state:ma/place:granby`
+    1. `ocd-division/country:us/state:ma/place:hopkinton`
+    1. `ocd-division/country:us/state:ma/place:hull`
+    1. `ocd-division/country:us/state:ma/place:montague`
+    1. `ocd-division/country:us/state:ma/place:oakham`
+    1. `ocd-division/country:us/state:ma/place:phillipston`
+    1. `ocd-division/country:us/state:ma/place:sandisfield`
+    1. `ocd-division/country:us/state:ma/place:shelburne`
+    1. `ocd-division/country:us/state:ma/place:templeton`
+    1. `ocd-division/country:us/state:ma/place:tyringham`
+    1. `ocd-division/country:us/state:ma/place:warwick`
 1. 2019-05-20
+    1. `ocd-division/country:us/state:az/place:chino_valley`
+    1. `ocd-division/country:us/state:az/place:san_luis`
+    1. `ocd-division/country:us/state:az/place:tusayan`
+    1. `ocd-division/country:us/state:az/place:wickenburg`
+    1. `ocd-division/country:us/state:id/place:bovill`
+    1. `ocd-division/country:us/state:id/place:georgetown`
+    1. `ocd-division/country:us/state:id/place:grand_view`
+    1. `ocd-division/country:us/state:id/place:hailey`
+    1. `ocd-division/country:us/state:id/place:kooskia`
+    1. `ocd-division/country:us/state:id/place:mackay`
+    1. `ocd-division/country:us/state:id/place:moscow`
+    1. `ocd-division/country:us/state:id/place:twin_falls`
+    1. `ocd-division/country:us/state:ky`
+    1. `ocd-division/country:us/state:ma/place:alford`
+    1. `ocd-division/country:us/state:ma/place:ashland`
+    1. `ocd-division/country:us/state:ma/place:auburn`
+    1. `ocd-division/country:us/state:ma/place:bourne`
+    1. `ocd-division/country:us/state:ma/place:boxborough`
+    1. `ocd-division/country:us/state:ma/place:boxford`
+    1. `ocd-division/country:us/state:ma/place:brewster`
+    1. `ocd-division/country:us/state:ma/place:falmouth`
+    1. `ocd-division/country:us/state:ma/place:grafton`
+    1. `ocd-division/country:us/state:ma/place:groton`
+    1. `ocd-division/country:us/state:ma/place:harwich`
+    1. `ocd-division/country:us/state:ma/place:hatfield`
+    1. `ocd-division/country:us/state:ma/place:ipswich`
+    1. `ocd-division/country:us/state:ma/place:mashpee`
+    1. `ocd-division/country:us/state:ma/place:mattapoisett`
+    1. `ocd-division/country:us/state:ma/place:medway`
+    1. `ocd-division/country:us/state:ma/place:middleton`
+    1. `ocd-division/country:us/state:ma/place:northbridge`
+    1. `ocd-division/country:us/state:ma/place:orleans`
+    1. `ocd-division/country:us/state:ma/place:oxford`
+    1. `ocd-division/country:us/state:ma/place:sharon`
+    1. `ocd-division/country:us/state:ma/place:southampton`
+    1. `ocd-division/country:us/state:ma/place:stockbridge`
+    1. `ocd-division/country:us/state:ma/place:uxbridge`
+    1. `ocd-division/country:us/state:ma/place:yarmouth`
+    1. `ocd-division/country:us/state:or`
+    1. `ocd-division/country:us/state:pa`
     1. `ocd-division/country:us/state:tn/place:bluff_city`
     1. `ocd-division/country:us/state:tn/place:bolivar`
     1. `ocd-division/country:us/state:tn/place:bristol`
     1. `ocd-division/country:us/state:tn/place:gatlinburg`
     1. `ocd-division/country:us/state:tn/place:kingsport`
+1. 2019-05-21
+    1. `ocd-division/country:us/state:ma/place:wales`
+1. 2019-05-22
+    1. `ocd-division/country:us/state:wv/place:charles_town`
+1. 2019-05-27
+    1. `ocd-division/country:us/state:ma/place:charlemont`
+    1. `ocd-division/country:us/state:ma/place:clarksburg`
+    1. `ocd-division/country:us/state:ma/place:otis`
+    1. `ocd-division/country:us/state:ma/place:sutton`
+1. 2019-06-10
+    1. `ocd-division/country:us/state:ma/place:rockport`
+1. 2019-06-17
+    1. `ocd-division/country:us/state:ma/place:provincetown`

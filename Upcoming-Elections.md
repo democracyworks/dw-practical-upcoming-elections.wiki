@@ -1,7 +1,5 @@
 The following OCD-IDs will return an upcoming election until the dates they are listed under...
 
-1. 2019-07-22
-    1. `ocd-division/country:us/state:al/place:auburn`
 1. 2019-07-31
     1. `ocd-division/country:us/state:tn/place:cowan`
     1. `ocd-division/country:us/state:tn/place:decherd`
@@ -21,7 +19,9 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:ks/place:columbus`
     1. `ocd-division/country:us/state:ks/place:erie`
     1. `ocd-division/country:us/state:ks/place:eureka`
+    1. `ocd-division/country:us/state:ks/place:fort_scott`
     1. `ocd-division/country:us/state:ks/place:horton`
+    1. `ocd-division/country:us/state:ks/place:parsons`
     1. `ocd-division/country:us/state:ks/place:wichita`
     1. `ocd-division/country:us/state:mi/place:adrian`
     1. `ocd-division/country:us/state:mi/place:allen_park`
@@ -74,9 +74,11 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:mo/place:senath`
     1. `ocd-division/country:us/state:mo/place:westwood`
     1. `ocd-division/country:us/state:ms`
+    1. `ocd-division/country:us/state:ri/place:woonsocket`
     1. `ocd-division/country:us/state:wa/place:battle_ground`
     1. `ocd-division/country:us/state:wa/place:burlington`
     1. `ocd-division/country:us/state:wa/place:castle_rock`
+    1. `ocd-division/country:us/state:wa/place:centralia`
     1. `ocd-division/country:us/state:wa/place:chewelah`
     1. `ocd-division/country:us/state:wa/place:cosmopolis`
     1. `ocd-division/country:us/state:wa/place:dayton`
@@ -92,6 +94,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:wa/place:olympia`
     1. `ocd-division/country:us/state:wa/place:oroville`
     1. `ocd-division/country:us/state:wa/place:pasco`
+    1. `ocd-division/country:us/state:wa/place:pe_ell`
     1. `ocd-division/country:us/state:wa/place:port_angeles`
     1. `ocd-division/country:us/state:wa/place:republic`
     1. `ocd-division/country:us/state:wa/place:selah`
@@ -99,12 +102,18 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:wa/place:soap_lake`
     1. `ocd-division/country:us/state:wa/place:sunnyside`
     1. `ocd-division/country:us/state:wa/place:tonasket`
+    1. `ocd-division/country:us/state:wa/place:vader`
     1. `ocd-division/country:us/state:wa/place:vancouver`
     1. `ocd-division/country:us/state:wa/place:walla_walla`
     1. `ocd-division/country:us/state:wa/place:wapato`
+    1. `ocd-division/country:us/state:wa/place:winlock`
     1. `ocd-division/country:us/state:wa/place:yacolt`
     1. `ocd-division/country:us/state:wa/place:yelm`
 1. 2019-08-12
+    1. `ocd-division/country:us/state:al/place:enterprise`
+    1. `ocd-division/country:us/state:ar/place:dyer`
+    1. `ocd-division/country:us/state:ar/place:rudy`
+    1. `ocd-division/country:us/state:fl/place:monticello`
     1. `ocd-division/country:us/state:mn/place:bloomington`
     1. `ocd-division/country:us/state:mn/place:dassel`
     1. `ocd-division/country:us/state:mn/place:duluth`
@@ -113,11 +122,54 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:mn/place:maple_plain`
     1. `ocd-division/country:us/state:mn/place:ramsey`
     1. `ocd-division/country:us/state:mn/place:truman`
+    1. `ocd-division/country:us/state:ok/place:alva`
+    1. `ocd-division/country:us/state:ok/place:chouteau`
+    1. `ocd-division/country:us/state:ok/place:hallett`
+    1. `ocd-division/country:us/state:ok/place:hominy`
+    1. `ocd-division/country:us/state:ok/place:inola`
+    1. `ocd-division/country:us/state:ok/place:locust_grove`
+    1. `ocd-division/country:us/state:ok/place:ochelata`
+    1. `ocd-division/country:us/state:ok/place:salina`
+    1. `ocd-division/country:us/state:ok/place:soper`
+    1. `ocd-division/country:us/state:ok/place:terlton`
+    1. `ocd-division/country:us/state:ok/place:waynoka`
     1. `ocd-division/country:us/state:sc/place:ridge_spring`
     1. `ocd-division/country:us/state:sc/place:ward`
+    1. `ocd-division/country:us/state:ut/place:enterprise`
+    1. `ocd-division/country:us/state:ut/place:scipio`
 1. 2019-08-26
     1. `ocd-division/country:us/state:al/place:montgomery`
     1. `ocd-division/country:us/state:al/place:talladega`
     1. `ocd-division/country:us/state:az/place:prescott`
     1. `ocd-division/country:us/state:az/place:yuma`
+    1. `ocd-division/country:us/state:fl/place:blountstown`
+    1. `ocd-division/country:us/state:fl/place:jacob_city`
+    1. `ocd-division/country:us/state:fl/place:lake_helen`
+    1. `ocd-division/country:us/state:fl/place:ponce_inlet`
+    1. `ocd-division/country:us/state:id/place:middleton`
+    1. `ocd-division/country:us/state:id/place:parma`
     1. `ocd-division/country:us/state:tn/place:knoxville`
+1. 2019-09-02
+    1. `ocd-division/country:us/state:fl/place:apalachicola`
+1. 2019-09-09
+    1. `ocd-division/country:us/state:ct/place:new_haven`
+    1. `ocd-division/country:us/state:fl/place:bronson`
+    1. `ocd-division/country:us/state:fl/place:glen_st_mary`
+    1. `ocd-division/country:us/state:fl/place:virginia_gardens`
+    1. `ocd-division/country:us/state:nc/place:charlotte`
+    1. `ocd-division/country:us/state:oh/place:barberton`
+    1. `ocd-division/country:us/state:oh/place:brook_park`
+    1. `ocd-division/country:us/state:oh/place:maple_heights`
+    1. `ocd-division/country:us/state:oh/place:maumee`
+    1. `ocd-division/country:us/state:oh/place:oregon`
+    1. `ocd-division/country:us/state:oh/place:sylvania`
+    1. `ocd-division/country:us/state:oh/place:toledo`
+    1. `ocd-division/country:us/state:sc/place:orangeburg`
+1. 2019-09-11
+    1. `ocd-division/country:us/state:tn/place:lexington`
+1. 2019-09-16
+    1. `ocd-division/country:us/state:fl/place:ocala`
+1. 2019-09-18
+    1. `ocd-division/country:us/state:tn/place:arlington`
+1. 2019-09-25
+    1. `ocd-division/country:us/state:tn/place:dickson`

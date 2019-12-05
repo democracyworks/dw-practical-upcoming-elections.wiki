@@ -1,43 +1,12 @@
 The following OCD-IDs will return an upcoming election until the dates they are listed under...
 
-1. 2019-11-25
-    1. `ocd-division/country:us/state:ct/place:brooklyn`
-    1. `ocd-division/country:us/state:fl/place:everglades`
-1. 2019-12-02
-    1. `ocd-division/country:us/state:fl/place:lakeland`
-    1. `ocd-division/country:us/state:fl/place:otter_creek`
-    1. `ocd-division/country:us/state:fl/place:winter_haven`
-    1. `ocd-division/country:us/state:ga/place:albany`
-    1. `ocd-division/country:us/state:ga/place:andersonville`
-    1. `ocd-division/country:us/state:ga/place:blakely`
-    1. `ocd-division/country:us/state:ga/place:brunswick`
-    1. `ocd-division/country:us/state:ga/place:cairo`
-    1. `ocd-division/country:us/state:ga/place:college_park`
-    1. `ocd-division/country:us/state:ga/place:doraville`
-    1. `ocd-division/country:us/state:ga/place:fayetteville`
-    1. `ocd-division/country:us/state:ga/place:guyton`
-    1. `ocd-division/country:us/state:ga/place:nashville`
-    1. `ocd-division/country:us/state:ga/place:richmond_hill`
-    1. `ocd-division/country:us/state:ga/place:sardis`
-    1. `ocd-division/country:us/state:ga/place:savannah`
-    1. `ocd-division/country:us/state:ga/place:smyrna`
-    1. `ocd-division/country:us/state:ga/place:snellville`
-    1. `ocd-division/country:us/state:ga/place:valdosta`
-    1. `ocd-division/country:us/state:ga/place:vienna`
-    1. `ocd-division/country:us/state:ga/place:warner_robins`
-    1. `ocd-division/country:us/state:ia/place:charter_oak`
-    1. `ocd-division/country:us/state:ia/place:des_moines`
-    1. `ocd-division/country:us/state:ia/place:estherville`
-    1. `ocd-division/country:us/state:ia/place:fairfield`
-    1. `ocd-division/country:us/state:ia/place:orange_city`
-    1. `ocd-division/country:us/state:id/place:boise_city`
-    1. `ocd-division/country:us/state:id/place:caldwell`
 1. 2019-12-06
     1. `ocd-division/country:us/state:de/place:dagsboro`
     1. `ocd-division/country:us/state:tn/place:ashland_city`
     1. `ocd-division/country:us/state:tn/place:pikeville`
     1. `ocd-division/country:us/state:tx/place:alamo`
 1. 2019-12-09
+    1. `ocd-division/country:us/state:al/place:huntsville`
     1. `ocd-division/country:us/state:tx/place:edinburg`
     1. `ocd-division/country:us/state:tx/place:la_joya`
 1. 2019-12-13
@@ -48,3 +17,9 @@ The following OCD-IDs will return an upcoming election until the dates they are 
 1. 2019-12-16
     1. `ocd-division/country:us/state:tx/place:robstown`
     1. `ocd-division/country:us/state:tx/place:slaton`
+1. 2020-01-06
+    1. `ocd-division/country:us/state:me/place:kennebunkport`
+1. 2020-01-13
+    1. `ocd-division/country:us/state:ok/place:sapulpa`
+1. 2020-01-27
+    1. `ocd-division/country:us/state:tx/place:college_station`

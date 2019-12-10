@@ -1,10 +1,5 @@
 The following OCD-IDs will return an upcoming election until the dates they are listed under...
 
-1. 2019-12-06
-    1. `ocd-division/country:us/state:de/place:dagsboro`
-    1. `ocd-division/country:us/state:tn/place:ashland_city`
-    1. `ocd-division/country:us/state:tn/place:pikeville`
-    1. `ocd-division/country:us/state:tx/place:alamo`
 1. 2019-12-09
     1. `ocd-division/country:us/state:al/place:huntsville`
     1. `ocd-division/country:us/state:tx/place:edinburg`

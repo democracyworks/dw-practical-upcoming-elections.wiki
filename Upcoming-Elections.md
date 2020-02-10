@@ -1,7 +1,5 @@
-The following OCD-IDs will return an upcoming election until the dates they are listed under...
+The following OCD-IDs will return an upcoming election until the dates they are listed under. The election dates for those jurisdictions are the following day.
 
-1. 2020-01-31
-    1. `ocd-division/country:us/state:tx/place:sachse`
 1. 2020-02-10
     1. `ocd-division/country:us/state:fl/place:south_miami`
     1. `ocd-division/country:us/state:nh`
@@ -12,7 +10,10 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:wa/place:roslyn`
     1. `ocd-division/country:us/state:wa/place:yakima`
 1. 2020-02-17
+    1. `ocd-division/country:us/state:fl/place:florida_city`
     1. `ocd-division/country:us/state:wi`
+1. 2020-02-20
+    1. `ocd-division/country:us/state:fl/place:indian_creek`
 1. 2020-02-28
     1. `ocd-division/country:us/state:sc`
 1. 2020-03-02
@@ -35,6 +36,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:az/place:douglas`
     1. `ocd-division/country:us/state:az/place:tempe`
     1. `ocd-division/country:us/state:id`
+    1. `ocd-division/country:us/state:mi`
     1. `ocd-division/country:us/state:mo`
     1. `ocd-division/country:us/state:ms`
     1. `ocd-division/country:us/state:wa`
@@ -43,3 +45,4 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:fl`
     1. `ocd-division/country:us/state:il`
     1. `ocd-division/country:us/state:oh`
+

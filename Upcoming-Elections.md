@@ -1,102 +1,11 @@
 The following OCD-IDs will return an upcoming election until the dates they are listed under. The election dates for those jurisdictions are the following day.
 
-1. 2020-03-02
-    1. `ocd-division/country:us/state:al`
-    1. `ocd-division/country:us/state:ar`
-    1. `ocd-division/country:us/state:ca`
-    1. `ocd-division/country:us/state:co`
-    1. `ocd-division/country:us/state:ma`
-    1. `ocd-division/country:us/state:me`
-    1. `ocd-division/country:us/state:mn`
-    1. `ocd-division/country:us/state:nc`
-    1. `ocd-division/country:us/state:nm/place:artesia`
-    1. `ocd-division/country:us/state:nm/place:aztec`
-    1. `ocd-division/country:us/state:nm/place:bernalillo`
-    1. `ocd-division/country:us/state:nm/place:bloomfield`
-    1. `ocd-division/country:us/state:nm/place:bosque_farms`
-    1. `ocd-division/country:us/state:nm/place:causey`
-    1. `ocd-division/country:us/state:nm/place:chama`
-    1. `ocd-division/country:us/state:nm/place:clovis`
-    1. `ocd-division/country:us/state:nm/place:corrales`
-    1. `ocd-division/country:us/state:nm/place:cuba`
-    1. `ocd-division/country:us/state:nm/place:dora`
-    1. `ocd-division/country:us/state:nm/place:elida`
-    1. `ocd-division/country:us/state:nm/place:floyd`
-    1. `ocd-division/country:us/state:nm/place:gallup`
-    1. `ocd-division/country:us/state:nm/place:grants`
-    1. `ocd-division/country:us/state:nm/place:hobbs`
-    1. `ocd-division/country:us/state:nm/place:jal`
-    1. `ocd-division/country:us/state:nm/place:jemez_springs`
-    1. `ocd-division/country:us/state:nm/place:las_vegas`
-    1. `ocd-division/country:us/state:nm/place:milan`
-    1. `ocd-division/country:us/state:nm/place:portales`
-    1. `ocd-division/country:us/state:nm/place:questa`
-    1. `ocd-division/country:us/state:nm/place:rio_rancho`
-    1. `ocd-division/country:us/state:nm/place:roswell`
-    1. `ocd-division/country:us/state:nm/place:ruidoso`
-    1. `ocd-division/country:us/state:nm/place:ruidoso_downs`
-    1. `ocd-division/country:us/state:nm/place:san_ysidro`
-    1. `ocd-division/country:us/state:nm/place:santa_rosa`
-    1. `ocd-division/country:us/state:nm/place:taos`
-    1. `ocd-division/country:us/state:nm/place:taos_ski_valley`
-    1. `ocd-division/country:us/state:nm/place:texico`
-    1. `ocd-division/country:us/state:nm/place:truth_or_consequences`
-    1. `ocd-division/country:us/state:ok`
-    1. `ocd-division/country:us/state:sc/place:awendaw`
-    1. `ocd-division/country:us/state:sc/place:irmo`
-    1. `ocd-division/country:us/state:sc/place:walhalla`
-    1. `ocd-division/country:us/state:tn`
-    1. `ocd-division/country:us/state:tx`
-    1. `ocd-division/country:us/state:ut`
-    1. `ocd-division/country:us/state:va`
-    1. `ocd-division/country:us/state:vt`
-1. 2020-03-04
-    1. `ocd-division/country:us/state:ms/place:saltillo`
-1. 2020-03-09
-    1. `ocd-division/country:us/state:az/place:chandler`
-    1. `ocd-division/country:us/state:az/place:douglas`
-    1. `ocd-division/country:us/state:az/place:tempe`
-    1. `ocd-division/country:us/state:fl/place:sebring`
-    1. `ocd-division/country:us/state:id`
-    1. `ocd-division/country:us/state:mi`
-    1. `ocd-division/country:us/state:mo`
-    1. `ocd-division/country:us/state:ms`
-    1. `ocd-division/country:us/state:wa`
-1. 2020-03-16
-    1. `ocd-division/country:us/state:az`
-    1. `ocd-division/country:us/state:fl`
-    1. `ocd-division/country:us/state:il`
-    1. `ocd-division/country:us/state:oh`
-1. 2020-03-23
-    1. `ocd-division/country:us/state:ga`
-1. 2020-03-30
-    1. `ocd-division/country:us/state:sc/place:pelzer`
-    1. `ocd-division/country:us/state:sc/place:turbeville`
-1. 2020-04-03
-    1. `ocd-division/country:us/state:la`
-1. 2020-04-06
-    1. `ocd-division/country:us/state:ok/place:bartlesville`
-    1. `ocd-division/country:us/state:ok/place:dewey`
-    1. `ocd-division/country:us/state:ok/place:duncan`
-    1. `ocd-division/country:us/state:ok/place:miami`
-    1. `ocd-division/country:us/state:ok/place:moore`
-    1. `ocd-division/country:us/state:ok/place:roff`
-    1. `ocd-division/country:us/state:ok/place:waynoka`
-    1. `ocd-division/country:us/state:ok/place:wellston`
-    1. `ocd-division/country:us/state:sc/place:anderson`
-    1. `ocd-division/country:us/state:sc/place:folly_beach`
-    1. `ocd-division/country:us/state:sc/place:furman`
-    1. `ocd-division/country:us/state:sc/place:great_falls`
-    1. `ocd-division/country:us/state:sc/place:hampton`
-    1. `ocd-division/country:us/state:sc/place:manning`
-    1. `ocd-division/country:us/state:sc/place:scotia`
-    1. `ocd-division/country:us/state:sc/place:summerton`
-    1. `ocd-division/country:us/state:sc/place:varnville`
-    1. `ocd-division/country:us/state:wi`
 1. 2020-04-27
-    1. `ocd-division/country:us/state:ct`
-    1. `ocd-division/country:us/state:de`
-    1. `ocd-division/country:us/state:md`
-    1. `ocd-division/country:us/state:ny`
+    1. `ocd-division/country:us/state:fl/place:havana`
+    1. `ocd-division/country:us/state:fl/place:midway`
+1. 2020-05-18
+    1. `ocd-division/country:us/state:or`
+1. 2020-06-19
+    1. `ocd-division/country:us/state:la`
 
 

@@ -3,9 +3,11 @@ The following OCD-IDs will return an upcoming election until the dates they are 
 1. 2020-04-27
     1. `ocd-division/country:us/state:fl/place:havana`
     1. `ocd-division/country:us/state:fl/place:midway`
+    1. `ocd-division/country:us/state:wa/place:brewster`
+    1. `ocd-division/country:us/state:wa/place:cle_elum`
+    1. `ocd-division/country:us/state:wa/place:pateros`
 1. 2020-05-18
     1. `ocd-division/country:us/state:or`
-1. 2020-06-19
-    1. `ocd-division/country:us/state:la`
+
 
 

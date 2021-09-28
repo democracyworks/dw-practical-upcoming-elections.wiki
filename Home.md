@@ -1,1 +1,3 @@
-Welcome to the dw-practical-upcoming-elections wiki!
+# Welcome!
+
+You are probably looking for the [list of upcoming elections](Upcoming Elections).

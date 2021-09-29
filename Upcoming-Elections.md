@@ -1,803 +1,826 @@
 # OCD IDs for upcoming elections by date
-This document is automatically generated.
-1. **2021-09-28**
-  - `ocd-division/country:us/state:ma/place:northampton`
-  - `ocd-division/country:us/state:tx/sldl:10`
-  - `ocd-division/country:us/state:tx/sldl:118`
-1. **2021-09-30**
-  - `ocd-division/country:us/state:tn/place:dickson`
-1. **2021-10-02**
-  - `ocd-division/country:us/state:tn/place:centerville`
-1. **2021-10-04**
-  - `ocd-division/country:us/state:md/place:bladensburg`
-1. **2021-10-05**
-  - `ocd-division/country:us/state:ak/borough:fairbanks_north_star`
-  - `ocd-division/country:us/state:fl/place:homestead`
-  - `ocd-division/country:us/state:ia/place:council_bluffs`
-  - `ocd-division/country:us/state:nc/place:burlington`
-  - `ocd-division/country:us/state:nc/place:durham`
-  - `ocd-division/country:us/state:nc/place:hendersonville`
-  - `ocd-division/country:us/state:nc/place:jamestown`
-  - `ocd-division/country:us/state:nc/place:mooresville`
-  - `ocd-division/country:us/state:nc/place:roxboro`
-  - `ocd-division/country:us/state:nc/place:southern_pines`
-  - `ocd-division/country:us/state:ri/place:east_greenwich`
-1. **2021-10-12**
-  - `ocd-division/country:us/state:ok/county:alfalfa/school_district:timberlake`
-  - `ocd-division/country:us/state:ok/county:bryan`
-  - `ocd-division/country:us/state:ok/county:canadian/school_district:banner`
-  - `ocd-division/country:us/state:ok/county:grady/school_district:tuttle`
-  - `ocd-division/country:us/state:ok/county:hughes/school_district:calvin`
-  - `ocd-division/country:us/state:ok/county:hughes/school_district:moss`
-  - `ocd-division/country:us/state:ok/county:kay/school_district:ponca_city`
-  - `ocd-division/country:us/state:ok/county:mcclain/school_district:washington`
-  - `ocd-division/country:us/state:ok/county:mccurtain/school_district:broken_bow`
-  - `ocd-division/country:us/state:ok/county:seminole/school_district:strother`
-  - `ocd-division/country:us/state:ok/county:sequoyah/school_district:sallisaw`
-  - `ocd-division/country:us/state:ok/county:texas/school_district:guymon`
-  - `ocd-division/country:us/state:ok/place:binger`
-  - `ocd-division/country:us/state:ok/place:clayton`
-  - `ocd-division/country:us/state:ok/place:edmond`
-  - `ocd-division/country:us/state:ok/place:hammon`
-  - `ocd-division/country:us/state:ok/place:heavener`
-  - `ocd-division/country:us/state:ok/place:howe`
-  - `ocd-division/country:us/state:ok/place:noble`
-  - `ocd-division/country:us/state:ok/place:slaughterville`
-1. **2021-10-19**
-  - `ocd-division/country:us/state:sc/place:rock_hill`
-1. **2021-11-02**
-  - `ocd-division/country:us/state:az/county:apache/school_district:round_valley_unified_district`
-  - `ocd-division/country:us/state:az/county:apache/school_district:window_rock_unified_district`
-  - `ocd-division/country:us/state:az/county:cochise/school_district:willcox_unified_district`
-  - `ocd-division/country:us/state:az/county:coconino/school_district:williams_unified_district`
-  - `ocd-division/country:us/state:az/county:greenlee/school_district:duncan_unified_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:agua_fria_union_high_school_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:arlington_elementary_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:buckeye_elementary_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:buckeye_union_high_school_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:cave_creek_unified_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:chandler_unified_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:fountain_hills_unified_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:gila_bend_unified_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:higley_unified_school_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:isaac_elementary_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:kyrene_elementary_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:liberty_elementary_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:litchfield_elementary_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:littleton_elementary_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:pendergast_elementary_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:phoenix_elementary_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:phoenix_union_high_school_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:queen_creek_unified_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:riverside_elementary_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:roosevelt_elementary_district`
-  - `ocd-division/country:us/state:az/county:maricopa/school_district:tolleson_union_high_school_district`
-  - `ocd-division/country:us/state:az/county:mohave/school_district:mohave_valley_elementary_district`
-  - `ocd-division/country:us/state:az/county:pima/school_district:vail_unified_district`
-  - `ocd-division/country:us/state:az/county:pinal/school_district:maricopa_unified_school_district`
-  - `ocd-division/country:us/state:az/county:pinal/school_district:santa_cruz_valley_union_high_school_district`
-  - `ocd-division/country:us/state:az/county:yavapai/school_district:cottonwood-oak_creek_elementary_district`
-  - `ocd-division/country:us/state:az/county:yavapai/school_district:mingus_union_high_school_district`
-  - `ocd-division/country:us/state:az/place:chandler`
-  - `ocd-division/country:us/state:az/place:gilbert`
-  - `ocd-division/country:us/state:az/place:pinetop-lakeside`
-  - `ocd-division/country:us/state:az/place:prescott`
-  - `ocd-division/country:us/state:az/place:scottsdale`
-  - `ocd-division/country:us/state:az/place:surprise`
-  - `ocd-division/country:us/state:az/place:tucson`
-  - `ocd-division/country:us/state:fl/cd:20`
-  - `ocd-division/country:us/state:fl/county:manatee`
-  - `ocd-division/country:us/state:fl/place:auburndale`
-  - `ocd-division/country:us/state:fl/place:cape_canaveral`
-  - `ocd-division/country:us/state:fl/place:fellsmere`
-  - `ocd-division/country:us/state:fl/place:fort_meade`
-  - `ocd-division/country:us/state:fl/place:greenville`
-  - `ocd-division/country:us/state:fl/place:groveland`
-  - `ocd-division/country:us/state:fl/place:hialeah`
-  - `ocd-division/country:us/state:fl/place:homestead`
-  - `ocd-division/country:us/state:fl/place:indialantic`
-  - `ocd-division/country:us/state:fl/place:indian_harbour_beach`
-  - `ocd-division/country:us/state:fl/place:lady_lake`
-  - `ocd-division/country:us/state:fl/place:lake_helen`
-  - `ocd-division/country:us/state:fl/place:lake_mary`
-  - `ocd-division/country:us/state:fl/place:lakeland`
-  - `ocd-division/country:us/state:fl/place:longboat_key`
-  - `ocd-division/country:us/state:fl/place:marathon`
-  - `ocd-division/country:us/state:fl/place:melbourne_beach`
-  - `ocd-division/country:us/state:fl/place:melbourne_village`
-  - `ocd-division/country:us/state:fl/place:miami`
-  - `ocd-division/country:us/state:fl/place:miami_beach`
-  - `ocd-division/country:us/state:fl/place:montverde`
-  - `ocd-division/country:us/state:fl/place:mount_dora`
-  - `ocd-division/country:us/state:fl/place:oviedo`
-  - `ocd-division/country:us/state:fl/place:palm_shores`
-  - `ocd-division/country:us/state:fl/place:rockledge`
-  - `ocd-division/country:us/state:fl/place:sebastian`
-  - `ocd-division/country:us/state:fl/place:st_petersburg`
-  - `ocd-division/country:us/state:fl/place:tavares`
-  - `ocd-division/country:us/state:fl/place:venice`
-  - `ocd-division/country:us/state:fl/place:vero_beach`
-  - `ocd-division/country:us/state:fl/place:winter_haven`
-  - `ocd-division/country:us/state:md/place:annapolis`
-  - `ocd-division/country:us/state:md/place:frederick`
-  - `ocd-division/country:us/state:mn/place:aurora`
-  - `ocd-division/country:us/state:mn/place:benson`
-  - `ocd-division/country:us/state:mn/place:bloomington`
-  - `ocd-division/country:us/state:mn/place:circle_pines`
-  - `ocd-division/country:us/state:mn/place:cottage_grove`
-  - `ocd-division/country:us/state:mn/place:duluth`
-  - `ocd-division/country:us/state:mn/place:falcon_heights`
-  - `ocd-division/country:us/state:mn/place:golden_valley`
-  - `ocd-division/country:us/state:mn/place:hopkins`
-  - `ocd-division/country:us/state:mn/place:independence`
-  - `ocd-division/country:us/state:mn/place:lakeville`
-  - `ocd-division/country:us/state:mn/place:lino_lakes`
-  - `ocd-division/country:us/state:mn/place:lonsdale`
-  - `ocd-division/country:us/state:mn/place:mahtomedi`
-  - `ocd-division/country:us/state:mn/place:minneapolis`
-  - `ocd-division/country:us/state:mn/place:minnetonka`
-  - `ocd-division/country:us/state:mn/place:rushford`
-  - `ocd-division/country:us/state:mn/place:sacred_heart`
-  - `ocd-division/country:us/state:mn/place:st_anthony`
-  - `ocd-division/country:us/state:mn/place:st_louis_park/ward:1`
-  - `ocd-division/country:us/state:mn/place:st_louis_park/ward:2`
-  - `ocd-division/country:us/state:mn/place:st_louis_park/ward:3`
-  - `ocd-division/country:us/state:mn/place:st_louis_park/ward:4`
-  - `ocd-division/country:us/state:mn/place:st_paul`
-  - `ocd-division/country:us/state:mn/place:st_paul_park`
-  - `ocd-division/country:us/state:mn/place:st_peter`
-  - `ocd-division/country:us/state:mn/place:white_bear_lake`
-  - `ocd-division/country:us/state:ms/county:adams`
-  - `ocd-division/country:us/state:ms/county:chickasaw`
-  - `ocd-division/country:us/state:ms/county:desoto/council_district:2`
-  - `ocd-division/country:us/state:ms/county:desoto/council_district:3`
-  - `ocd-division/country:us/state:ms/county:george`
-  - `ocd-division/country:us/state:ms/county:greene/council_district:1`
-  - `ocd-division/country:us/state:ms/county:hancock`
-  - `ocd-division/country:us/state:ms/county:hinds`
-  - `ocd-division/country:us/state:ms/county:jackson/council_district:2`
-  - `ocd-division/country:us/state:ms/county:lee/council_district:3`
-  - `ocd-division/country:us/state:ms/county:leflore/council_district:4`
-  - `ocd-division/country:us/state:ms/county:leflore/council_district:5`
-  - `ocd-division/country:us/state:ms/county:marion/council_district:3`
-  - `ocd-division/country:us/state:ms/county:noxubee/council_district:3`
-  - `ocd-division/country:us/state:ms/county:quitman/council_district:1`
-  - `ocd-division/country:us/state:ms/county:quitman/council_district:2`
-  - `ocd-division/country:us/state:ms/county:quitman/council_district:4`
-  - `ocd-division/country:us/state:ms/sldu:32`
-  - `ocd-division/country:us/state:ms/sldu:38`
-  - `ocd-division/country:us/state:mt/county:gallatin`
-  - `ocd-division/country:us/state:mt/county:park`
-  - `ocd-division/country:us/state:mt/place:bainville`
-  - `ocd-division/country:us/state:mt/place:bearcreek`
-  - `ocd-division/country:us/state:mt/place:billings`
-  - `ocd-division/country:us/state:mt/place:boulder`
-  - `ocd-division/country:us/state:mt/place:bridger`
-  - `ocd-division/country:us/state:mt/place:conrad`
-  - `ocd-division/country:us/state:mt/place:denton`
-  - `ocd-division/country:us/state:mt/place:drummond`
-  - `ocd-division/country:us/state:mt/place:east_helena`
-  - `ocd-division/country:us/state:mt/place:glasgow`
-  - `ocd-division/country:us/state:mt/place:grass_range`
-  - `ocd-division/country:us/state:mt/place:great_falls`
-  - `ocd-division/country:us/state:mt/place:hamilton`
-  - `ocd-division/country:us/state:mt/place:helena`
-  - `ocd-division/country:us/state:mt/place:hot_springs`
-  - `ocd-division/country:us/state:mt/place:kevin`
-  - `ocd-division/country:us/state:mt/place:laurel`
-  - `ocd-division/country:us/state:mt/place:lewistown`
-  - `ocd-division/country:us/state:mt/place:missoula`
-  - `ocd-division/country:us/state:mt/place:plains`
-  - `ocd-division/country:us/state:mt/place:polson`
-  - `ocd-division/country:us/state:mt/place:red_lodge`
-  - `ocd-division/country:us/state:mt/place:richey`
-  - `ocd-division/country:us/state:mt/place:ronan`
-  - `ocd-division/country:us/state:mt/place:shelby`
-  - `ocd-division/country:us/state:mt/place:sheridan`
-  - `ocd-division/country:us/state:mt/place:st_ignatius`
-  - `ocd-division/country:us/state:mt/place:stevensville`
-  - `ocd-division/country:us/state:mt/place:sunburst`
-  - `ocd-division/country:us/state:mt/place:virginia_city`
-  - `ocd-division/country:us/state:mt/place:white_sulphur_springs`
-  - `ocd-division/country:us/state:mt/place:whitehall`
-  - `ocd-division/country:us/state:nc/place:aberdeen`
-  - `ocd-division/country:us/state:nc/place:alamance`
-  - `ocd-division/country:us/state:nc/place:angier`
-  - `ocd-division/country:us/state:nc/place:apex`
-  - `ocd-division/country:us/state:nc/place:archer_lodge`
-  - `ocd-division/country:us/state:nc/place:asheboro`
-  - `ocd-division/country:us/state:nc/place:atkinson`
-  - `ocd-division/country:us/state:nc/place:atlantic_beach`
-  - `ocd-division/country:us/state:nc/place:aurora`
-  - `ocd-division/country:us/state:nc/place:autryville`
-  - `ocd-division/country:us/state:nc/place:ayden`
-  - `ocd-division/country:us/state:nc/place:bailey`
-  - `ocd-division/country:us/state:nc/place:bald_head_island`
-  - `ocd-division/country:us/state:nc/place:banner_elk`
-  - `ocd-division/country:us/state:nc/place:bath`
-  - `ocd-division/country:us/state:nc/place:bear_grass`
-  - `ocd-division/country:us/state:nc/place:beaufort`
-  - `ocd-division/country:us/state:nc/place:beech_mountain`
-  - `ocd-division/country:us/state:nc/place:belhaven`
-  - `ocd-division/country:us/state:nc/place:belmont`
-  - `ocd-division/country:us/state:nc/place:belville`
-  - `ocd-division/country:us/state:nc/place:belwood`
-  - `ocd-division/country:us/state:nc/place:benson`
-  - `ocd-division/country:us/state:nc/place:bermuda_run`
-  - `ocd-division/country:us/state:nc/place:bessemer_city`
-  - `ocd-division/country:us/state:nc/place:bethania`
-  - `ocd-division/country:us/state:nc/place:bethel`
-  - `ocd-division/country:us/state:nc/place:beulaville`
-  - `ocd-division/country:us/state:nc/place:biscoe`
-  - `ocd-division/country:us/state:nc/place:black_creek`
-  - `ocd-division/country:us/state:nc/place:bladenboro`
-  - `ocd-division/country:us/state:nc/place:blowing_rock`
-  - `ocd-division/country:us/state:nc/place:boardman`
-  - `ocd-division/country:us/state:nc/place:bogue`
-  - `ocd-division/country:us/state:nc/place:boiling_spring_lakes`
-  - `ocd-division/country:us/state:nc/place:boiling_springs`
-  - `ocd-division/country:us/state:nc/place:bolivia`
-  - `ocd-division/country:us/state:nc/place:bolton`
-  - `ocd-division/country:us/state:nc/place:boone`
-  - `ocd-division/country:us/state:nc/place:bostic`
-  - `ocd-division/country:us/state:nc/place:brevard`
-  - `ocd-division/country:us/state:nc/place:broadway`
-  - `ocd-division/country:us/state:nc/place:brookford`
-  - `ocd-division/country:us/state:nc/place:brunswick`
-  - `ocd-division/country:us/state:nc/place:bryson_city`
-  - `ocd-division/country:us/state:nc/place:bunn`
-  - `ocd-division/country:us/state:nc/place:burgaw`
-  - `ocd-division/country:us/state:nc/place:butner`
-  - `ocd-division/country:us/state:nc/place:cajah~s_mountain`
-  - `ocd-division/country:us/state:nc/place:calabash`
-  - `ocd-division/country:us/state:nc/place:calypso`
-  - `ocd-division/country:us/state:nc/place:candor`
-  - `ocd-division/country:us/state:nc/place:canton`
-  - `ocd-division/country:us/state:nc/place:cape_carteret`
-  - `ocd-division/country:us/state:nc/place:carolina_beach`
-  - `ocd-division/country:us/state:nc/place:carolina_shores`
-  - `ocd-division/country:us/state:nc/place:carrboro`
-  - `ocd-division/country:us/state:nc/place:carthage`
-  - `ocd-division/country:us/state:nc/place:caswell_beach`
-  - `ocd-division/country:us/state:nc/place:catawba`
-  - `ocd-division/country:us/state:nc/place:cedar_point`
-  - `ocd-division/country:us/state:nc/place:cedar_rock`
-  - `ocd-division/country:us/state:nc/place:cerro_gordo`
-  - `ocd-division/country:us/state:nc/place:chadbourn`
-  - `ocd-division/country:us/state:nc/place:chapel_hill`
-  - `ocd-division/country:us/state:nc/place:cherryville`
-  - `ocd-division/country:us/state:nc/place:china_grove`
-  - `ocd-division/country:us/state:nc/place:chocowinity`
-  - `ocd-division/country:us/state:nc/place:claremont`
-  - `ocd-division/country:us/state:nc/place:clarkton`
-  - `ocd-division/country:us/state:nc/place:clayton`
-  - `ocd-division/country:us/state:nc/place:clemmons`
-  - `ocd-division/country:us/state:nc/place:cleveland`
-  - `ocd-division/country:us/state:nc/place:clyde`
-  - `ocd-division/country:us/state:nc/place:coats`
-  - `ocd-division/country:us/state:nc/place:cofield`
-  - `ocd-division/country:us/state:nc/place:columbus`
-  - `ocd-division/country:us/state:nc/place:concord`
-  - `ocd-division/country:us/state:nc/place:connelly_springs`
-  - `ocd-division/country:us/state:nc/place:conover`
-  - `ocd-division/country:us/state:nc/place:cooleemee`
-  - `ocd-division/country:us/state:nc/place:cornelius`
-  - `ocd-division/country:us/state:nc/place:cramerton`
-  - `ocd-division/country:us/state:nc/place:creedmoor`
-  - `ocd-division/country:us/state:nc/place:crossnore`
-  - `ocd-division/country:us/state:nc/place:dallas`
-  - `ocd-division/country:us/state:nc/place:davidson`
-  - `ocd-division/country:us/state:nc/place:denton`
-  - `ocd-division/country:us/state:nc/place:dillsboro`
-  - `ocd-division/country:us/state:nc/place:drexel`
-  - `ocd-division/country:us/state:nc/place:dublin`
-  - `ocd-division/country:us/state:nc/place:duck`
-  - `ocd-division/country:us/state:nc/place:durham`
-  - `ocd-division/country:us/state:nc/place:earl`
-  - `ocd-division/country:us/state:nc/place:east_spencer`
-  - `ocd-division/country:us/state:nc/place:eastover`
-  - `ocd-division/country:us/state:nc/place:eden`
-  - `ocd-division/country:us/state:nc/place:elizabethtown`
-  - `ocd-division/country:us/state:nc/place:elk_park`
-  - `ocd-division/country:us/state:nc/place:ellenboro`
-  - `ocd-division/country:us/state:nc/place:ellerbe`
-  - `ocd-division/country:us/state:nc/place:elm_city`
-  - `ocd-division/country:us/state:nc/place:elon`
-  - `ocd-division/country:us/state:nc/place:emerald_isle`
-  - `ocd-division/country:us/state:nc/place:everetts`
-  - `ocd-division/country:us/state:nc/place:fair_bluff`
-  - `ocd-division/country:us/state:nc/place:fairmont`
-  - `ocd-division/country:us/state:nc/place:fairview`
-  - `ocd-division/country:us/state:nc/place:faison`
-  - `ocd-division/country:us/state:nc/place:faith`
-  - `ocd-division/country:us/state:nc/place:falcon`
-  - `ocd-division/country:us/state:nc/place:fallston`
-  - `ocd-division/country:us/state:nc/place:farmville`
-  - `ocd-division/country:us/state:nc/place:flat_rock`
-  - `ocd-division/country:us/state:nc/place:fletcher`
-  - `ocd-division/country:us/state:nc/place:forest_city`
-  - `ocd-division/country:us/state:nc/place:forest_hills`
-  - `ocd-division/country:us/state:nc/place:fountain`
-  - `ocd-division/country:us/state:nc/place:four_oaks`
-  - `ocd-division/country:us/state:nc/place:franklin`
-  - `ocd-division/country:us/state:nc/place:franklinton`
-  - `ocd-division/country:us/state:nc/place:franklinville`
-  - `ocd-division/country:us/state:nc/place:fuquay-varina`
-  - `ocd-division/country:us/state:nc/place:gamewell`
-  - `ocd-division/country:us/state:nc/place:garland`
-  - `ocd-division/country:us/state:nc/place:garner`
-  - `ocd-division/country:us/state:nc/place:gastonia`
-  - `ocd-division/country:us/state:nc/place:gibsonville`
-  - `ocd-division/country:us/state:nc/place:glen_alpine`
-  - `ocd-division/country:us/state:nc/place:godwin`
-  - `ocd-division/country:us/state:nc/place:goldston`
-  - `ocd-division/country:us/state:nc/place:graham`
-  - `ocd-division/country:us/state:nc/place:granite_falls`
-  - `ocd-division/country:us/state:nc/place:granite_quarry`
-  - `ocd-division/country:us/state:nc/place:green_level`
-  - `ocd-division/country:us/state:nc/place:greenevers`
-  - `ocd-division/country:us/state:nc/place:grifton`
-  - `ocd-division/country:us/state:nc/place:grimesland`
-  - `ocd-division/country:us/state:nc/place:grover`
-  - `ocd-division/country:us/state:nc/place:halifax`
-  - `ocd-division/country:us/state:nc/place:hamilton`
-  - `ocd-division/country:us/state:nc/place:hamlet`
-  - `ocd-division/country:us/state:nc/place:harmony`
-  - `ocd-division/country:us/state:nc/place:harrells`
-  - `ocd-division/country:us/state:nc/place:harrellsville`
-  - `ocd-division/country:us/state:nc/place:harrisburg`
-  - `ocd-division/country:us/state:nc/place:haw_river`
-  - `ocd-division/country:us/state:nc/place:hemby_bridge`
-  - `ocd-division/country:us/state:nc/place:hertford`
-  - `ocd-division/country:us/state:nc/place:high_shoals`
-  - `ocd-division/country:us/state:nc/place:highlands`
-  - `ocd-division/country:us/state:nc/place:hildebran`
-  - `ocd-division/country:us/state:nc/place:hillsborough`
-  - `ocd-division/country:us/state:nc/place:hobgood`
-  - `ocd-division/country:us/state:nc/place:hoffman`
-  - `ocd-division/country:us/state:nc/place:holden_beach`
-  - `ocd-division/country:us/state:nc/place:holly_ridge`
-  - `ocd-division/country:us/state:nc/place:holly_springs`
-  - `ocd-division/country:us/state:nc/place:hookerton`
-  - `ocd-division/country:us/state:nc/place:hope_mills`
-  - `ocd-division/country:us/state:nc/place:hudson`
-  - `ocd-division/country:us/state:nc/place:huntersville`
-  - `ocd-division/country:us/state:nc/place:indian_beach`
-  - `ocd-division/country:us/state:nc/place:indian_trail`
-  - `ocd-division/country:us/state:nc/place:jamestown`
-  - `ocd-division/country:us/state:nc/place:jamesville`
-  - `ocd-division/country:us/state:nc/place:kannapolis`
-  - `ocd-division/country:us/state:nc/place:kenansville`
-  - `ocd-division/country:us/state:nc/place:kenly`
-  - `ocd-division/country:us/state:nc/place:kernersville`
-  - `ocd-division/country:us/state:nc/place:kill_devil_hills`
-  - `ocd-division/country:us/state:nc/place:king`
-  - `ocd-division/country:us/state:nc/place:kingstown`
-  - `ocd-division/country:us/state:nc/place:kinston`
-  - `ocd-division/country:us/state:nc/place:kitty_hawk`
-  - `ocd-division/country:us/state:nc/place:knightdale`
-  - `ocd-division/country:us/state:nc/place:kure_beach`
-  - `ocd-division/country:us/state:nc/place:la_grange`
-  - `ocd-division/country:us/state:nc/place:lake_lure`
-  - `ocd-division/country:us/state:nc/place:lake_park`
-  - `ocd-division/country:us/state:nc/place:lake_waccamaw`
-  - `ocd-division/country:us/state:nc/place:landis`
-  - `ocd-division/country:us/state:nc/place:lattimore`
-  - `ocd-division/country:us/state:nc/place:laurel_park`
-  - `ocd-division/country:us/state:nc/place:lawndale`
-  - `ocd-division/country:us/state:nc/place:leland`
-  - `ocd-division/country:us/state:nc/place:lenoir`
-  - `ocd-division/country:us/state:nc/place:lewisville`
-  - `ocd-division/country:us/state:nc/place:liberty`
-  - `ocd-division/country:us/state:nc/place:lillington`
-  - `ocd-division/country:us/state:nc/place:linden`
-  - `ocd-division/country:us/state:nc/place:littleton`
-  - `ocd-division/country:us/state:nc/place:louisburg`
-  - `ocd-division/country:us/state:nc/place:lowell`
-  - `ocd-division/country:us/state:nc/place:lucama`
-  - `ocd-division/country:us/state:nc/place:lumber_bridge`
-  - `ocd-division/country:us/state:nc/place:madison`
-  - `ocd-division/country:us/state:nc/place:maggie_valley`
-  - `ocd-division/country:us/state:nc/place:magnolia`
-  - `ocd-division/country:us/state:nc/place:maiden`
-  - `ocd-division/country:us/state:nc/place:manteo`
-  - `ocd-division/country:us/state:nc/place:marion`
-  - `ocd-division/country:us/state:nc/place:marshville`
-  - `ocd-division/country:us/state:nc/place:marvin`
-  - `ocd-division/country:us/state:nc/place:matthews`
-  - `ocd-division/country:us/state:nc/place:maxton`
-  - `ocd-division/country:us/state:nc/place:mayodan`
-  - `ocd-division/country:us/state:nc/place:maysville`
-  - `ocd-division/country:us/state:nc/place:mcadenville`
-  - `ocd-division/country:us/state:nc/place:mebane`
-  - `ocd-division/country:us/state:nc/place:micro`
-  - `ocd-division/country:us/state:nc/place:middlesex`
-  - `ocd-division/country:us/state:nc/place:midland`
-  - `ocd-division/country:us/state:nc/place:midway`
-  - `ocd-division/country:us/state:nc/place:mills_river`
-  - `ocd-division/country:us/state:nc/place:mineral_springs`
-  - `ocd-division/country:us/state:nc/place:mint_hill`
-  - `ocd-division/country:us/state:nc/place:mocksville`
-  - `ocd-division/country:us/state:nc/place:monroe`
-  - `ocd-division/country:us/state:nc/place:mooresboro`
-  - `ocd-division/country:us/state:nc/place:mooresville`
-  - `ocd-division/country:us/state:nc/place:morehead_city`
-  - `ocd-division/country:us/state:nc/place:morrisville`
-  - `ocd-division/country:us/state:nc/place:mount_gilead`
-  - `ocd-division/country:us/state:nc/place:mount_holly`
-  - `ocd-division/country:us/state:nc/place:mount_pleasant`
-  - `ocd-division/country:us/state:nc/place:murfreesboro`
-  - `ocd-division/country:us/state:nc/place:nags_head`
-  - `ocd-division/country:us/state:nc/place:nashville`
-  - `ocd-division/country:us/state:nc/place:navassa`
-  - `ocd-division/country:us/state:nc/place:newland`
-  - `ocd-division/country:us/state:nc/place:newport`
-  - `ocd-division/country:us/state:nc/place:newton`
-  - `ocd-division/country:us/state:nc/place:newton_grove`
-  - `ocd-division/country:us/state:nc/place:norlina`
-  - `ocd-division/country:us/state:nc/place:north_topsail_beach`
-  - `ocd-division/country:us/state:nc/place:north_wilkesboro`
-  - `ocd-division/country:us/state:nc/place:oak_city`
-  - `ocd-division/country:us/state:nc/place:oak_island`
-  - `ocd-division/country:us/state:nc/place:oak_ridge`
-  - `ocd-division/country:us/state:nc/place:ocean_isle_beach`
-  - `ocd-division/country:us/state:nc/place:old_fort`
-  - `ocd-division/country:us/state:nc/place:orrum`
-  - `ocd-division/country:us/state:nc/place:ossipee`
-  - `ocd-division/country:us/state:nc/place:oxford`
-  - `ocd-division/country:us/state:nc/place:parkton`
-  - `ocd-division/country:us/state:nc/place:patterson_springs`
-  - `ocd-division/country:us/state:nc/place:peletier`
-  - `ocd-division/country:us/state:nc/place:pembroke`
-  - `ocd-division/country:us/state:nc/place:pikeville`
-  - `ocd-division/country:us/state:nc/place:pine_knoll_shores`
-  - `ocd-division/country:us/state:nc/place:pine_level`
-  - `ocd-division/country:us/state:nc/place:pinebluff`
-  - `ocd-division/country:us/state:nc/place:pinehurst`
-  - `ocd-division/country:us/state:nc/place:pinetops`
-  - `ocd-division/country:us/state:nc/place:pineville`
-  - `ocd-division/country:us/state:nc/place:pink_hill`
-  - `ocd-division/country:us/state:nc/place:pittsboro`
-  - `ocd-division/country:us/state:nc/place:pleasant_garden`
-  - `ocd-division/country:us/state:nc/place:polkville`
-  - `ocd-division/country:us/state:nc/place:pollocksville`
-  - `ocd-division/country:us/state:nc/place:princeton`
-  - `ocd-division/country:us/state:nc/place:raeford`
-  - `ocd-division/country:us/state:nc/place:ramseur`
-  - `ocd-division/country:us/state:nc/place:randleman`
-  - `ocd-division/country:us/state:nc/place:ranlo`
-  - `ocd-division/country:us/state:nc/place:red_oak`
-  - `ocd-division/country:us/state:nc/place:red_springs`
-  - `ocd-division/country:us/state:nc/place:reidsville`
-  - `ocd-division/country:us/state:nc/place:rennert`
-  - `ocd-division/country:us/state:nc/place:rhodhiss`
-  - `ocd-division/country:us/state:nc/place:richlands`
-  - `ocd-division/country:us/state:nc/place:robbinsville`
-  - `ocd-division/country:us/state:nc/place:rockingham`
-  - `ocd-division/country:us/state:nc/place:rockwell`
-  - `ocd-division/country:us/state:nc/place:rolesville`
-  - `ocd-division/country:us/state:nc/place:roper`
-  - `ocd-division/country:us/state:nc/place:rose_hill`
-  - `ocd-division/country:us/state:nc/place:roseboro`
-  - `ocd-division/country:us/state:nc/place:rosman`
-  - `ocd-division/country:us/state:nc/place:rowland`
-  - `ocd-division/country:us/state:nc/place:rural_hall`
-  - `ocd-division/country:us/state:nc/place:ruth`
-  - `ocd-division/country:us/state:nc/place:rutherford_college`
-  - `ocd-division/country:us/state:nc/place:rutherfordton`
-  - `ocd-division/country:us/state:nc/place:salemburg`
-  - `ocd-division/country:us/state:nc/place:salisbury`
-  - `ocd-division/country:us/state:nc/place:saluda`
-  - `ocd-division/country:us/state:nc/place:sandy_creek`
-  - `ocd-division/country:us/state:nc/place:sandyfield`
-  - `ocd-division/country:us/state:nc/place:saratoga`
-  - `ocd-division/country:us/state:nc/place:sawmills`
-  - `ocd-division/country:us/state:nc/place:scotland_neck`
-  - `ocd-division/country:us/state:nc/place:seagrove`
-  - `ocd-division/country:us/state:nc/place:sedalia`
-  - `ocd-division/country:us/state:nc/place:selma`
-  - `ocd-division/country:us/state:nc/place:seven_devils`
-  - `ocd-division/country:us/state:nc/place:seven_springs`
-  - `ocd-division/country:us/state:nc/place:shallotte`
-  - `ocd-division/country:us/state:nc/place:sharpsburg`
-  - `ocd-division/country:us/state:nc/place:shelby`
-  - `ocd-division/country:us/state:nc/place:simpson`
-  - `ocd-division/country:us/state:nc/place:sims`
-  - `ocd-division/country:us/state:nc/place:snow_hill`
-  - `ocd-division/country:us/state:nc/place:southern_shores`
-  - `ocd-division/country:us/state:nc/place:southport`
-  - `ocd-division/country:us/state:nc/place:spencer`
-  - `ocd-division/country:us/state:nc/place:spindale`
-  - `ocd-division/country:us/state:nc/place:spring_hope`
-  - `ocd-division/country:us/state:nc/place:spring_lake`
-  - `ocd-division/country:us/state:nc/place:st_helena`
-  - `ocd-division/country:us/state:nc/place:st_james`
-  - `ocd-division/country:us/state:nc/place:staley`
-  - `ocd-division/country:us/state:nc/place:stallings`
-  - `ocd-division/country:us/state:nc/place:stanley`
-  - `ocd-division/country:us/state:nc/place:stantonsburg`
-  - `ocd-division/country:us/state:nc/place:stedman`
-  - `ocd-division/country:us/state:nc/place:stem`
-  - `ocd-division/country:us/state:nc/place:stokesdale`
-  - `ocd-division/country:us/state:nc/place:stoneville`
-  - `ocd-division/country:us/state:nc/place:sugar_mountain`
-  - `ocd-division/country:us/state:nc/place:summerfield`
-  - `ocd-division/country:us/state:nc/place:sunset_beach`
-  - `ocd-division/country:us/state:nc/place:surf_city`
-  - `ocd-division/country:us/state:nc/place:swansboro`
-  - `ocd-division/country:us/state:nc/place:swepsonville`
-  - `ocd-division/country:us/state:nc/place:sylva`
-  - `ocd-division/country:us/state:nc/place:tabor_city`
-  - `ocd-division/country:us/state:nc/place:taylortown`
-  - `ocd-division/country:us/state:nc/place:teachey`
-  - `ocd-division/country:us/state:nc/place:thomasville`
-  - `ocd-division/country:us/state:nc/place:tobaccoville`
-  - `ocd-division/country:us/state:nc/place:topsail_beach`
-  - `ocd-division/country:us/state:nc/place:trenton`
-  - `ocd-division/country:us/state:nc/place:trinity`
-  - `ocd-division/country:us/state:nc/place:troutman`
-  - `ocd-division/country:us/state:nc/place:tryon`
-  - `ocd-division/country:us/state:nc/place:turkey`
-  - `ocd-division/country:us/state:nc/place:unionville`
-  - `ocd-division/country:us/state:nc/place:valdese`
-  - `ocd-division/country:us/state:nc/place:varnamtown`
-  - `ocd-division/country:us/state:nc/place:vass`
-  - `ocd-division/country:us/state:nc/place:waco`
-  - `ocd-division/country:us/state:nc/place:wade`
-  - `ocd-division/country:us/state:nc/place:wake_forest`
-  - `ocd-division/country:us/state:nc/place:walkertown`
-  - `ocd-division/country:us/state:nc/place:wallace`
-  - `ocd-division/country:us/state:nc/place:wallburg`
-  - `ocd-division/country:us/state:nc/place:walnut_creek`
-  - `ocd-division/country:us/state:nc/place:walstonburg`
-  - `ocd-division/country:us/state:nc/place:warrenton`
-  - `ocd-division/country:us/state:nc/place:warsaw`
-  - `ocd-division/country:us/state:nc/place:washington`
-  - `ocd-division/country:us/state:nc/place:washington_park`
-  - `ocd-division/country:us/state:nc/place:watha`
-  - `ocd-division/country:us/state:nc/place:waxhaw`
-  - `ocd-division/country:us/state:nc/place:weaverville`
-  - `ocd-division/country:us/state:nc/place:webster`
-  - `ocd-division/country:us/state:nc/place:weddington`
-  - `ocd-division/country:us/state:nc/place:weldon`
-  - `ocd-division/country:us/state:nc/place:wendell`
-  - `ocd-division/country:us/state:nc/place:wentworth`
-  - `ocd-division/country:us/state:nc/place:wesley_chapel`
-  - `ocd-division/country:us/state:nc/place:whispering_pines`
-  - `ocd-division/country:us/state:nc/place:white_lake`
-  - `ocd-division/country:us/state:nc/place:whitsett`
-  - `ocd-division/country:us/state:nc/place:wilkesboro`
-  - `ocd-division/country:us/state:nc/place:wilmington`
-  - `ocd-division/country:us/state:nc/place:wilson~s_mills`
-  - `ocd-division/country:us/state:nc/place:windsor`
-  - `ocd-division/country:us/state:nc/place:winfall`
-  - `ocd-division/country:us/state:nc/place:wingate`
-  - `ocd-division/country:us/state:nc/place:winterville`
-  - `ocd-division/country:us/state:nc/place:winton`
-  - `ocd-division/country:us/state:nc/place:woodfin`
-  - `ocd-division/country:us/state:nc/place:wrightsville_beach`
-  - `ocd-division/country:us/state:nc/place:yadkinville`
-  - `ocd-division/country:us/state:nc/place:yanceyville`
-  - `ocd-division/country:us/state:nc/place:youngsville`
-  - `ocd-division/country:us/state:nc/place:zebulon`
-  - `ocd-division/country:us/state:nj`
-  - `ocd-division/country:us/state:nm/county:san_juan`
-  - `ocd-division/country:us/state:nm/place:alamogordo`
-  - `ocd-division/country:us/state:nm/place:albuquerque`
-  - `ocd-division/country:us/state:nm/place:anthony`
-  - `ocd-division/country:us/state:nm/place:belen`
-  - `ocd-division/country:us/state:nm/place:capitan`
-  - `ocd-division/country:us/state:nm/place:carlsbad`
-  - `ocd-division/country:us/state:nm/place:causey`
-  - `ocd-division/country:us/state:nm/place:cimarron`
-  - `ocd-division/country:us/state:nm/place:clayton`
-  - `ocd-division/country:us/state:nm/place:cloudcroft`
-  - `ocd-division/country:us/state:nm/place:columbus`
-  - `ocd-division/country:us/state:nm/place:deming`
-  - `ocd-division/country:us/state:nm/place:des_moines`
-  - `ocd-division/country:us/state:nm/place:dexter`
-  - `ocd-division/country:us/state:nm/place:dora`
-  - `ocd-division/country:us/state:nm/place:eagle_nest`
-  - `ocd-division/country:us/state:nm/place:edgewood`
-  - `ocd-division/country:us/state:nm/place:elephant_butte`
-  - `ocd-division/country:us/state:nm/place:encino`
-  - `ocd-division/country:us/state:nm/place:estancia`
-  - `ocd-division/country:us/state:nm/place:eunice`
-  - `ocd-division/country:us/state:nm/place:fort_sumner`
-  - `ocd-division/country:us/state:nm/place:grady`
-  - `ocd-division/country:us/state:nm/place:hagerman`
-  - `ocd-division/country:us/state:nm/place:hatch`
-  - `ocd-division/country:us/state:nm/place:hope`
-  - `ocd-division/country:us/state:nm/place:house`
-  - `ocd-division/country:us/state:nm/place:hurley`
-  - `ocd-division/country:us/state:nm/place:jal`
-  - `ocd-division/country:us/state:nm/place:lake_arthur`
-  - `ocd-division/country:us/state:nm/place:las_cruces/council_district:3`
-  - `ocd-division/country:us/state:nm/place:las_cruces/council_district:5`
-  - `ocd-division/country:us/state:nm/place:las_cruces/council_district:6`
-  - `ocd-division/country:us/state:nm/place:lordsburg`
-  - `ocd-division/country:us/state:nm/place:los_ranchos_de_albuquerque`
-  - `ocd-division/country:us/state:nm/place:magdalena`
-  - `ocd-division/country:us/state:nm/place:maxwell`
-  - `ocd-division/country:us/state:nm/place:melrose`
-  - `ocd-division/country:us/state:nm/place:mesilla`
-  - `ocd-division/country:us/state:nm/place:moriarty`
-  - `ocd-division/country:us/state:nm/place:mosquero`
-  - `ocd-division/country:us/state:nm/place:mountainair`
-  - `ocd-division/country:us/state:nm/place:pecos`
-  - `ocd-division/country:us/state:nm/place:peralta`
-  - `ocd-division/country:us/state:nm/place:red_river`
-  - `ocd-division/country:us/state:nm/place:reserve`
-  - `ocd-division/country:us/state:nm/place:roy`
-  - `ocd-division/country:us/state:nm/place:san_jon`
-  - `ocd-division/country:us/state:nm/place:santa_clara`
-  - `ocd-division/country:us/state:nm/place:santa_fe`
-  - `ocd-division/country:us/state:nm/place:silver_city`
-  - `ocd-division/country:us/state:nm/place:socorro`
-  - `ocd-division/country:us/state:nm/place:springer`
-  - `ocd-division/country:us/state:nm/place:sunland_park`
-  - `ocd-division/country:us/state:nm/place:tatum`
-  - `ocd-division/country:us/state:nm/place:tijeras`
-  - `ocd-division/country:us/state:nm/place:truth_or_consequences`
-  - `ocd-division/country:us/state:nm/place:tucumcari`
-  - `ocd-division/country:us/state:nm/place:tularosa`
-  - `ocd-division/country:us/state:nm/place:vaughn`
-  - `ocd-division/country:us/state:nm/place:virden`
-  - `ocd-division/country:us/state:nm/place:wagon_mound`
-  - `ocd-division/country:us/state:nm/place:williamsburg`
-  - `ocd-division/country:us/state:ny`
-  - `ocd-division/country:us/state:ri/sldu:3`
-  - `ocd-division/country:us/state:sc/county:beaufort`
-  - `ocd-division/country:us/state:sc/county:union`
-  - `ocd-division/country:us/state:sc/place:aiken`
-  - `ocd-division/country:us/state:sc/place:arcadia_lakes`
-  - `ocd-division/country:us/state:sc/place:atlantic_beach`
-  - `ocd-division/country:us/state:sc/place:awendaw`
-  - `ocd-division/country:us/state:sc/place:aynor`
-  - `ocd-division/country:us/state:sc/place:batesburg-leesville`
-  - `ocd-division/country:us/state:sc/place:belton`
-  - `ocd-division/country:us/state:sc/place:bethune`
-  - `ocd-division/country:us/state:sc/place:blackville`
-  - `ocd-division/country:us/state:sc/place:blythewood`
-  - `ocd-division/country:us/state:sc/place:bowman`
-  - `ocd-division/country:us/state:sc/place:branchville`
-  - `ocd-division/country:us/state:sc/place:briarcliffe_acres`
-  - `ocd-division/country:us/state:sc/place:brunson`
-  - `ocd-division/country:us/state:sc/place:burnettown`
-  - `ocd-division/country:us/state:sc/place:calhoun_falls`
-  - `ocd-division/country:us/state:sc/place:cameron`
-  - `ocd-division/country:us/state:sc/place:campobello`
-  - `ocd-division/country:us/state:sc/place:central`
-  - `ocd-division/country:us/state:sc/place:central_pacolet`
-  - `ocd-division/country:us/state:sc/place:chapin`
-  - `ocd-division/country:us/state:sc/place:charleston`
-  - `ocd-division/country:us/state:sc/place:chesnee`
-  - `ocd-division/country:us/state:sc/place:clover`
-  - `ocd-division/country:us/state:sc/place:columbia`
-  - `ocd-division/country:us/state:sc/place:conway`
-  - `ocd-division/country:us/state:sc/place:cordova`
-  - `ocd-division/country:us/state:sc/place:cottageville`
-  - `ocd-division/country:us/state:sc/place:cowpens`
-  - `ocd-division/country:us/state:sc/place:darlington`
-  - `ocd-division/country:us/state:sc/place:due_west`
-  - `ocd-division/country:us/state:sc/place:duncan`
-  - `ocd-division/country:us/state:sc/place:easley`
-  - `ocd-division/country:us/state:sc/place:edisto_beach`
-  - `ocd-division/country:us/state:sc/place:ehrhardt`
-  - `ocd-division/country:us/state:sc/place:elgin`
-  - `ocd-division/country:us/state:sc/place:elko`
-  - `ocd-division/country:us/state:sc/place:elloree`
-  - `ocd-division/country:us/state:sc/place:eutawville`
-  - `ocd-division/country:us/state:sc/place:fairfax`
-  - `ocd-division/country:us/state:sc/place:fort_lawn`
-  - `ocd-division/country:us/state:sc/place:fort_mill`
-  - `ocd-division/country:us/state:sc/place:fountain_inn`
-  - `ocd-division/country:us/state:sc/place:furman`
-  - `ocd-division/country:us/state:sc/place:georgetown`
-  - `ocd-division/country:us/state:sc/place:gilbert`
-  - `ocd-division/country:us/state:sc/place:govan`
-  - `ocd-division/country:us/state:sc/place:greenville`
-  - `ocd-division/country:us/state:sc/place:greer`
-  - `ocd-division/country:us/state:sc/place:harleyville`
-  - `ocd-division/country:us/state:sc/place:hartsville`
-  - `ocd-division/country:us/state:sc/place:heath_springs`
-  - `ocd-division/country:us/state:sc/place:hickory_grove`
-  - `ocd-division/country:us/state:sc/place:hilda`
-  - `ocd-division/country:us/state:sc/place:holly_hill`
-  - `ocd-division/country:us/state:sc/place:honea_path`
-  - `ocd-division/country:us/state:sc/place:inman`
-  - `ocd-division/country:us/state:sc/place:irmo`
-  - `ocd-division/country:us/state:sc/place:isle_of_palms`
-  - `ocd-division/country:us/state:sc/place:jamestown`
-  - `ocd-division/country:us/state:sc/place:jefferson`
-  - `ocd-division/country:us/state:sc/place:johnsonville`
-  - `ocd-division/country:us/state:sc/place:kershaw`
-  - `ocd-division/country:us/state:sc/place:kline`
-  - `ocd-division/country:us/state:sc/place:lamar`
-  - `ocd-division/country:us/state:sc/place:landrum`
-  - `ocd-division/country:us/state:sc/place:lexington`
-  - `ocd-division/country:us/state:sc/place:liberty`
-  - `ocd-division/country:us/state:sc/place:lincolnville`
-  - `ocd-division/country:us/state:sc/place:lodge`
-  - `ocd-division/country:us/state:sc/place:loris`
-  - `ocd-division/country:us/state:sc/place:lowndesville`
-  - `ocd-division/country:us/state:sc/place:lowrys`
-  - `ocd-division/country:us/state:sc/place:luray`
-  - `ocd-division/country:us/state:sc/place:lyman`
-  - `ocd-division/country:us/state:sc/place:mauldin`
-  - `ocd-division/country:us/state:sc/place:mayesville`
-  - `ocd-division/country:us/state:sc/place:mcclellanville`
-  - `ocd-division/country:us/state:sc/place:mcconnells`
-  - `ocd-division/country:us/state:sc/place:moncks_corner`
-  - `ocd-division/country:us/state:sc/place:monetta`
-  - `ocd-division/country:us/state:sc/place:mount_croghan`
-  - `ocd-division/country:us/state:sc/place:mount_pleasant`
-  - `ocd-division/country:us/state:sc/place:myrtle_beach`
-  - `ocd-division/country:us/state:sc/place:neeses`
-  - `ocd-division/country:us/state:sc/place:north`
-  - `ocd-division/country:us/state:sc/place:north_myrtle_beach`
-  - `ocd-division/country:us/state:sc/place:olanta`
-  - `ocd-division/country:us/state:sc/place:pacolet`
-  - `ocd-division/country:us/state:sc/place:pamplico`
-  - `ocd-division/country:us/state:sc/place:patrick`
-  - `ocd-division/country:us/state:sc/place:pawleys_island`
-  - `ocd-division/country:us/state:sc/place:pelion`
-  - `ocd-division/country:us/state:sc/place:pelzer`
-  - `ocd-division/country:us/state:sc/place:pendleton`
-  - `ocd-division/country:us/state:sc/place:perry`
-  - `ocd-division/country:us/state:sc/place:pickens`
-  - `ocd-division/country:us/state:sc/place:pine_ridge`
-  - `ocd-division/country:us/state:sc/place:prosperity`
-  - `ocd-division/country:us/state:sc/place:ravenel`
-  - `ocd-division/country:us/state:sc/place:reevesville`
-  - `ocd-division/country:us/state:sc/place:reidville`
-  - `ocd-division/country:us/state:sc/place:richburg`
-  - `ocd-division/country:us/state:sc/place:ridgeland`
-  - `ocd-division/country:us/state:sc/place:ridgeville`
-  - `ocd-division/country:us/state:sc/place:rockville`
-  - `ocd-division/country:us/state:sc/place:rowesville`
-  - `ocd-division/country:us/state:sc/place:ruby`
-  - `ocd-division/country:us/state:sc/place:salem`
-  - `ocd-division/country:us/state:sc/place:salley`
-  - `ocd-division/country:us/state:sc/place:scranton`
-  - `ocd-division/country:us/state:sc/place:seabrook_island`
-  - `ocd-division/country:us/state:sc/place:seneca`
-  - `ocd-division/country:us/state:sc/place:sharon`
-  - `ocd-division/country:us/state:sc/place:simpsonville`
-  - `ocd-division/country:us/state:sc/place:six_mile`
-  - `ocd-division/country:us/state:sc/place:smoaks`
-  - `ocd-division/country:us/state:sc/place:smyrna`
-  - `ocd-division/country:us/state:sc/place:snelling`
-  - `ocd-division/country:us/state:sc/place:society_hill`
-  - `ocd-division/country:us/state:sc/place:spartanburg`
-  - `ocd-division/country:us/state:sc/place:springdale`
-  - `ocd-division/country:us/state:sc/place:springfield`
-  - `ocd-division/country:us/state:sc/place:stuckey`
-  - `ocd-division/country:us/state:sc/place:summerville`
-  - `ocd-division/country:us/state:sc/place:summit`
-  - `ocd-division/country:us/state:sc/place:surfside_beach`
-  - `ocd-division/country:us/state:sc/place:sycamore`
-  - `ocd-division/country:us/state:sc/place:tega_cay`
-  - `ocd-division/country:us/state:sc/place:timmonsville`
-  - `ocd-division/country:us/state:sc/place:travelers_rest`
-  - `ocd-division/country:us/state:sc/place:turbeville`
-  - `ocd-division/country:us/state:sc/place:ulmer`
-  - `ocd-division/country:us/state:sc/place:vance`
-  - `ocd-division/country:us/state:sc/place:wagener`
-  - `ocd-division/country:us/state:sc/place:walhalla`
-  - `ocd-division/country:us/state:sc/place:walterboro`
-  - `ocd-division/country:us/state:sc/place:ward`
-  - `ocd-division/country:us/state:sc/place:wellford`
-  - `ocd-division/country:us/state:sc/place:west_columbia`
-  - `ocd-division/country:us/state:sc/place:west_pelzer`
-  - `ocd-division/country:us/state:sc/place:west_union`
-  - `ocd-division/country:us/state:sc/place:westminster`
-  - `ocd-division/country:us/state:sc/place:williston`
-  - `ocd-division/country:us/state:sc/place:woodford`
-  - `ocd-division/country:us/state:sc/place:yemassee`
-  - `ocd-division/country:us/state:tn/place:humboldt`
-  - `ocd-division/country:us/state:tn/place:knoxville`
-  - `ocd-division/country:us/state:tn/place:selmer`
-  - `ocd-division/country:us/state:tx`
-  - `ocd-division/country:us/state:va`
-  - `ocd-division/country:us/state:wa`
+
+Each header in this document groups OCD IDs by the date of the election for
+which each OCD ID will return a valid result from the TurboVote API.
+
+You can use the OCD IDs in your testing as you work through the practical.
+
+**Note:** this document is automatically generated, and the elections contained
+within may be out of date.
+
+## 2021-09-28
+
+- `ocd-division/country:us/state:ma/place:northampton`
+- `ocd-division/country:us/state:tx/sldl:10`
+- `ocd-division/country:us/state:tx/sldl:118`
+
+## 2021-09-30
+
+- `ocd-division/country:us/state:tn/place:dickson`
+
+## 2021-10-02
+
+- `ocd-division/country:us/state:tn/place:centerville`
+
+## 2021-10-04
+
+- `ocd-division/country:us/state:md/place:bladensburg`
+
+## 2021-10-05
+
+- `ocd-division/country:us/state:ak/borough:fairbanks_north_star`
+- `ocd-division/country:us/state:fl/place:homestead`
+- `ocd-division/country:us/state:ia/place:council_bluffs`
+- `ocd-division/country:us/state:nc/place:burlington`
+- `ocd-division/country:us/state:nc/place:durham`
+- `ocd-division/country:us/state:nc/place:hendersonville`
+- `ocd-division/country:us/state:nc/place:jamestown`
+- `ocd-division/country:us/state:nc/place:mooresville`
+- `ocd-division/country:us/state:nc/place:roxboro`
+- `ocd-division/country:us/state:nc/place:southern_pines`
+- `ocd-division/country:us/state:ri/place:east_greenwich`
+
+## 2021-10-12
+
+- `ocd-division/country:us/state:ok/county:alfalfa/school_district:timberlake`
+- `ocd-division/country:us/state:ok/county:bryan`
+- `ocd-division/country:us/state:ok/county:canadian/school_district:banner`
+- `ocd-division/country:us/state:ok/county:grady/school_district:tuttle`
+- `ocd-division/country:us/state:ok/county:hughes/school_district:calvin`
+- `ocd-division/country:us/state:ok/county:hughes/school_district:moss`
+- `ocd-division/country:us/state:ok/county:kay/school_district:ponca_city`
+- `ocd-division/country:us/state:ok/county:mcclain/school_district:washington`
+- `ocd-division/country:us/state:ok/county:mccurtain/school_district:broken_bow`
+- `ocd-division/country:us/state:ok/county:seminole/school_district:strother`
+- `ocd-division/country:us/state:ok/county:sequoyah/school_district:sallisaw`
+- `ocd-division/country:us/state:ok/county:texas/school_district:guymon`
+- `ocd-division/country:us/state:ok/place:binger`
+- `ocd-division/country:us/state:ok/place:clayton`
+- `ocd-division/country:us/state:ok/place:edmond`
+- `ocd-division/country:us/state:ok/place:hammon`
+- `ocd-division/country:us/state:ok/place:heavener`
+- `ocd-division/country:us/state:ok/place:howe`
+- `ocd-division/country:us/state:ok/place:noble`
+- `ocd-division/country:us/state:ok/place:slaughterville`
+
+## 2021-10-19
+
+- `ocd-division/country:us/state:sc/place:rock_hill`
+
+## 2021-11-02
+
+- `ocd-division/country:us/state:az/county:apache/school_district:round_valley_unified_district`
+- `ocd-division/country:us/state:az/county:apache/school_district:window_rock_unified_district`
+- `ocd-division/country:us/state:az/county:cochise/school_district:willcox_unified_district`
+- `ocd-division/country:us/state:az/county:coconino/school_district:williams_unified_district`
+- `ocd-division/country:us/state:az/county:greenlee/school_district:duncan_unified_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:agua_fria_union_high_school_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:arlington_elementary_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:buckeye_elementary_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:buckeye_union_high_school_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:cave_creek_unified_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:chandler_unified_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:fountain_hills_unified_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:gila_bend_unified_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:higley_unified_school_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:isaac_elementary_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:kyrene_elementary_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:liberty_elementary_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:litchfield_elementary_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:littleton_elementary_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:pendergast_elementary_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:phoenix_elementary_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:phoenix_union_high_school_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:queen_creek_unified_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:riverside_elementary_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:roosevelt_elementary_district`
+- `ocd-division/country:us/state:az/county:maricopa/school_district:tolleson_union_high_school_district`
+- `ocd-division/country:us/state:az/county:mohave/school_district:mohave_valley_elementary_district`
+- `ocd-division/country:us/state:az/county:pima/school_district:vail_unified_district`
+- `ocd-division/country:us/state:az/county:pinal/school_district:maricopa_unified_school_district`
+- `ocd-division/country:us/state:az/county:pinal/school_district:santa_cruz_valley_union_high_school_district`
+- `ocd-division/country:us/state:az/county:yavapai/school_district:cottonwood-oak_creek_elementary_district`
+- `ocd-division/country:us/state:az/county:yavapai/school_district:mingus_union_high_school_district`
+- `ocd-division/country:us/state:az/place:chandler`
+- `ocd-division/country:us/state:az/place:gilbert`
+- `ocd-division/country:us/state:az/place:pinetop-lakeside`
+- `ocd-division/country:us/state:az/place:prescott`
+- `ocd-division/country:us/state:az/place:scottsdale`
+- `ocd-division/country:us/state:az/place:surprise`
+- `ocd-division/country:us/state:az/place:tucson`
+- `ocd-division/country:us/state:fl/cd:20`
+- `ocd-division/country:us/state:fl/county:manatee`
+- `ocd-division/country:us/state:fl/place:auburndale`
+- `ocd-division/country:us/state:fl/place:cape_canaveral`
+- `ocd-division/country:us/state:fl/place:fellsmere`
+- `ocd-division/country:us/state:fl/place:fort_meade`
+- `ocd-division/country:us/state:fl/place:greenville`
+- `ocd-division/country:us/state:fl/place:groveland`
+- `ocd-division/country:us/state:fl/place:hialeah`
+- `ocd-division/country:us/state:fl/place:homestead`
+- `ocd-division/country:us/state:fl/place:indialantic`
+- `ocd-division/country:us/state:fl/place:indian_harbour_beach`
+- `ocd-division/country:us/state:fl/place:lady_lake`
+- `ocd-division/country:us/state:fl/place:lake_helen`
+- `ocd-division/country:us/state:fl/place:lake_mary`
+- `ocd-division/country:us/state:fl/place:lakeland`
+- `ocd-division/country:us/state:fl/place:longboat_key`
+- `ocd-division/country:us/state:fl/place:marathon`
+- `ocd-division/country:us/state:fl/place:melbourne_beach`
+- `ocd-division/country:us/state:fl/place:melbourne_village`
+- `ocd-division/country:us/state:fl/place:miami`
+- `ocd-division/country:us/state:fl/place:miami_beach`
+- `ocd-division/country:us/state:fl/place:montverde`
+- `ocd-division/country:us/state:fl/place:mount_dora`
+- `ocd-division/country:us/state:fl/place:oviedo`
+- `ocd-division/country:us/state:fl/place:palm_shores`
+- `ocd-division/country:us/state:fl/place:rockledge`
+- `ocd-division/country:us/state:fl/place:sebastian`
+- `ocd-division/country:us/state:fl/place:st_petersburg`
+- `ocd-division/country:us/state:fl/place:tavares`
+- `ocd-division/country:us/state:fl/place:venice`
+- `ocd-division/country:us/state:fl/place:vero_beach`
+- `ocd-division/country:us/state:fl/place:winter_haven`
+- `ocd-division/country:us/state:md/place:annapolis`
+- `ocd-division/country:us/state:md/place:frederick`
+- `ocd-division/country:us/state:mn/place:aurora`
+- `ocd-division/country:us/state:mn/place:benson`
+- `ocd-division/country:us/state:mn/place:bloomington`
+- `ocd-division/country:us/state:mn/place:circle_pines`
+- `ocd-division/country:us/state:mn/place:cottage_grove`
+- `ocd-division/country:us/state:mn/place:duluth`
+- `ocd-division/country:us/state:mn/place:falcon_heights`
+- `ocd-division/country:us/state:mn/place:golden_valley`
+- `ocd-division/country:us/state:mn/place:hopkins`
+- `ocd-division/country:us/state:mn/place:independence`
+- `ocd-division/country:us/state:mn/place:lakeville`
+- `ocd-division/country:us/state:mn/place:lino_lakes`
+- `ocd-division/country:us/state:mn/place:lonsdale`
+- `ocd-division/country:us/state:mn/place:mahtomedi`
+- `ocd-division/country:us/state:mn/place:minneapolis`
+- `ocd-division/country:us/state:mn/place:minnetonka`
+- `ocd-division/country:us/state:mn/place:rushford`
+- `ocd-division/country:us/state:mn/place:sacred_heart`
+- `ocd-division/country:us/state:mn/place:st_anthony`
+- `ocd-division/country:us/state:mn/place:st_louis_park/ward:1`
+- `ocd-division/country:us/state:mn/place:st_louis_park/ward:2`
+- `ocd-division/country:us/state:mn/place:st_louis_park/ward:3`
+- `ocd-division/country:us/state:mn/place:st_louis_park/ward:4`
+- `ocd-division/country:us/state:mn/place:st_paul`
+- `ocd-division/country:us/state:mn/place:st_paul_park`
+- `ocd-division/country:us/state:mn/place:st_peter`
+- `ocd-division/country:us/state:mn/place:white_bear_lake`
+- `ocd-division/country:us/state:ms/county:adams`
+- `ocd-division/country:us/state:ms/county:chickasaw`
+- `ocd-division/country:us/state:ms/county:desoto/council_district:2`
+- `ocd-division/country:us/state:ms/county:desoto/council_district:3`
+- `ocd-division/country:us/state:ms/county:george`
+- `ocd-division/country:us/state:ms/county:greene/council_district:1`
+- `ocd-division/country:us/state:ms/county:hancock`
+- `ocd-division/country:us/state:ms/county:hinds`
+- `ocd-division/country:us/state:ms/county:jackson/council_district:2`
+- `ocd-division/country:us/state:ms/county:lee/council_district:3`
+- `ocd-division/country:us/state:ms/county:leflore/council_district:4`
+- `ocd-division/country:us/state:ms/county:leflore/council_district:5`
+- `ocd-division/country:us/state:ms/county:marion/council_district:3`
+- `ocd-division/country:us/state:ms/county:noxubee/council_district:3`
+- `ocd-division/country:us/state:ms/county:quitman/council_district:1`
+- `ocd-division/country:us/state:ms/county:quitman/council_district:2`
+- `ocd-division/country:us/state:ms/county:quitman/council_district:4`
+- `ocd-division/country:us/state:ms/sldu:32`
+- `ocd-division/country:us/state:ms/sldu:38`
+- `ocd-division/country:us/state:mt/county:gallatin`
+- `ocd-division/country:us/state:mt/county:park`
+- `ocd-division/country:us/state:mt/place:bainville`
+- `ocd-division/country:us/state:mt/place:bearcreek`
+- `ocd-division/country:us/state:mt/place:billings`
+- `ocd-division/country:us/state:mt/place:boulder`
+- `ocd-division/country:us/state:mt/place:bridger`
+- `ocd-division/country:us/state:mt/place:conrad`
+- `ocd-division/country:us/state:mt/place:denton`
+- `ocd-division/country:us/state:mt/place:drummond`
+- `ocd-division/country:us/state:mt/place:east_helena`
+- `ocd-division/country:us/state:mt/place:glasgow`
+- `ocd-division/country:us/state:mt/place:grass_range`
+- `ocd-division/country:us/state:mt/place:great_falls`
+- `ocd-division/country:us/state:mt/place:hamilton`
+- `ocd-division/country:us/state:mt/place:helena`
+- `ocd-division/country:us/state:mt/place:hot_springs`
+- `ocd-division/country:us/state:mt/place:kevin`
+- `ocd-division/country:us/state:mt/place:laurel`
+- `ocd-division/country:us/state:mt/place:lewistown`
+- `ocd-division/country:us/state:mt/place:missoula`
+- `ocd-division/country:us/state:mt/place:plains`
+- `ocd-division/country:us/state:mt/place:polson`
+- `ocd-division/country:us/state:mt/place:red_lodge`
+- `ocd-division/country:us/state:mt/place:richey`
+- `ocd-division/country:us/state:mt/place:ronan`
+- `ocd-division/country:us/state:mt/place:shelby`
+- `ocd-division/country:us/state:mt/place:sheridan`
+- `ocd-division/country:us/state:mt/place:st_ignatius`
+- `ocd-division/country:us/state:mt/place:stevensville`
+- `ocd-division/country:us/state:mt/place:sunburst`
+- `ocd-division/country:us/state:mt/place:virginia_city`
+- `ocd-division/country:us/state:mt/place:white_sulphur_springs`
+- `ocd-division/country:us/state:mt/place:whitehall`
+- `ocd-division/country:us/state:nc/place:aberdeen`
+- `ocd-division/country:us/state:nc/place:alamance`
+- `ocd-division/country:us/state:nc/place:angier`
+- `ocd-division/country:us/state:nc/place:apex`
+- `ocd-division/country:us/state:nc/place:archer_lodge`
+- `ocd-division/country:us/state:nc/place:asheboro`
+- `ocd-division/country:us/state:nc/place:atkinson`
+- `ocd-division/country:us/state:nc/place:atlantic_beach`
+- `ocd-division/country:us/state:nc/place:aurora`
+- `ocd-division/country:us/state:nc/place:autryville`
+- `ocd-division/country:us/state:nc/place:ayden`
+- `ocd-division/country:us/state:nc/place:bailey`
+- `ocd-division/country:us/state:nc/place:bald_head_island`
+- `ocd-division/country:us/state:nc/place:banner_elk`
+- `ocd-division/country:us/state:nc/place:bath`
+- `ocd-division/country:us/state:nc/place:bear_grass`
+- `ocd-division/country:us/state:nc/place:beaufort`
+- `ocd-division/country:us/state:nc/place:beech_mountain`
+- `ocd-division/country:us/state:nc/place:belhaven`
+- `ocd-division/country:us/state:nc/place:belmont`
+- `ocd-division/country:us/state:nc/place:belville`
+- `ocd-division/country:us/state:nc/place:belwood`
+- `ocd-division/country:us/state:nc/place:benson`
+- `ocd-division/country:us/state:nc/place:bermuda_run`
+- `ocd-division/country:us/state:nc/place:bessemer_city`
+- `ocd-division/country:us/state:nc/place:bethania`
+- `ocd-division/country:us/state:nc/place:bethel`
+- `ocd-division/country:us/state:nc/place:beulaville`
+- `ocd-division/country:us/state:nc/place:biscoe`
+- `ocd-division/country:us/state:nc/place:black_creek`
+- `ocd-division/country:us/state:nc/place:bladenboro`
+- `ocd-division/country:us/state:nc/place:blowing_rock`
+- `ocd-division/country:us/state:nc/place:boardman`
+- `ocd-division/country:us/state:nc/place:bogue`
+- `ocd-division/country:us/state:nc/place:boiling_spring_lakes`
+- `ocd-division/country:us/state:nc/place:boiling_springs`
+- `ocd-division/country:us/state:nc/place:bolivia`
+- `ocd-division/country:us/state:nc/place:bolton`
+- `ocd-division/country:us/state:nc/place:boone`
+- `ocd-division/country:us/state:nc/place:bostic`
+- `ocd-division/country:us/state:nc/place:brevard`
+- `ocd-division/country:us/state:nc/place:broadway`
+- `ocd-division/country:us/state:nc/place:brookford`
+- `ocd-division/country:us/state:nc/place:brunswick`
+- `ocd-division/country:us/state:nc/place:bryson_city`
+- `ocd-division/country:us/state:nc/place:bunn`
+- `ocd-division/country:us/state:nc/place:burgaw`
+- `ocd-division/country:us/state:nc/place:butner`
+- `ocd-division/country:us/state:nc/place:cajah~s_mountain`
+- `ocd-division/country:us/state:nc/place:calabash`
+- `ocd-division/country:us/state:nc/place:calypso`
+- `ocd-division/country:us/state:nc/place:candor`
+- `ocd-division/country:us/state:nc/place:canton`
+- `ocd-division/country:us/state:nc/place:cape_carteret`
+- `ocd-division/country:us/state:nc/place:carolina_beach`
+- `ocd-division/country:us/state:nc/place:carolina_shores`
+- `ocd-division/country:us/state:nc/place:carrboro`
+- `ocd-division/country:us/state:nc/place:carthage`
+- `ocd-division/country:us/state:nc/place:caswell_beach`
+- `ocd-division/country:us/state:nc/place:catawba`
+- `ocd-division/country:us/state:nc/place:cedar_point`
+- `ocd-division/country:us/state:nc/place:cedar_rock`
+- `ocd-division/country:us/state:nc/place:cerro_gordo`
+- `ocd-division/country:us/state:nc/place:chadbourn`
+- `ocd-division/country:us/state:nc/place:chapel_hill`
+- `ocd-division/country:us/state:nc/place:cherryville`
+- `ocd-division/country:us/state:nc/place:china_grove`
+- `ocd-division/country:us/state:nc/place:chocowinity`
+- `ocd-division/country:us/state:nc/place:claremont`
+- `ocd-division/country:us/state:nc/place:clarkton`
+- `ocd-division/country:us/state:nc/place:clayton`
+- `ocd-division/country:us/state:nc/place:clemmons`
+- `ocd-division/country:us/state:nc/place:cleveland`
+- `ocd-division/country:us/state:nc/place:clyde`
+- `ocd-division/country:us/state:nc/place:coats`
+- `ocd-division/country:us/state:nc/place:cofield`
+- `ocd-division/country:us/state:nc/place:columbus`
+- `ocd-division/country:us/state:nc/place:concord`
+- `ocd-division/country:us/state:nc/place:connelly_springs`
+- `ocd-division/country:us/state:nc/place:conover`
+- `ocd-division/country:us/state:nc/place:cooleemee`
+- `ocd-division/country:us/state:nc/place:cornelius`
+- `ocd-division/country:us/state:nc/place:cramerton`
+- `ocd-division/country:us/state:nc/place:creedmoor`
+- `ocd-division/country:us/state:nc/place:crossnore`
+- `ocd-division/country:us/state:nc/place:dallas`
+- `ocd-division/country:us/state:nc/place:davidson`
+- `ocd-division/country:us/state:nc/place:denton`
+- `ocd-division/country:us/state:nc/place:dillsboro`
+- `ocd-division/country:us/state:nc/place:drexel`
+- `ocd-division/country:us/state:nc/place:dublin`
+- `ocd-division/country:us/state:nc/place:duck`
+- `ocd-division/country:us/state:nc/place:durham`
+- `ocd-division/country:us/state:nc/place:earl`
+- `ocd-division/country:us/state:nc/place:east_spencer`
+- `ocd-division/country:us/state:nc/place:eastover`
+- `ocd-division/country:us/state:nc/place:eden`
+- `ocd-division/country:us/state:nc/place:elizabethtown`
+- `ocd-division/country:us/state:nc/place:elk_park`
+- `ocd-division/country:us/state:nc/place:ellenboro`
+- `ocd-division/country:us/state:nc/place:ellerbe`
+- `ocd-division/country:us/state:nc/place:elm_city`
+- `ocd-division/country:us/state:nc/place:elon`
+- `ocd-division/country:us/state:nc/place:emerald_isle`
+- `ocd-division/country:us/state:nc/place:everetts`
+- `ocd-division/country:us/state:nc/place:fair_bluff`
+- `ocd-division/country:us/state:nc/place:fairmont`
+- `ocd-division/country:us/state:nc/place:fairview`
+- `ocd-division/country:us/state:nc/place:faison`
+- `ocd-division/country:us/state:nc/place:faith`
+- `ocd-division/country:us/state:nc/place:falcon`
+- `ocd-division/country:us/state:nc/place:fallston`
+- `ocd-division/country:us/state:nc/place:farmville`
+- `ocd-division/country:us/state:nc/place:flat_rock`
+- `ocd-division/country:us/state:nc/place:fletcher`
+- `ocd-division/country:us/state:nc/place:forest_city`
+- `ocd-division/country:us/state:nc/place:forest_hills`
+- `ocd-division/country:us/state:nc/place:fountain`
+- `ocd-division/country:us/state:nc/place:four_oaks`
+- `ocd-division/country:us/state:nc/place:franklin`
+- `ocd-division/country:us/state:nc/place:franklinton`
+- `ocd-division/country:us/state:nc/place:franklinville`
+- `ocd-division/country:us/state:nc/place:fuquay-varina`
+- `ocd-division/country:us/state:nc/place:gamewell`
+- `ocd-division/country:us/state:nc/place:garland`
+- `ocd-division/country:us/state:nc/place:garner`
+- `ocd-division/country:us/state:nc/place:gastonia`
+- `ocd-division/country:us/state:nc/place:gibsonville`
+- `ocd-division/country:us/state:nc/place:glen_alpine`
+- `ocd-division/country:us/state:nc/place:godwin`
+- `ocd-division/country:us/state:nc/place:goldston`
+- `ocd-division/country:us/state:nc/place:graham`
+- `ocd-division/country:us/state:nc/place:granite_falls`
+- `ocd-division/country:us/state:nc/place:granite_quarry`
+- `ocd-division/country:us/state:nc/place:green_level`
+- `ocd-division/country:us/state:nc/place:greenevers`
+- `ocd-division/country:us/state:nc/place:grifton`
+- `ocd-division/country:us/state:nc/place:grimesland`
+- `ocd-division/country:us/state:nc/place:grover`
+- `ocd-division/country:us/state:nc/place:halifax`
+- `ocd-division/country:us/state:nc/place:hamilton`
+- `ocd-division/country:us/state:nc/place:hamlet`
+- `ocd-division/country:us/state:nc/place:harmony`
+- `ocd-division/country:us/state:nc/place:harrells`
+- `ocd-division/country:us/state:nc/place:harrellsville`
+- `ocd-division/country:us/state:nc/place:harrisburg`
+- `ocd-division/country:us/state:nc/place:haw_river`
+- `ocd-division/country:us/state:nc/place:hemby_bridge`
+- `ocd-division/country:us/state:nc/place:hertford`
+- `ocd-division/country:us/state:nc/place:high_shoals`
+- `ocd-division/country:us/state:nc/place:highlands`
+- `ocd-division/country:us/state:nc/place:hildebran`
+- `ocd-division/country:us/state:nc/place:hillsborough`
+- `ocd-division/country:us/state:nc/place:hobgood`
+- `ocd-division/country:us/state:nc/place:hoffman`
+- `ocd-division/country:us/state:nc/place:holden_beach`
+- `ocd-division/country:us/state:nc/place:holly_ridge`
+- `ocd-division/country:us/state:nc/place:holly_springs`
+- `ocd-division/country:us/state:nc/place:hookerton`
+- `ocd-division/country:us/state:nc/place:hope_mills`
+- `ocd-division/country:us/state:nc/place:hudson`
+- `ocd-division/country:us/state:nc/place:huntersville`
+- `ocd-division/country:us/state:nc/place:indian_beach`
+- `ocd-division/country:us/state:nc/place:indian_trail`
+- `ocd-division/country:us/state:nc/place:jamestown`
+- `ocd-division/country:us/state:nc/place:jamesville`
+- `ocd-division/country:us/state:nc/place:kannapolis`
+- `ocd-division/country:us/state:nc/place:kenansville`
+- `ocd-division/country:us/state:nc/place:kenly`
+- `ocd-division/country:us/state:nc/place:kernersville`
+- `ocd-division/country:us/state:nc/place:kill_devil_hills`
+- `ocd-division/country:us/state:nc/place:king`
+- `ocd-division/country:us/state:nc/place:kingstown`
+- `ocd-division/country:us/state:nc/place:kinston`
+- `ocd-division/country:us/state:nc/place:kitty_hawk`
+- `ocd-division/country:us/state:nc/place:knightdale`
+- `ocd-division/country:us/state:nc/place:kure_beach`
+- `ocd-division/country:us/state:nc/place:la_grange`
+- `ocd-division/country:us/state:nc/place:lake_lure`
+- `ocd-division/country:us/state:nc/place:lake_park`
+- `ocd-division/country:us/state:nc/place:lake_waccamaw`
+- `ocd-division/country:us/state:nc/place:landis`
+- `ocd-division/country:us/state:nc/place:lattimore`
+- `ocd-division/country:us/state:nc/place:laurel_park`
+- `ocd-division/country:us/state:nc/place:lawndale`
+- `ocd-division/country:us/state:nc/place:leland`
+- `ocd-division/country:us/state:nc/place:lenoir`
+- `ocd-division/country:us/state:nc/place:lewisville`
+- `ocd-division/country:us/state:nc/place:liberty`
+- `ocd-division/country:us/state:nc/place:lillington`
+- `ocd-division/country:us/state:nc/place:linden`
+- `ocd-division/country:us/state:nc/place:littleton`
+- `ocd-division/country:us/state:nc/place:louisburg`
+- `ocd-division/country:us/state:nc/place:lowell`
+- `ocd-division/country:us/state:nc/place:lucama`
+- `ocd-division/country:us/state:nc/place:lumber_bridge`
+- `ocd-division/country:us/state:nc/place:madison`
+- `ocd-division/country:us/state:nc/place:maggie_valley`
+- `ocd-division/country:us/state:nc/place:magnolia`
+- `ocd-division/country:us/state:nc/place:maiden`
+- `ocd-division/country:us/state:nc/place:manteo`
+- `ocd-division/country:us/state:nc/place:marion`
+- `ocd-division/country:us/state:nc/place:marshville`
+- `ocd-division/country:us/state:nc/place:marvin`
+- `ocd-division/country:us/state:nc/place:matthews`
+- `ocd-division/country:us/state:nc/place:maxton`
+- `ocd-division/country:us/state:nc/place:mayodan`
+- `ocd-division/country:us/state:nc/place:maysville`
+- `ocd-division/country:us/state:nc/place:mcadenville`
+- `ocd-division/country:us/state:nc/place:mebane`
+- `ocd-division/country:us/state:nc/place:micro`
+- `ocd-division/country:us/state:nc/place:middlesex`
+- `ocd-division/country:us/state:nc/place:midland`
+- `ocd-division/country:us/state:nc/place:midway`
+- `ocd-division/country:us/state:nc/place:mills_river`
+- `ocd-division/country:us/state:nc/place:mineral_springs`
+- `ocd-division/country:us/state:nc/place:mint_hill`
+- `ocd-division/country:us/state:nc/place:mocksville`
+- `ocd-division/country:us/state:nc/place:monroe`
+- `ocd-division/country:us/state:nc/place:mooresboro`
+- `ocd-division/country:us/state:nc/place:mooresville`
+- `ocd-division/country:us/state:nc/place:morehead_city`
+- `ocd-division/country:us/state:nc/place:morrisville`
+- `ocd-division/country:us/state:nc/place:mount_gilead`
+- `ocd-division/country:us/state:nc/place:mount_holly`
+- `ocd-division/country:us/state:nc/place:mount_pleasant`
+- `ocd-division/country:us/state:nc/place:murfreesboro`
+- `ocd-division/country:us/state:nc/place:nags_head`
+- `ocd-division/country:us/state:nc/place:nashville`
+- `ocd-division/country:us/state:nc/place:navassa`
+- `ocd-division/country:us/state:nc/place:newland`
+- `ocd-division/country:us/state:nc/place:newport`
+- `ocd-division/country:us/state:nc/place:newton`
+- `ocd-division/country:us/state:nc/place:newton_grove`
+- `ocd-division/country:us/state:nc/place:norlina`
+- `ocd-division/country:us/state:nc/place:north_topsail_beach`
+- `ocd-division/country:us/state:nc/place:north_wilkesboro`
+- `ocd-division/country:us/state:nc/place:oak_city`
+- `ocd-division/country:us/state:nc/place:oak_island`
+- `ocd-division/country:us/state:nc/place:oak_ridge`
+- `ocd-division/country:us/state:nc/place:ocean_isle_beach`
+- `ocd-division/country:us/state:nc/place:old_fort`
+- `ocd-division/country:us/state:nc/place:orrum`
+- `ocd-division/country:us/state:nc/place:ossipee`
+- `ocd-division/country:us/state:nc/place:oxford`
+- `ocd-division/country:us/state:nc/place:parkton`
+- `ocd-division/country:us/state:nc/place:patterson_springs`
+- `ocd-division/country:us/state:nc/place:peletier`
+- `ocd-division/country:us/state:nc/place:pembroke`
+- `ocd-division/country:us/state:nc/place:pikeville`
+- `ocd-division/country:us/state:nc/place:pine_knoll_shores`
+- `ocd-division/country:us/state:nc/place:pine_level`
+- `ocd-division/country:us/state:nc/place:pinebluff`
+- `ocd-division/country:us/state:nc/place:pinehurst`
+- `ocd-division/country:us/state:nc/place:pinetops`
+- `ocd-division/country:us/state:nc/place:pineville`
+- `ocd-division/country:us/state:nc/place:pink_hill`
+- `ocd-division/country:us/state:nc/place:pittsboro`
+- `ocd-division/country:us/state:nc/place:pleasant_garden`
+- `ocd-division/country:us/state:nc/place:polkville`
+- `ocd-division/country:us/state:nc/place:pollocksville`
+- `ocd-division/country:us/state:nc/place:princeton`
+- `ocd-division/country:us/state:nc/place:raeford`
+- `ocd-division/country:us/state:nc/place:ramseur`
+- `ocd-division/country:us/state:nc/place:randleman`
+- `ocd-division/country:us/state:nc/place:ranlo`
+- `ocd-division/country:us/state:nc/place:red_oak`
+- `ocd-division/country:us/state:nc/place:red_springs`
+- `ocd-division/country:us/state:nc/place:reidsville`
+- `ocd-division/country:us/state:nc/place:rennert`
+- `ocd-division/country:us/state:nc/place:rhodhiss`
+- `ocd-division/country:us/state:nc/place:richlands`
+- `ocd-division/country:us/state:nc/place:robbinsville`
+- `ocd-division/country:us/state:nc/place:rockingham`
+- `ocd-division/country:us/state:nc/place:rockwell`
+- `ocd-division/country:us/state:nc/place:rolesville`
+- `ocd-division/country:us/state:nc/place:roper`
+- `ocd-division/country:us/state:nc/place:rose_hill`
+- `ocd-division/country:us/state:nc/place:roseboro`
+- `ocd-division/country:us/state:nc/place:rosman`
+- `ocd-division/country:us/state:nc/place:rowland`
+- `ocd-division/country:us/state:nc/place:rural_hall`
+- `ocd-division/country:us/state:nc/place:ruth`
+- `ocd-division/country:us/state:nc/place:rutherford_college`
+- `ocd-division/country:us/state:nc/place:rutherfordton`
+- `ocd-division/country:us/state:nc/place:salemburg`
+- `ocd-division/country:us/state:nc/place:salisbury`
+- `ocd-division/country:us/state:nc/place:saluda`
+- `ocd-division/country:us/state:nc/place:sandy_creek`
+- `ocd-division/country:us/state:nc/place:sandyfield`
+- `ocd-division/country:us/state:nc/place:saratoga`
+- `ocd-division/country:us/state:nc/place:sawmills`
+- `ocd-division/country:us/state:nc/place:scotland_neck`
+- `ocd-division/country:us/state:nc/place:seagrove`
+- `ocd-division/country:us/state:nc/place:sedalia`
+- `ocd-division/country:us/state:nc/place:selma`
+- `ocd-division/country:us/state:nc/place:seven_devils`
+- `ocd-division/country:us/state:nc/place:seven_springs`
+- `ocd-division/country:us/state:nc/place:shallotte`
+- `ocd-division/country:us/state:nc/place:sharpsburg`
+- `ocd-division/country:us/state:nc/place:shelby`
+- `ocd-division/country:us/state:nc/place:simpson`
+- `ocd-division/country:us/state:nc/place:sims`
+- `ocd-division/country:us/state:nc/place:snow_hill`
+- `ocd-division/country:us/state:nc/place:southern_shores`
+- `ocd-division/country:us/state:nc/place:southport`
+- `ocd-division/country:us/state:nc/place:spencer`
+- `ocd-division/country:us/state:nc/place:spindale`
+- `ocd-division/country:us/state:nc/place:spring_hope`
+- `ocd-division/country:us/state:nc/place:spring_lake`
+- `ocd-division/country:us/state:nc/place:st_helena`
+- `ocd-division/country:us/state:nc/place:st_james`
+- `ocd-division/country:us/state:nc/place:staley`
+- `ocd-division/country:us/state:nc/place:stallings`
+- `ocd-division/country:us/state:nc/place:stanley`
+- `ocd-division/country:us/state:nc/place:stantonsburg`
+- `ocd-division/country:us/state:nc/place:stedman`
+- `ocd-division/country:us/state:nc/place:stem`
+- `ocd-division/country:us/state:nc/place:stokesdale`
+- `ocd-division/country:us/state:nc/place:stoneville`
+- `ocd-division/country:us/state:nc/place:sugar_mountain`
+- `ocd-division/country:us/state:nc/place:summerfield`
+- `ocd-division/country:us/state:nc/place:sunset_beach`
+- `ocd-division/country:us/state:nc/place:surf_city`
+- `ocd-division/country:us/state:nc/place:swansboro`
+- `ocd-division/country:us/state:nc/place:swepsonville`
+- `ocd-division/country:us/state:nc/place:sylva`
+- `ocd-division/country:us/state:nc/place:tabor_city`
+- `ocd-division/country:us/state:nc/place:taylortown`
+- `ocd-division/country:us/state:nc/place:teachey`
+- `ocd-division/country:us/state:nc/place:thomasville`
+- `ocd-division/country:us/state:nc/place:tobaccoville`
+- `ocd-division/country:us/state:nc/place:topsail_beach`
+- `ocd-division/country:us/state:nc/place:trenton`
+- `ocd-division/country:us/state:nc/place:trinity`
+- `ocd-division/country:us/state:nc/place:troutman`
+- `ocd-division/country:us/state:nc/place:tryon`
+- `ocd-division/country:us/state:nc/place:turkey`
+- `ocd-division/country:us/state:nc/place:unionville`
+- `ocd-division/country:us/state:nc/place:valdese`
+- `ocd-division/country:us/state:nc/place:varnamtown`
+- `ocd-division/country:us/state:nc/place:vass`
+- `ocd-division/country:us/state:nc/place:waco`
+- `ocd-division/country:us/state:nc/place:wade`
+- `ocd-division/country:us/state:nc/place:wake_forest`
+- `ocd-division/country:us/state:nc/place:walkertown`
+- `ocd-division/country:us/state:nc/place:wallace`
+- `ocd-division/country:us/state:nc/place:wallburg`
+- `ocd-division/country:us/state:nc/place:walnut_creek`
+- `ocd-division/country:us/state:nc/place:walstonburg`
+- `ocd-division/country:us/state:nc/place:warrenton`
+- `ocd-division/country:us/state:nc/place:warsaw`
+- `ocd-division/country:us/state:nc/place:washington`
+- `ocd-division/country:us/state:nc/place:washington_park`
+- `ocd-division/country:us/state:nc/place:watha`
+- `ocd-division/country:us/state:nc/place:waxhaw`
+- `ocd-division/country:us/state:nc/place:weaverville`
+- `ocd-division/country:us/state:nc/place:webster`
+- `ocd-division/country:us/state:nc/place:weddington`
+- `ocd-division/country:us/state:nc/place:weldon`
+- `ocd-division/country:us/state:nc/place:wendell`
+- `ocd-division/country:us/state:nc/place:wentworth`
+- `ocd-division/country:us/state:nc/place:wesley_chapel`
+- `ocd-division/country:us/state:nc/place:whispering_pines`
+- `ocd-division/country:us/state:nc/place:white_lake`
+- `ocd-division/country:us/state:nc/place:whitsett`
+- `ocd-division/country:us/state:nc/place:wilkesboro`
+- `ocd-division/country:us/state:nc/place:wilmington`
+- `ocd-division/country:us/state:nc/place:wilson~s_mills`
+- `ocd-division/country:us/state:nc/place:windsor`
+- `ocd-division/country:us/state:nc/place:winfall`
+- `ocd-division/country:us/state:nc/place:wingate`
+- `ocd-division/country:us/state:nc/place:winterville`
+- `ocd-division/country:us/state:nc/place:winton`
+- `ocd-division/country:us/state:nc/place:woodfin`
+- `ocd-division/country:us/state:nc/place:wrightsville_beach`
+- `ocd-division/country:us/state:nc/place:yadkinville`
+- `ocd-division/country:us/state:nc/place:yanceyville`
+- `ocd-division/country:us/state:nc/place:youngsville`
+- `ocd-division/country:us/state:nc/place:zebulon`
+- `ocd-division/country:us/state:nj`
+- `ocd-division/country:us/state:nm/county:san_juan`
+- `ocd-division/country:us/state:nm/place:alamogordo`
+- `ocd-division/country:us/state:nm/place:albuquerque`
+- `ocd-division/country:us/state:nm/place:anthony`
+- `ocd-division/country:us/state:nm/place:belen`
+- `ocd-division/country:us/state:nm/place:capitan`
+- `ocd-division/country:us/state:nm/place:carlsbad`
+- `ocd-division/country:us/state:nm/place:causey`
+- `ocd-division/country:us/state:nm/place:cimarron`
+- `ocd-division/country:us/state:nm/place:clayton`
+- `ocd-division/country:us/state:nm/place:cloudcroft`
+- `ocd-division/country:us/state:nm/place:columbus`
+- `ocd-division/country:us/state:nm/place:deming`
+- `ocd-division/country:us/state:nm/place:des_moines`
+- `ocd-division/country:us/state:nm/place:dexter`
+- `ocd-division/country:us/state:nm/place:dora`
+- `ocd-division/country:us/state:nm/place:eagle_nest`
+- `ocd-division/country:us/state:nm/place:edgewood`
+- `ocd-division/country:us/state:nm/place:elephant_butte`
+- `ocd-division/country:us/state:nm/place:encino`
+- `ocd-division/country:us/state:nm/place:estancia`
+- `ocd-division/country:us/state:nm/place:eunice`
+- `ocd-division/country:us/state:nm/place:fort_sumner`
+- `ocd-division/country:us/state:nm/place:grady`
+- `ocd-division/country:us/state:nm/place:hagerman`
+- `ocd-division/country:us/state:nm/place:hatch`
+- `ocd-division/country:us/state:nm/place:hope`
+- `ocd-division/country:us/state:nm/place:house`
+- `ocd-division/country:us/state:nm/place:hurley`
+- `ocd-division/country:us/state:nm/place:jal`
+- `ocd-division/country:us/state:nm/place:lake_arthur`
+- `ocd-division/country:us/state:nm/place:las_cruces/council_district:3`
+- `ocd-division/country:us/state:nm/place:las_cruces/council_district:5`
+- `ocd-division/country:us/state:nm/place:las_cruces/council_district:6`
+- `ocd-division/country:us/state:nm/place:lordsburg`
+- `ocd-division/country:us/state:nm/place:los_ranchos_de_albuquerque`
+- `ocd-division/country:us/state:nm/place:magdalena`
+- `ocd-division/country:us/state:nm/place:maxwell`
+- `ocd-division/country:us/state:nm/place:melrose`
+- `ocd-division/country:us/state:nm/place:mesilla`
+- `ocd-division/country:us/state:nm/place:moriarty`
+- `ocd-division/country:us/state:nm/place:mosquero`
+- `ocd-division/country:us/state:nm/place:mountainair`
+- `ocd-division/country:us/state:nm/place:pecos`
+- `ocd-division/country:us/state:nm/place:peralta`
+- `ocd-division/country:us/state:nm/place:red_river`
+- `ocd-division/country:us/state:nm/place:reserve`
+- `ocd-division/country:us/state:nm/place:roy`
+- `ocd-division/country:us/state:nm/place:san_jon`
+- `ocd-division/country:us/state:nm/place:santa_clara`
+- `ocd-division/country:us/state:nm/place:santa_fe`
+- `ocd-division/country:us/state:nm/place:silver_city`
+- `ocd-division/country:us/state:nm/place:socorro`
+- `ocd-division/country:us/state:nm/place:springer`
+- `ocd-division/country:us/state:nm/place:sunland_park`
+- `ocd-division/country:us/state:nm/place:tatum`
+- `ocd-division/country:us/state:nm/place:tijeras`
+- `ocd-division/country:us/state:nm/place:truth_or_consequences`
+- `ocd-division/country:us/state:nm/place:tucumcari`
+- `ocd-division/country:us/state:nm/place:tularosa`
+- `ocd-division/country:us/state:nm/place:vaughn`
+- `ocd-division/country:us/state:nm/place:virden`
+- `ocd-division/country:us/state:nm/place:wagon_mound`
+- `ocd-division/country:us/state:nm/place:williamsburg`
+- `ocd-division/country:us/state:ny`
+- `ocd-division/country:us/state:ri/sldu:3`
+- `ocd-division/country:us/state:sc/county:beaufort`
+- `ocd-division/country:us/state:sc/county:union`
+- `ocd-division/country:us/state:sc/place:aiken`
+- `ocd-division/country:us/state:sc/place:arcadia_lakes`
+- `ocd-division/country:us/state:sc/place:atlantic_beach`
+- `ocd-division/country:us/state:sc/place:awendaw`
+- `ocd-division/country:us/state:sc/place:aynor`
+- `ocd-division/country:us/state:sc/place:batesburg-leesville`
+- `ocd-division/country:us/state:sc/place:belton`
+- `ocd-division/country:us/state:sc/place:bethune`
+- `ocd-division/country:us/state:sc/place:blackville`
+- `ocd-division/country:us/state:sc/place:blythewood`
+- `ocd-division/country:us/state:sc/place:bowman`
+- `ocd-division/country:us/state:sc/place:branchville`
+- `ocd-division/country:us/state:sc/place:briarcliffe_acres`
+- `ocd-division/country:us/state:sc/place:brunson`
+- `ocd-division/country:us/state:sc/place:burnettown`
+- `ocd-division/country:us/state:sc/place:calhoun_falls`
+- `ocd-division/country:us/state:sc/place:cameron`
+- `ocd-division/country:us/state:sc/place:campobello`
+- `ocd-division/country:us/state:sc/place:central`
+- `ocd-division/country:us/state:sc/place:central_pacolet`
+- `ocd-division/country:us/state:sc/place:chapin`
+- `ocd-division/country:us/state:sc/place:charleston`
+- `ocd-division/country:us/state:sc/place:chesnee`
+- `ocd-division/country:us/state:sc/place:clover`
+- `ocd-division/country:us/state:sc/place:columbia`
+- `ocd-division/country:us/state:sc/place:conway`
+- `ocd-division/country:us/state:sc/place:cordova`
+- `ocd-division/country:us/state:sc/place:cottageville`
+- `ocd-division/country:us/state:sc/place:cowpens`
+- `ocd-division/country:us/state:sc/place:darlington`
+- `ocd-division/country:us/state:sc/place:due_west`
+- `ocd-division/country:us/state:sc/place:duncan`
+- `ocd-division/country:us/state:sc/place:easley`
+- `ocd-division/country:us/state:sc/place:edisto_beach`
+- `ocd-division/country:us/state:sc/place:ehrhardt`
+- `ocd-division/country:us/state:sc/place:elgin`
+- `ocd-division/country:us/state:sc/place:elko`
+- `ocd-division/country:us/state:sc/place:elloree`
+- `ocd-division/country:us/state:sc/place:eutawville`
+- `ocd-division/country:us/state:sc/place:fairfax`
+- `ocd-division/country:us/state:sc/place:fort_lawn`
+- `ocd-division/country:us/state:sc/place:fort_mill`
+- `ocd-division/country:us/state:sc/place:fountain_inn`
+- `ocd-division/country:us/state:sc/place:furman`
+- `ocd-division/country:us/state:sc/place:georgetown`
+- `ocd-division/country:us/state:sc/place:gilbert`
+- `ocd-division/country:us/state:sc/place:govan`
+- `ocd-division/country:us/state:sc/place:greenville`
+- `ocd-division/country:us/state:sc/place:greer`
+- `ocd-division/country:us/state:sc/place:harleyville`
+- `ocd-division/country:us/state:sc/place:hartsville`
+- `ocd-division/country:us/state:sc/place:heath_springs`
+- `ocd-division/country:us/state:sc/place:hickory_grove`
+- `ocd-division/country:us/state:sc/place:hilda`
+- `ocd-division/country:us/state:sc/place:holly_hill`
+- `ocd-division/country:us/state:sc/place:honea_path`
+- `ocd-division/country:us/state:sc/place:inman`
+- `ocd-division/country:us/state:sc/place:irmo`
+- `ocd-division/country:us/state:sc/place:isle_of_palms`
+- `ocd-division/country:us/state:sc/place:jamestown`
+- `ocd-division/country:us/state:sc/place:jefferson`
+- `ocd-division/country:us/state:sc/place:johnsonville`
+- `ocd-division/country:us/state:sc/place:kershaw`
+- `ocd-division/country:us/state:sc/place:kline`
+- `ocd-division/country:us/state:sc/place:lamar`
+- `ocd-division/country:us/state:sc/place:landrum`
+- `ocd-division/country:us/state:sc/place:lexington`
+- `ocd-division/country:us/state:sc/place:liberty`
+- `ocd-division/country:us/state:sc/place:lincolnville`
+- `ocd-division/country:us/state:sc/place:lodge`
+- `ocd-division/country:us/state:sc/place:loris`
+- `ocd-division/country:us/state:sc/place:lowndesville`
+- `ocd-division/country:us/state:sc/place:lowrys`
+- `ocd-division/country:us/state:sc/place:luray`
+- `ocd-division/country:us/state:sc/place:lyman`
+- `ocd-division/country:us/state:sc/place:mauldin`
+- `ocd-division/country:us/state:sc/place:mayesville`
+- `ocd-division/country:us/state:sc/place:mcclellanville`
+- `ocd-division/country:us/state:sc/place:mcconnells`
+- `ocd-division/country:us/state:sc/place:moncks_corner`
+- `ocd-division/country:us/state:sc/place:monetta`
+- `ocd-division/country:us/state:sc/place:mount_croghan`
+- `ocd-division/country:us/state:sc/place:mount_pleasant`
+- `ocd-division/country:us/state:sc/place:myrtle_beach`
+- `ocd-division/country:us/state:sc/place:neeses`
+- `ocd-division/country:us/state:sc/place:north`
+- `ocd-division/country:us/state:sc/place:north_myrtle_beach`
+- `ocd-division/country:us/state:sc/place:olanta`
+- `ocd-division/country:us/state:sc/place:pacolet`
+- `ocd-division/country:us/state:sc/place:pamplico`
+- `ocd-division/country:us/state:sc/place:patrick`
+- `ocd-division/country:us/state:sc/place:pawleys_island`
+- `ocd-division/country:us/state:sc/place:pelion`
+- `ocd-division/country:us/state:sc/place:pelzer`
+- `ocd-division/country:us/state:sc/place:pendleton`
+- `ocd-division/country:us/state:sc/place:perry`
+- `ocd-division/country:us/state:sc/place:pickens`
+- `ocd-division/country:us/state:sc/place:pine_ridge`
+- `ocd-division/country:us/state:sc/place:prosperity`
+- `ocd-division/country:us/state:sc/place:ravenel`
+- `ocd-division/country:us/state:sc/place:reevesville`
+- `ocd-division/country:us/state:sc/place:reidville`
+- `ocd-division/country:us/state:sc/place:richburg`
+- `ocd-division/country:us/state:sc/place:ridgeland`
+- `ocd-division/country:us/state:sc/place:ridgeville`
+- `ocd-division/country:us/state:sc/place:rockville`
+- `ocd-division/country:us/state:sc/place:rowesville`
+- `ocd-division/country:us/state:sc/place:ruby`
+- `ocd-division/country:us/state:sc/place:salem`
+- `ocd-division/country:us/state:sc/place:salley`
+- `ocd-division/country:us/state:sc/place:scranton`
+- `ocd-division/country:us/state:sc/place:seabrook_island`
+- `ocd-division/country:us/state:sc/place:seneca`
+- `ocd-division/country:us/state:sc/place:sharon`
+- `ocd-division/country:us/state:sc/place:simpsonville`
+- `ocd-division/country:us/state:sc/place:six_mile`
+- `ocd-division/country:us/state:sc/place:smoaks`
+- `ocd-division/country:us/state:sc/place:smyrna`
+- `ocd-division/country:us/state:sc/place:snelling`
+- `ocd-division/country:us/state:sc/place:society_hill`
+- `ocd-division/country:us/state:sc/place:spartanburg`
+- `ocd-division/country:us/state:sc/place:springdale`
+- `ocd-division/country:us/state:sc/place:springfield`
+- `ocd-division/country:us/state:sc/place:stuckey`
+- `ocd-division/country:us/state:sc/place:summerville`
+- `ocd-division/country:us/state:sc/place:summit`
+- `ocd-division/country:us/state:sc/place:surfside_beach`
+- `ocd-division/country:us/state:sc/place:sycamore`
+- `ocd-division/country:us/state:sc/place:tega_cay`
+- `ocd-division/country:us/state:sc/place:timmonsville`
+- `ocd-division/country:us/state:sc/place:travelers_rest`
+- `ocd-division/country:us/state:sc/place:turbeville`
+- `ocd-division/country:us/state:sc/place:ulmer`
+- `ocd-division/country:us/state:sc/place:vance`
+- `ocd-division/country:us/state:sc/place:wagener`
+- `ocd-division/country:us/state:sc/place:walhalla`
+- `ocd-division/country:us/state:sc/place:walterboro`
+- `ocd-division/country:us/state:sc/place:ward`
+- `ocd-division/country:us/state:sc/place:wellford`
+- `ocd-division/country:us/state:sc/place:west_columbia`
+- `ocd-division/country:us/state:sc/place:west_pelzer`
+- `ocd-division/country:us/state:sc/place:west_union`
+- `ocd-division/country:us/state:sc/place:westminster`
+- `ocd-division/country:us/state:sc/place:williston`
+- `ocd-division/country:us/state:sc/place:woodford`
+- `ocd-division/country:us/state:sc/place:yemassee`
+- `ocd-division/country:us/state:tn/place:humboldt`
+- `ocd-division/country:us/state:tn/place:knoxville`
+- `ocd-division/country:us/state:tn/place:selmer`
+- `ocd-division/country:us/state:tx`
+- `ocd-division/country:us/state:va`
+- `ocd-division/country:us/state:wa`

@@ -8,20 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2021-10-05
-
-- `ocd-division/country:us/state:ak/borough:fairbanks_north_star`
-- `ocd-division/country:us/state:fl/place:homestead`
-- `ocd-division/country:us/state:ia/place:council_bluffs`
-- `ocd-division/country:us/state:nc/place:burlington`
-- `ocd-division/country:us/state:nc/place:durham`
-- `ocd-division/country:us/state:nc/place:hendersonville`
-- `ocd-division/country:us/state:nc/place:jamestown`
-- `ocd-division/country:us/state:nc/place:mooresville`
-- `ocd-division/country:us/state:nc/place:roxboro`
-- `ocd-division/country:us/state:nc/place:southern_pines`
-- `ocd-division/country:us/state:ri/place:east_greenwich`
-
 ## 2021-10-12
 
 - `ocd-division/country:us/state:ok/county:alfalfa/school_district:timberlake`
@@ -48,6 +34,10 @@ within may be out of date.
 ## 2021-10-19
 
 - `ocd-division/country:us/state:sc/place:rock_hill`
+
+## 2021-10-26
+
+- `ocd-division/country:us/state:tn/place:franklin`
 
 ## 2021-11-02
 
@@ -322,6 +312,7 @@ within may be out of date.
 - `ocd-division/country:us/state:id/place:chubbuck`
 - `ocd-division/country:us/state:id/place:coeur_d~alene`
 - `ocd-division/country:us/state:id/place:craigmont`
+- `ocd-division/country:us/state:id/place:culdesac`
 - `ocd-division/country:us/state:id/place:dalton_gardens`
 - `ocd-division/country:us/state:id/place:dayton`
 - `ocd-division/country:us/state:id/place:deary`
@@ -356,6 +347,7 @@ within may be out of date.
 - `ocd-division/country:us/state:id/place:ketchum`
 - `ocd-division/country:us/state:id/place:kuna`
 - `ocd-division/country:us/state:id/place:lava_hot_springs`
+- `ocd-division/country:us/state:id/place:lewiston`
 - `ocd-division/country:us/state:id/place:mackay`
 - `ocd-division/country:us/state:id/place:malad_city`
 - `ocd-division/country:us/state:id/place:mccall`
@@ -372,11 +364,14 @@ within may be out of date.
 - `ocd-division/country:us/state:id/place:new_plymouth`
 - `ocd-division/country:us/state:id/place:nezperce`
 - `ocd-division/country:us/state:id/place:notus`
+- `ocd-division/country:us/state:id/place:onaway`
 - `ocd-division/country:us/state:id/place:orofino`
 - `ocd-division/country:us/state:id/place:osburn`
 - `ocd-division/country:us/state:id/place:oxford`
 - `ocd-division/country:us/state:id/place:parma`
 - `ocd-division/country:us/state:id/place:payette`
+- `ocd-division/country:us/state:id/place:peck`
+- `ocd-division/country:us/state:id/place:plummer`
 - `ocd-division/country:us/state:id/place:pocatello`
 - `ocd-division/country:us/state:id/place:post_falls`
 - `ocd-division/country:us/state:id/place:potlatch`
@@ -389,6 +384,7 @@ within may be out of date.
 - `ocd-division/country:us/state:id/place:shelley`
 - `ocd-division/country:us/state:id/place:shoshone`
 - `ocd-division/country:us/state:id/place:spirit_lake`
+- `ocd-division/country:us/state:id/place:st_anthony`
 - `ocd-division/country:us/state:id/place:stanley`
 - `ocd-division/country:us/state:id/place:star`
 - `ocd-division/country:us/state:id/place:sugar_city`
@@ -526,6 +522,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ks/place:greenleaf`
 - `ocd-division/country:us/state:ks/place:greensburg`
 - `ocd-division/country:us/state:ks/place:grinnell`
+- `ocd-division/country:us/state:ks/place:gypsum`
 - `ocd-division/country:us/state:ks/place:haddam`
 - `ocd-division/country:us/state:ks/place:halstead`
 - `ocd-division/country:us/state:ks/place:hamilton`
@@ -594,6 +591,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ks/place:marion`
 - `ocd-division/country:us/state:ks/place:matfield_green`
 - `ocd-division/country:us/state:ks/place:mccracken`
+- `ocd-division/country:us/state:ks/place:mccune`
 - `ocd-division/country:us/state:ks/place:mcdonald`
 - `ocd-division/country:us/state:ks/place:mclouth`
 - `ocd-division/country:us/state:ks/place:mcpherson`
@@ -616,6 +614,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ks/place:mound_valley`
 - `ocd-division/country:us/state:ks/place:moundridge`
 - `ocd-division/country:us/state:ks/place:mount_hope`
+- `ocd-division/country:us/state:ks/place:mulberry`
 - `ocd-division/country:us/state:ks/place:mullinville`
 - `ocd-division/country:us/state:ks/place:mulvane`
 - `ocd-division/country:us/state:ks/place:munden`
@@ -634,6 +633,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ks/place:oakley`
 - `ocd-division/country:us/state:ks/place:oberlin`
 - `ocd-division/country:us/state:ks/place:offerle`
+- `ocd-division/country:us/state:ks/place:ogden`
 - `ocd-division/country:us/state:ks/place:oketo`
 - `ocd-division/country:us/state:ks/place:olathe`
 - `ocd-division/country:us/state:ks/place:olpe`
@@ -653,6 +653,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ks/place:peabody`
 - `ocd-division/country:us/state:ks/place:perry`
 - `ocd-division/country:us/state:ks/place:peru`
+- `ocd-division/country:us/state:ks/place:pittsburg`
 - `ocd-division/country:us/state:ks/place:plains`
 - `ocd-division/country:us/state:ks/place:plainville`
 - `ocd-division/country:us/state:ks/place:pleasanton`
@@ -737,6 +738,9 @@ within may be out of date.
 - `ocd-division/country:us/state:ks/place:westwood_hills`
 - `ocd-division/country:us/state:ks/place:white_city`
 - `ocd-division/country:us/state:ks/place:whitewater`
+- `ocd-division/country:us/state:ks/place:wichita/council_district:1`
+- `ocd-division/country:us/state:ks/place:wichita/council_district:3`
+- `ocd-division/country:us/state:ks/place:wichita/council_district:6`
 - `ocd-division/country:us/state:ks/place:williamsburg`
 - `ocd-division/country:us/state:ks/place:wilmore`
 - `ocd-division/country:us/state:ks/place:wilsey`
@@ -750,27 +754,39 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:agawam_town`
 - `ocd-division/country:us/state:ma/place:amherst`
 - `ocd-division/country:us/state:ma/place:attleboro`
+- `ocd-division/country:us/state:ma/place:barnstable_town`
 - `ocd-division/country:us/state:ma/place:beverly`
+- `ocd-division/country:us/state:ma/place:boston`
 - `ocd-division/country:us/state:ma/place:braintree_town`
+- `ocd-division/country:us/state:ma/place:brockton`
 - `ocd-division/country:us/state:ma/place:cambridge`
 - `ocd-division/country:us/state:ma/place:chelsea`
 - `ocd-division/country:us/state:ma/place:chicopee`
 - `ocd-division/country:us/state:ma/place:easthampton_town`
+- `ocd-division/country:us/state:ma/place:everett`
+- `ocd-division/country:us/state:ma/place:fall_river`
 - `ocd-division/country:us/state:ma/place:fitchburg`
+- `ocd-division/country:us/state:ma/place:framingham`
 - `ocd-division/country:us/state:ma/place:gardner`
 - `ocd-division/country:us/state:ma/place:gloucester`
 - `ocd-division/country:us/state:ma/place:greenfield_town`
+- `ocd-division/country:us/state:ma/place:holyoke`
 - `ocd-division/country:us/state:ma/place:lowell`
 - `ocd-division/country:us/state:ma/place:lynn`
+- `ocd-division/country:us/state:ma/place:malden`
+- `ocd-division/country:us/state:ma/place:marlborough`
+- `ocd-division/country:us/state:ma/place:medford`
 - `ocd-division/country:us/state:ma/place:melrose`
 - `ocd-division/country:us/state:ma/place:methuen_town`
 - `ocd-division/country:us/state:ma/place:newburyport`
+- `ocd-division/country:us/state:ma/place:north_adams`
 - `ocd-division/country:us/state:ma/place:northampton`
 - `ocd-division/country:us/state:ma/place:peabody`
 - `ocd-division/country:us/state:ma/place:pittsfield`
 - `ocd-division/country:us/state:ma/place:quincy`
 - `ocd-division/country:us/state:ma/place:randolph`
 - `ocd-division/country:us/state:ma/place:revere`
+- `ocd-division/country:us/state:ma/place:salem`
 - `ocd-division/country:us/state:ma/place:somerville`
 - `ocd-division/country:us/state:ma/place:springfield`
 - `ocd-division/country:us/state:ma/place:taunton`
@@ -1170,6 +1186,7 @@ within may be out of date.
 - `ocd-division/country:us/state:nc/place:bryson_city`
 - `ocd-division/country:us/state:nc/place:bunn`
 - `ocd-division/country:us/state:nc/place:burgaw`
+- `ocd-division/country:us/state:nc/place:burlington`
 - `ocd-division/country:us/state:nc/place:butner`
 - `ocd-division/country:us/state:nc/place:cajah~s_mountain`
 - `ocd-division/country:us/state:nc/place:calabash`
@@ -1271,6 +1288,7 @@ within may be out of date.
 - `ocd-division/country:us/state:nc/place:harrisburg`
 - `ocd-division/country:us/state:nc/place:haw_river`
 - `ocd-division/country:us/state:nc/place:hemby_bridge`
+- `ocd-division/country:us/state:nc/place:hendersonville`
 - `ocd-division/country:us/state:nc/place:hertford`
 - `ocd-division/country:us/state:nc/place:high_shoals`
 - `ocd-division/country:us/state:nc/place:highlands`
@@ -1427,6 +1445,7 @@ within may be out of date.
 - `ocd-division/country:us/state:nc/place:simpson`
 - `ocd-division/country:us/state:nc/place:sims`
 - `ocd-division/country:us/state:nc/place:snow_hill`
+- `ocd-division/country:us/state:nc/place:southern_pines`
 - `ocd-division/country:us/state:nc/place:southern_shores`
 - `ocd-division/country:us/state:nc/place:southport`
 - `ocd-division/country:us/state:nc/place:spencer`
@@ -1503,6 +1522,13 @@ within may be out of date.
 - `ocd-division/country:us/state:nc/place:yanceyville`
 - `ocd-division/country:us/state:nc/place:youngsville`
 - `ocd-division/country:us/state:nc/place:zebulon`
+- `ocd-division/country:us/state:nh/place:berlin`
+- `ocd-division/country:us/state:nh/place:dover`
+- `ocd-division/country:us/state:nh/place:keene`
+- `ocd-division/country:us/state:nh/place:manchester`
+- `ocd-division/country:us/state:nh/place:nashua`
+- `ocd-division/country:us/state:nh/place:portsmouth`
+- `ocd-division/country:us/state:nh/place:rochester`
 - `ocd-division/country:us/state:nj`
 - `ocd-division/country:us/state:nm/county:san_juan`
 - `ocd-division/country:us/state:nm/place:alamogordo`
@@ -1946,6 +1972,30 @@ within may be out of date.
 - `ocd-division/country:us/state:ut/place:woods_cross`
 - `ocd-division/country:us/state:va`
 - `ocd-division/country:us/state:wa`
+
+## 2021-11-09
+
+- `ocd-division/country:us/state:ar/place:walnut_ridge`
+- `ocd-division/country:us/state:ok/county:caddo`
+- `ocd-division/country:us/state:ok/county:canadian/school_district:yukon`
+- `ocd-division/country:us/state:ok/county:coal`
+- `ocd-division/country:us/state:ok/county:comanche/school_district:flower_mound`
+- `ocd-division/country:us/state:ok/county:delaware/school_district:colcord`
+- `ocd-division/country:us/state:ok/county:harper/school_district:laverne`
+- `ocd-division/country:us/state:ok/county:hughes/council_district:3`
+- `ocd-division/country:us/state:ok/county:kay/school_district:blackwell`
+- `ocd-division/country:us/state:ok/county:noble/council_district:3`
+- `ocd-division/country:us/state:ok/county:okmulgee/council_district:3`
+- `ocd-division/country:us/state:ok/place:calvin`
+- `ocd-division/country:us/state:ok/place:dustin`
+- `ocd-division/country:us/state:ok/place:erick`
+- `ocd-division/country:us/state:ok/place:fairland`
+- `ocd-division/country:us/state:ok/place:hydro`
+- `ocd-division/country:us/state:ok/place:lawton/council_district:2`
+- `ocd-division/country:us/state:ok/place:mcalester`
+- `ocd-division/country:us/state:ok/place:moore`
+- `ocd-division/country:us/state:ok/place:seminole`
+- `ocd-division/country:us/state:ok/place:warner`
 
 ## 2021-11-13
 

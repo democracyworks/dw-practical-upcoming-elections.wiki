@@ -11,10 +11,12 @@ within may be out of date.
 ## 2021-10-19
 
 - `ocd-division/country:us/state:ga/county:clayton/council_district:1`
+- `ocd-division/country:us/state:nh/sldl:rockingham_6`
 - `ocd-division/country:us/state:sc/place:rock_hill`
 
 ## 2021-10-26
 
+- `ocd-division/country:us/state:nh/sldl:cheshire_9`
 - `ocd-division/country:us/state:tn/place:franklin`
 
 ## 2021-11-02
@@ -2223,3 +2225,7 @@ within may be out of date.
 ## 2021-11-16
 
 - `ocd-division/country:us/state:fl/place:gainesville`
+
+## 2021-11-23
+
+- `ocd-division/country:us/state:sc/place:due_west`

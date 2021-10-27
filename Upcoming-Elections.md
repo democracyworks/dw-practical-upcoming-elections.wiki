@@ -2223,3 +2223,8 @@ within may be out of date.
 ## 2021-11-23
 
 - `ocd-division/country:us/state:sc/place:due_west`
+
+## 2021-12-07
+
+- `ocd-division/country:us/state:nh/sldl:rockingham_6`
+- `ocd-division/country:us/state:sc/place:latta`

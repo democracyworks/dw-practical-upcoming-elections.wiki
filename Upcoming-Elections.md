@@ -8,11 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2021-10-26
-
-- `ocd-division/country:us/state:nh/sldl:cheshire_9`
-- `ocd-division/country:us/state:tn/place:franklin`
-
 ## 2021-11-02
 
 - `ocd-division/country:us/state:az/county:apache/school_district:round_valley_unified_district`

@@ -8,40 +8,31 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2021-11-09
-
-- `ocd-division/country:us/state:ar/place:walnut_ridge`
-- `ocd-division/country:us/state:ok/county:caddo`
-- `ocd-division/country:us/state:ok/county:canadian/school_district:yukon`
-- `ocd-division/country:us/state:ok/county:coal`
-- `ocd-division/country:us/state:ok/county:comanche/school_district:flower_mound`
-- `ocd-division/country:us/state:ok/county:delaware/school_district:colcord`
-- `ocd-division/country:us/state:ok/county:harper/school_district:laverne`
-- `ocd-division/country:us/state:ok/county:hughes/council_district:3`
-- `ocd-division/country:us/state:ok/county:kay/school_district:blackwell`
-- `ocd-division/country:us/state:ok/county:noble/council_district:3`
-- `ocd-division/country:us/state:ok/county:okmulgee/council_district:3`
-- `ocd-division/country:us/state:ok/place:calvin`
-- `ocd-division/country:us/state:ok/place:dustin`
-- `ocd-division/country:us/state:ok/place:erick`
-- `ocd-division/country:us/state:ok/place:fairland`
-- `ocd-division/country:us/state:ok/place:hydro`
-- `ocd-division/country:us/state:ok/place:lawton/council_district:2`
-- `ocd-division/country:us/state:ok/place:mcalester`
-- `ocd-division/country:us/state:ok/place:moore`
-- `ocd-division/country:us/state:ok/place:seminole`
-- `ocd-division/country:us/state:ok/place:warner`
-
-## 2021-11-13
-
-- `ocd-division/country:us/state:la`
-
 ## 2021-11-16
 
 - `ocd-division/country:us/state:fl/place:gainesville`
+- `ocd-division/country:us/state:fl/place:hialeah`
+- `ocd-division/country:us/state:fl/place:miami_beach`
+- `ocd-division/country:us/state:fl/place:ocala`
+- `ocd-division/country:us/state:fl/place:sunny_isles_beach`
+- `ocd-division/country:us/state:sc/place:central_pacolet`
+- `ocd-division/country:us/state:sc/place:columbia`
+- `ocd-division/country:us/state:sc/place:conway`
+- `ocd-division/country:us/state:sc/place:hartsville`
+- `ocd-division/country:us/state:sc/place:lincolnville`
+- `ocd-division/country:us/state:sc/place:lodge`
+- `ocd-division/country:us/state:sc/place:pine_ridge`
+- `ocd-division/country:us/state:sc/place:society_hill`
 
 ## 2021-11-23
 
+- `ocd-division/country:us/state:fl/place:everglades`
+- `ocd-division/country:us/state:ms/county:chickasaw`
+- `ocd-division/country:us/state:ms/county:george`
+- `ocd-division/country:us/state:ms/county:hinds`
+- `ocd-division/country:us/state:ms/county:jackson/council_district:2`
+- `ocd-division/country:us/state:ms/county:lee/council_district:3`
+- `ocd-division/country:us/state:ms/sldu:32`
 - `ocd-division/country:us/state:sc/place:due_west`
 
 ## 2021-12-04
@@ -51,6 +42,7 @@ within may be out of date.
 ## 2021-12-07
 
 - `ocd-division/country:us/state:fl/place:jacksonville`
+- `ocd-division/country:us/state:fl/place:port_st_lucie`
 - `ocd-division/country:us/state:ma/place:needham`
 - `ocd-division/country:us/state:nh/sldl:rockingham_6`
 - `ocd-division/country:us/state:sc/place:latta`

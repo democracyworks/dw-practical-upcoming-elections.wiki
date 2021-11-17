@@ -35,6 +35,10 @@ within may be out of date.
 - `ocd-division/country:us/state:ms/sldu:32`
 - `ocd-division/country:us/state:sc/place:due_west`
 
+## 2021-11-30
+
+- `ocd-division/country:us/state:ma/sldl:4th_essex`
+
 ## 2021-12-04
 
 - `ocd-division/country:us/state:tn/place:ashland_city`
@@ -46,3 +50,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:needham`
 - `ocd-division/country:us/state:nh/sldl:rockingham_6`
 - `ocd-division/country:us/state:sc/place:latta`
+
+## 2021-12-18
+
+- `ocd-division/country:us/state:hi/county:kauai`

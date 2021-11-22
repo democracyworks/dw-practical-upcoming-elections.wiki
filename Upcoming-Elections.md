@@ -8,22 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2021-11-16
-
-- `ocd-division/country:us/state:fl/place:gainesville`
-- `ocd-division/country:us/state:fl/place:hialeah`
-- `ocd-division/country:us/state:fl/place:miami_beach`
-- `ocd-division/country:us/state:fl/place:ocala`
-- `ocd-division/country:us/state:fl/place:sunny_isles_beach`
-- `ocd-division/country:us/state:sc/place:central_pacolet`
-- `ocd-division/country:us/state:sc/place:columbia`
-- `ocd-division/country:us/state:sc/place:conway`
-- `ocd-division/country:us/state:sc/place:hartsville`
-- `ocd-division/country:us/state:sc/place:lincolnville`
-- `ocd-division/country:us/state:sc/place:lodge`
-- `ocd-division/country:us/state:sc/place:pine_ridge`
-- `ocd-division/country:us/state:sc/place:society_hill`
-
 ## 2021-11-23
 
 - `ocd-division/country:us/state:fl/place:everglades`
@@ -37,6 +21,33 @@ within may be out of date.
 
 ## 2021-11-30
 
+- `ocd-division/country:us/state:ga/county:habersham`
+- `ocd-division/country:us/state:ga/county:troup/council_district:5`
+- `ocd-division/country:us/state:ga/place:atlanta`
+- `ocd-division/country:us/state:ga/place:brunswick`
+- `ocd-division/country:us/state:ga/place:carlton`
+- `ocd-division/country:us/state:ga/place:colbert`
+- `ocd-division/country:us/state:ga/place:cordele`
+- `ocd-division/country:us/state:ga/place:duluth`
+- `ocd-division/country:us/state:ga/place:hartwell`
+- `ocd-division/country:us/state:ga/place:marshallville`
+- `ocd-division/country:us/state:ga/place:nashville`
+- `ocd-division/country:us/state:ga/place:nicholls`
+- `ocd-division/country:us/state:ga/place:peachtree_city`
+- `ocd-division/country:us/state:ga/place:portal`
+- `ocd-division/country:us/state:ga/place:stapleton`
+- `ocd-division/country:us/state:ga/place:suwanee`
+- `ocd-division/country:us/state:ga/place:sylvester`
+- `ocd-division/country:us/state:ga/place:valdosta`
+- `ocd-division/country:us/state:ga/place:vienna`
+- `ocd-division/country:us/state:ga/place:warner_robins`
+- `ocd-division/country:us/state:ga/place:woodbury`
+- `ocd-division/country:us/state:ia/place:atlantic`
+- `ocd-division/country:us/state:ia/place:cedar_falls`
+- `ocd-division/country:us/state:ia/place:cedar_rapids`
+- `ocd-division/country:us/state:id/place:blackfoot`
+- `ocd-division/country:us/state:id/place:caldwell`
+- `ocd-division/country:us/state:id/place:pocatello`
 - `ocd-division/country:us/state:ma/sldl:4th_essex`
 
 ## 2021-12-04
@@ -50,6 +61,39 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:needham`
 - `ocd-division/country:us/state:nh/sldl:rockingham_6`
 - `ocd-division/country:us/state:sc/place:latta`
+
+## 2021-12-11
+
+- `ocd-division/country:us/state:la/parish:acadia`
+- `ocd-division/country:us/state:la/parish:ascension`
+- `ocd-division/country:us/state:la/parish:beauregard`
+- `ocd-division/country:us/state:la/parish:bienville`
+- `ocd-division/country:us/state:la/parish:calcasieu`
+- `ocd-division/country:us/state:la/parish:concordia`
+- `ocd-division/country:us/state:la/parish:grant`
+- `ocd-division/country:us/state:la/parish:jefferson`
+- `ocd-division/country:us/state:la/parish:orleans`
+- `ocd-division/country:us/state:la/parish:st_tammany`
+- `ocd-division/country:us/state:la/parish:tensas`
+- `ocd-division/country:us/state:la/place:eunice`
+- `ocd-division/country:us/state:la/place:hosston`
+- `ocd-division/country:us/state:la/place:logansport`
+- `ocd-division/country:us/state:la/place:mangham`
+- `ocd-division/country:us/state:la/place:new_iberia`
+- `ocd-division/country:us/state:la/place:oak_grove`
+- `ocd-division/country:us/state:la/place:oak_ridge`
+- `ocd-division/country:us/state:la/place:oberlin`
+- `ocd-division/country:us/state:la/place:plain_dealing`
+- `ocd-division/country:us/state:la/place:plaucheville`
+- `ocd-division/country:us/state:la/place:richwood`
+- `ocd-division/country:us/state:la/place:shreveport`
+- `ocd-division/country:us/state:la/place:springfield`
+
+## 2021-12-14
+
+- `ocd-division/country:us/state:ct/sldl:116`
+- `ocd-division/country:us/state:ia/sldu:1`
+- `ocd-division/country:us/state:ma/sldu:1st_suffolk_and_middlesex`
 
 ## 2021-12-18
 

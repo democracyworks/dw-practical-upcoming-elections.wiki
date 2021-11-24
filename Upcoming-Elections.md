@@ -53,6 +53,7 @@ within may be out of date.
 ## 2021-12-04
 
 - `ocd-division/country:us/state:tn/place:ashland_city`
+- `ocd-division/country:us/state:tx/place:socorro`
 
 ## 2021-12-07
 
@@ -61,6 +62,11 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:needham`
 - `ocd-division/country:us/state:nh/sldl:rockingham_6`
 - `ocd-division/country:us/state:sc/place:latta`
+- `ocd-division/country:us/state:tx/place:buda`
+- `ocd-division/country:us/state:tx/place:kyle`
+- `ocd-division/country:us/state:tx/place:little_elm`
+- `ocd-division/country:us/state:tx/place:mesquite/council_district:1`
+- `ocd-division/country:us/state:tx/place:mesquite/council_district:3`
 
 ## 2021-12-11
 
@@ -98,3 +104,7 @@ within may be out of date.
 ## 2021-12-18
 
 - `ocd-division/country:us/state:hi/county:kauai`
+
+## 2021-12-28
+
+- `ocd-division/country:us/state:sc/county:greenwood/council_district:5`

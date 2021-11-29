@@ -8,17 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2021-11-23
-
-- `ocd-division/country:us/state:fl/place:everglades`
-- `ocd-division/country:us/state:ms/county:chickasaw`
-- `ocd-division/country:us/state:ms/county:george`
-- `ocd-division/country:us/state:ms/county:hinds`
-- `ocd-division/country:us/state:ms/county:jackson/council_district:2`
-- `ocd-division/country:us/state:ms/county:lee/council_district:3`
-- `ocd-division/country:us/state:ms/sldu:32`
-- `ocd-division/country:us/state:sc/place:due_west`
-
 ## 2021-11-30
 
 - `ocd-division/country:us/state:ga/county:habersham`
@@ -49,6 +38,7 @@ within may be out of date.
 - `ocd-division/country:us/state:id/place:caldwell`
 - `ocd-division/country:us/state:id/place:pocatello`
 - `ocd-division/country:us/state:ma/sldl:4th_essex`
+- `ocd-division/country:us/state:sc/place:society_hill`
 
 ## 2021-12-04
 
@@ -63,6 +53,7 @@ within may be out of date.
 - `ocd-division/country:us/state:nh/sldl:rockingham_6`
 - `ocd-division/country:us/state:sc/place:latta`
 - `ocd-division/country:us/state:tx/place:buda`
+- `ocd-division/country:us/state:tx/place:dickinson`
 - `ocd-division/country:us/state:tx/place:kyle`
 - `ocd-division/country:us/state:tx/place:little_elm`
 - `ocd-division/country:us/state:tx/place:mesquite/council_district:1`

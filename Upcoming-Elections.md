@@ -85,12 +85,17 @@ within may be out of date.
 - `ocd-division/country:us/state:la/place:richwood`
 - `ocd-division/country:us/state:la/place:shreveport`
 - `ocd-division/country:us/state:la/place:springfield`
+- `ocd-division/country:us/state:tx/place:bellaire`
 
 ## 2021-12-14
 
+- `ocd-division/country:us/state:ar/sldu:7`
 - `ocd-division/country:us/state:ct/sldl:116`
 - `ocd-division/country:us/state:ia/sldu:1`
 - `ocd-division/country:us/state:ma/sldu:1st_suffolk_and_middlesex`
+- `ocd-division/country:us/state:tx/place:college_station`
+- `ocd-division/country:us/state:tx/place:edinburg`
+- `ocd-division/country:us/state:tx/place:groves`
 
 ## 2021-12-18
 

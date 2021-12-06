@@ -8,43 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2021-11-30
-
-- `ocd-division/country:us/state:ga/county:habersham`
-- `ocd-division/country:us/state:ga/county:troup/council_district:5`
-- `ocd-division/country:us/state:ga/place:atlanta`
-- `ocd-division/country:us/state:ga/place:brunswick`
-- `ocd-division/country:us/state:ga/place:carlton`
-- `ocd-division/country:us/state:ga/place:colbert`
-- `ocd-division/country:us/state:ga/place:cordele`
-- `ocd-division/country:us/state:ga/place:duluth`
-- `ocd-division/country:us/state:ga/place:hartwell`
-- `ocd-division/country:us/state:ga/place:marshallville`
-- `ocd-division/country:us/state:ga/place:nashville`
-- `ocd-division/country:us/state:ga/place:nicholls`
-- `ocd-division/country:us/state:ga/place:peachtree_city`
-- `ocd-division/country:us/state:ga/place:portal`
-- `ocd-division/country:us/state:ga/place:stapleton`
-- `ocd-division/country:us/state:ga/place:suwanee`
-- `ocd-division/country:us/state:ga/place:sylvester`
-- `ocd-division/country:us/state:ga/place:valdosta`
-- `ocd-division/country:us/state:ga/place:vienna`
-- `ocd-division/country:us/state:ga/place:warner_robins`
-- `ocd-division/country:us/state:ga/place:woodbury`
-- `ocd-division/country:us/state:ia/place:atlantic`
-- `ocd-division/country:us/state:ia/place:cedar_falls`
-- `ocd-division/country:us/state:ia/place:cedar_rapids`
-- `ocd-division/country:us/state:id/place:blackfoot`
-- `ocd-division/country:us/state:id/place:caldwell`
-- `ocd-division/country:us/state:id/place:pocatello`
-- `ocd-division/country:us/state:ma/sldl:4th_essex`
-- `ocd-division/country:us/state:sc/place:society_hill`
-
-## 2021-12-04
-
-- `ocd-division/country:us/state:tn/place:ashland_city`
-- `ocd-division/country:us/state:tx/place:socorro`
-
 ## 2021-12-07
 
 - `ocd-division/country:us/state:fl/place:jacksonville`

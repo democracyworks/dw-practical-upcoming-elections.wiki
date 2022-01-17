@@ -8,21 +8,9 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-01-11
+## 2022-01-18
 
-- `ocd-division/country:us/state:ar/sldu:7`
-- `ocd-division/country:us/state:fl/cd:20`
-- `ocd-division/country:us/state:fl/sldl:88`
-- `ocd-division/country:us/state:fl/sldl:94`
-- `ocd-division/country:us/state:fl/sldu:33`
-- `ocd-division/country:us/state:ma/sldu:1st_suffolk_and_middlesex`
-- `ocd-division/country:us/state:me/sldl:27`
-- `ocd-division/country:us/state:sc/place:charleston`
-- `ocd-division/country:us/state:va/sldl:89`
-
-## 2022-01-15
-
-- `ocd-division/country:us/state:tx/place:mckinney`
+- `ocd-division/country:us/state:ny/sldl:68`
 
 ## 2022-01-25
 
@@ -246,3 +234,12 @@ within may be out of date.
 - `ocd-division/country:us/state:wa/place:shoreline`
 - `ocd-division/country:us/state:wa/place:soap_lake`
 - `ocd-division/country:us/state:wa/place:vancouver`
+
+## 2022-02-15
+
+- `ocd-division/country:us/state:ca/sldl:17`
+- `ocd-division/country:us/state:ca/sldl:49`
+
+## 2022-02-22
+
+- `ocd-division/country:us/state:fl/place:jacksonville`

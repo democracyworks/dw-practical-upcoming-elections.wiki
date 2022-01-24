@@ -8,15 +8,12 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-01-18
-
-- `ocd-division/country:us/state:ny/sldl:68`
-
 ## 2022-01-25
 
 - `ocd-division/country:us/state:ct/sldl:144`
 - `ocd-division/country:us/state:fl/place:florida_city`
 - `ocd-division/country:us/state:fl/place:gainesville`
+- `ocd-division/country:us/state:sc/place:charleston/council_district:1`
 - `ocd-division/country:us/state:sc/place:travelers_rest`
 - `ocd-division/country:us/state:sc/sldu:31`
 - `ocd-division/country:us/state:tx/place:austin/council_district:4`
@@ -35,6 +32,7 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ar/county:garland`
 - `ocd-division/country:us/state:ar/place:conway`
+- `ocd-division/country:us/state:ar/sldu:7`
 - `ocd-division/country:us/state:mn/county:nicollet/council_district:3`
 - `ocd-division/country:us/state:mn/place:bemidji/ward:5`
 - `ocd-division/country:us/state:mn/place:brooklyn_park/council_district:east`
@@ -239,7 +237,18 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ca/sldl:17`
 - `ocd-division/country:us/state:ca/sldl:49`
+- `ocd-division/country:us/state:va/county:spotsylvania/council_district:livingston`
+
+## 2022-02-18
+
+- `ocd-division/country:us/state:fl/place:indian_creek`
 
 ## 2022-02-22
 
+- `ocd-division/country:us/state:ct/sldl:71`
 - `ocd-division/country:us/state:fl/place:jacksonville`
+- `ocd-division/country:us/state:ky/sldl:42`
+
+## 2022-03-01
+
+- `ocd-division/country:us/state:tx`

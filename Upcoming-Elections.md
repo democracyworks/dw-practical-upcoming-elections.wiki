@@ -235,6 +235,7 @@ within may be out of date.
 
 ## 2022-02-15
 
+- `ocd-division/country:us/state:ca/county:san_francisco`
 - `ocd-division/country:us/state:ca/sldl:17`
 - `ocd-division/country:us/state:ca/sldl:49`
 - `ocd-division/country:us/state:va/county:spotsylvania/council_district:livingston`
@@ -249,6 +250,13 @@ within may be out of date.
 - `ocd-division/country:us/state:fl/place:jacksonville`
 - `ocd-division/country:us/state:ky/sldl:42`
 
+## 2022-02-26
+
+- `ocd-division/country:us/state:hi/county:kauai`
+
 ## 2022-03-01
 
+- `ocd-division/country:us/state:mi/sldl:36`
+- `ocd-division/country:us/state:mi/sldl:43`
+- `ocd-division/country:us/state:mi/sldl:74`
 - `ocd-division/country:us/state:tx`

@@ -10,6 +10,7 @@ within may be out of date.
 
 ## 2022-02-01
 
+- `ocd-division/country:us/state:ca/county:shasta/council_district:2`
 - `ocd-division/country:us/state:fl/place:naples`
 - `ocd-division/country:us/state:md/county:prince_george~s/council_district:8`
 
@@ -223,6 +224,8 @@ within may be out of date.
 - `ocd-division/country:us/state:ca/county:san_francisco`
 - `ocd-division/country:us/state:ca/sldl:17`
 - `ocd-division/country:us/state:ca/sldl:49`
+- `ocd-division/country:us/state:ny/sldl:60`
+- `ocd-division/country:us/state:ny/sldl:72`
 - `ocd-division/country:us/state:va/county:spotsylvania/council_district:livingston`
 - `ocd-division/country:us/state:wi/county:adams/council_district:6`
 - `ocd-division/country:us/state:wi/county:ashland/school_district:butternut_school_district`
@@ -373,3 +376,10 @@ within may be out of date.
 - `ocd-division/country:us/state:nm/place:santa_rosa`
 - `ocd-division/country:us/state:nm/place:taos`
 - `ocd-division/country:us/state:tx`
+- `ocd-division/country:us/state:va/county:buckingham`
+
+## 2022-03-08
+
+- `ocd-division/country:us/state:sc/place:campobello`
+- `ocd-division/country:us/state:sc/place:chesnee`
+- `ocd-division/country:us/state:sc/place:lyman`

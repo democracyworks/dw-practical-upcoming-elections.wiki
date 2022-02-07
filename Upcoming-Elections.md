@@ -8,17 +8,12 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-02-01
-
-- `ocd-division/country:us/state:ca/county:shasta/council_district:2`
-- `ocd-division/country:us/state:fl/place:naples`
-- `ocd-division/country:us/state:md/county:prince_george~s/council_district:8`
-
 ## 2022-02-08
 
 - `ocd-division/country:us/state:ar/county:garland`
 - `ocd-division/country:us/state:ar/place:conway`
 - `ocd-division/country:us/state:ar/sldu:7`
+- `ocd-division/country:us/state:fl/place:sunny_isles_beach`
 - `ocd-division/country:us/state:mn/county:nicollet/council_district:3`
 - `ocd-division/country:us/state:mn/place:bemidji/ward:5`
 - `ocd-division/country:us/state:mn/place:brooklyn_park/council_district:east`
@@ -380,6 +375,48 @@ within may be out of date.
 
 ## 2022-03-08
 
+- `ocd-division/country:us/state:az/place:tempe`
+- `ocd-division/country:us/state:fl/county:sarasota`
+- `ocd-division/country:us/state:fl/place:apopka`
+- `ocd-division/country:us/state:fl/place:belle_isle`
+- `ocd-division/country:us/state:fl/place:bunnell`
+- `ocd-division/country:us/state:fl/place:flagler_beach`
+- `ocd-division/country:us/state:fl/place:greenacres`
+- `ocd-division/country:us/state:fl/place:haverhill`
+- `ocd-division/country:us/state:fl/place:highland_beach`
+- `ocd-division/country:us/state:fl/place:hillsboro_beach`
+- `ocd-division/country:us/state:fl/place:juno_beach`
+- `ocd-division/country:us/state:fl/place:jupiter`
+- `ocd-division/country:us/state:fl/place:jupiter_inlet_colony`
+- `ocd-division/country:us/state:fl/place:lake_clarke_shores`
+- `ocd-division/country:us/state:fl/place:lauderdale-by-the-sea`
+- `ocd-division/country:us/state:fl/place:lighthouse_point`
+- `ocd-division/country:us/state:fl/place:loxahatchee_groves`
+- `ocd-division/country:us/state:fl/place:maitland`
+- `ocd-division/country:us/state:fl/place:north_palm_beach`
+- `ocd-division/country:us/state:fl/place:oakland`
+- `ocd-division/country:us/state:fl/place:pahokee`
+- `ocd-division/country:us/state:fl/place:palm_bay`
+- `ocd-division/country:us/state:fl/place:royal_palm_beach`
+- `ocd-division/country:us/state:fl/place:sebring`
+- `ocd-division/country:us/state:fl/place:south_palm_beach`
+- `ocd-division/country:us/state:fl/place:welaka`
+- `ocd-division/country:us/state:fl/place:wellington`
+- `ocd-division/country:us/state:fl/place:winter_park`
+- `ocd-division/country:us/state:fl/sldl:88`
+- `ocd-division/country:us/state:fl/sldu:33`
 - `ocd-division/country:us/state:sc/place:campobello`
 - `ocd-division/country:us/state:sc/place:chesnee`
 - `ocd-division/country:us/state:sc/place:lyman`
+
+## 2022-03-15
+
+- `ocd-division/country:us/state:fl/place:belleair`
+- `ocd-division/country:us/state:fl/place:belleair_beach`
+- `ocd-division/country:us/state:fl/place:belleair_bluffs`
+- `ocd-division/country:us/state:fl/place:clearwater`
+- `ocd-division/country:us/state:fl/place:madeira_beach`
+- `ocd-division/country:us/state:fl/place:oldsmar`
+- `ocd-division/country:us/state:fl/place:redington_beach`
+- `ocd-division/country:us/state:fl/place:surfside`
+- `ocd-division/country:us/state:fl/place:tarpon_springs`

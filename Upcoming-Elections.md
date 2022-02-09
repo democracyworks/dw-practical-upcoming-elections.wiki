@@ -112,7 +112,6 @@ within may be out of date.
 - `ocd-division/country:us/state:ok/place:the_village`
 - `ocd-division/country:us/state:ok/place:tulsa`
 - `ocd-division/country:us/state:ok/place:tushka`
-- `ocd-division/country:us/state:ok/place:tuttle`
 - `ocd-division/country:us/state:sc/place:liberty`
 - `ocd-division/country:us/state:sc/place:sellers`
 - `ocd-division/country:us/state:wa/county:benton/school_district:finley_school_district`
@@ -265,8 +264,6 @@ within may be out of date.
 - `ocd-division/country:us/state:wi/county:marathon/school_district:marathon_city_school_district`
 - `ocd-division/country:us/state:wi/county:milwaukee/council_district:1`
 - `ocd-division/country:us/state:wi/county:milwaukee/council_district:12`
-- `ocd-division/country:us/state:wi/county:milwaukee/council_district:15`
-- `ocd-division/country:us/state:wi/county:milwaukee/council_district:3`
 - `ocd-division/country:us/state:wi/county:milwaukee/school_district:greendale_school_district`
 - `ocd-division/country:us/state:wi/county:milwaukee/school_district:whitnall_school_district`
 - `ocd-division/country:us/state:wi/county:monroe/school_district:sparta_area_school_district`

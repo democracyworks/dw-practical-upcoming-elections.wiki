@@ -228,6 +228,8 @@ within may be out of date.
 ## 2022-03-22
 
 - `ocd-division/country:us/state:fl/place:cutler_bay`
+- `ocd-division/country:us/state:ny/sldl:43`
+- `ocd-division/country:us/state:sc/sldl:18`
 
 ## 2022-03-29
 

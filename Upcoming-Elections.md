@@ -8,18 +8,9 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-02-22
-
-- `ocd-division/country:us/state:ct/sldl:71`
-- `ocd-division/country:us/state:fl/place:jacksonville`
-- `ocd-division/country:us/state:ky/sldl:42`
-
-## 2022-02-26
-
-- `ocd-division/country:us/state:hi/county:kauai`
-
 ## 2022-03-01
 
+- `ocd-division/country:us/state:mi/sldl:15`
 - `ocd-division/country:us/state:mi/sldl:36`
 - `ocd-division/country:us/state:mi/sldl:43`
 - `ocd-division/country:us/state:mi/sldl:74`
@@ -219,6 +210,15 @@ within may be out of date.
 - `ocd-division/country:us/state:fl/place:redington_beach`
 - `ocd-division/country:us/state:fl/place:surfside`
 - `ocd-division/country:us/state:fl/place:tarpon_springs`
+- `ocd-division/country:us/state:ga/county:barrow/council_district:4`
+- `ocd-division/country:us/state:ga/county:talbot/council_district:1`
+- `ocd-division/country:us/state:ga/county:wayne/council_district:5`
+- `ocd-division/country:us/state:ga/place:flowery_branch`
+- `ocd-division/country:us/state:ga/place:jenkinsburg`
+- `ocd-division/country:us/state:ga/place:menlo`
+- `ocd-division/country:us/state:ga/place:monticello`
+- `ocd-division/country:us/state:ga/place:stapleton`
+- `ocd-division/country:us/state:ga/place:sugar_hill`
 - `ocd-division/country:us/state:nh/place:manchester/ward:9`
 
 ## 2022-03-19
@@ -231,10 +231,79 @@ within may be out of date.
 - `ocd-division/country:us/state:ny/sldl:43`
 - `ocd-division/country:us/state:sc/sldl:18`
 
+## 2022-03-26
+
+- `ocd-division/country:us/state:la/parish:allen`
+- `ocd-division/country:us/state:la/parish:assumption/ward:7`
+- `ocd-division/country:us/state:la/parish:bossier`
+- `ocd-division/country:us/state:la/parish:caddo`
+- `ocd-division/country:us/state:la/parish:de_soto`
+- `ocd-division/country:us/state:la/parish:east_baton_rouge/council_district:5`
+- `ocd-division/country:us/state:la/parish:evangeline`
+- `ocd-division/country:us/state:la/parish:jefferson_davis`
+- `ocd-division/country:us/state:la/parish:lincoln`
+- `ocd-division/country:us/state:la/parish:livingston`
+- `ocd-division/country:us/state:la/parish:red_river`
+- `ocd-division/country:us/state:la/parish:st_john_the_baptist`
+- `ocd-division/country:us/state:la/parish:st_landry`
+- `ocd-division/country:us/state:la/parish:webster`
+- `ocd-division/country:us/state:la/parish:west_baton_rouge`
+- `ocd-division/country:us/state:la/place:abbeville`
+- `ocd-division/country:us/state:la/place:bunkie`
+- `ocd-division/country:us/state:la/place:colfax`
+- `ocd-division/country:us/state:la/place:deridder`
+- `ocd-division/country:us/state:la/place:franklin`
+- `ocd-division/country:us/state:la/place:hammond`
+- `ocd-division/country:us/state:la/place:harahan`
+- `ocd-division/country:us/state:la/place:kaplan`
+- `ocd-division/country:us/state:la/place:kenner`
+- `ocd-division/country:us/state:la/place:lake_charles/council_district:a`
+- `ocd-division/country:us/state:la/place:leesville`
+- `ocd-division/country:us/state:la/place:merryville`
+- `ocd-division/country:us/state:la/place:montgomery`
+- `ocd-division/country:us/state:la/place:natchez`
+- `ocd-division/country:us/state:la/place:oak_grove`
+- `ocd-division/country:us/state:la/place:patterson`
+- `ocd-division/country:us/state:la/place:pineville`
+- `ocd-division/country:us/state:la/place:rayville`
+- `ocd-division/country:us/state:la/place:slidell`
+- `ocd-division/country:us/state:la/place:st_martinville`
+- `ocd-division/country:us/state:la/place:tallulah`
+- `ocd-division/country:us/state:la/place:west_monroe`
+- `ocd-division/country:us/state:la/place:winnfield`
+- `ocd-division/country:us/state:la/place:winnsboro`
+- `ocd-division/country:us/state:la/sldl:101`
+- `ocd-division/country:us/state:tx/place:frisco`
+
 ## 2022-03-29
 
+- `ocd-division/country:us/state:ia/place:ankeny`
 - `ocd-division/country:us/state:sc/county:georgetown`
 - `ocd-division/country:us/state:sc/sldu:31`
+
+## 2022-04-05
+
+- `ocd-division/country:us/state:fl/place:bay_harbor_islands`
+- `ocd-division/country:us/state:fl/place:davenport`
+- `ocd-division/country:us/state:fl/place:dundee`
+- `ocd-division/country:us/state:fl/place:frostproof`
+- `ocd-division/country:us/state:fl/place:lake_wales`
+- `ocd-division/country:us/state:fl/place:mulberry`
+- `ocd-division/country:us/state:sc/place:anderson`
+- `ocd-division/country:us/state:sc/place:chesterfield`
+- `ocd-division/country:us/state:sc/place:edgefield`
+- `ocd-division/country:us/state:sc/place:folly_beach`
+- `ocd-division/country:us/state:sc/place:great_falls`
+- `ocd-division/country:us/state:sc/place:hampton`
+- `ocd-division/country:us/state:sc/place:isle_of_palms`
+- `ocd-division/country:us/state:sc/place:johnston`
+- `ocd-division/country:us/state:sc/place:manning`
+- `ocd-division/country:us/state:sc/place:mccormick`
+- `ocd-division/country:us/state:sc/place:perry`
+- `ocd-division/country:us/state:sc/place:ridgeway`
+- `ocd-division/country:us/state:sc/place:south_congaree`
+- `ocd-division/country:us/state:sc/place:summerton`
+- `ocd-division/country:us/state:wi`
 
 ## 2022-04-12
 

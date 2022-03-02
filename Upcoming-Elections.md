@@ -10,6 +10,11 @@ within may be out of date.
 
 ## 2022-03-01
 
+- `ocd-division/country:us/state:ct/place:bloomfield`
+- `ocd-division/country:us/state:ct/place:norwalk/council_district:e`
+- `ocd-division/country:us/state:ct/place:redding`
+- `ocd-division/country:us/state:ct/place:woodbury`
+- `ocd-division/country:us/state:ct/sldl:5`
 - `ocd-division/country:us/state:mi/sldl:15`
 - `ocd-division/country:us/state:mi/sldl:36`
 - `ocd-division/country:us/state:mi/sldl:43`
@@ -54,6 +59,10 @@ within may be out of date.
 - `ocd-division/country:us/state:vt/place:st_albans_city`
 - `ocd-division/country:us/state:vt/place:williston`
 - `ocd-division/country:us/state:vt/place:winooski`
+
+## 2022-03-05
+
+- `ocd-division/country:us/state:de/sldl:4`
 
 ## 2022-03-08
 

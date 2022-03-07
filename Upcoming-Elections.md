@@ -8,62 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-03-01
-
-- `ocd-division/country:us/state:ct/place:bloomfield`
-- `ocd-division/country:us/state:ct/place:norwalk/council_district:e`
-- `ocd-division/country:us/state:ct/place:redding`
-- `ocd-division/country:us/state:ct/place:woodbury`
-- `ocd-division/country:us/state:ct/sldl:5`
-- `ocd-division/country:us/state:mi/sldl:15`
-- `ocd-division/country:us/state:mi/sldl:36`
-- `ocd-division/country:us/state:mi/sldl:43`
-- `ocd-division/country:us/state:mi/sldl:74`
-- `ocd-division/country:us/state:nm/place:artesia`
-- `ocd-division/country:us/state:nm/place:bernalillo`
-- `ocd-division/country:us/state:nm/place:clovis`
-- `ocd-division/country:us/state:nm/place:corrales`
-- `ocd-division/country:us/state:nm/place:cuba`
-- `ocd-division/country:us/state:nm/place:elida`
-- `ocd-division/country:us/state:nm/place:grants`
-- `ocd-division/country:us/state:nm/place:hobbs`
-- `ocd-division/country:us/state:nm/place:jemez_springs`
-- `ocd-division/country:us/state:nm/place:las_vegas`
-- `ocd-division/country:us/state:nm/place:lovington`
-- `ocd-division/country:us/state:nm/place:portales`
-- `ocd-division/country:us/state:nm/place:questa`
-- `ocd-division/country:us/state:nm/place:rio_rancho`
-- `ocd-division/country:us/state:nm/place:roswell`
-- `ocd-division/country:us/state:nm/place:ruidoso`
-- `ocd-division/country:us/state:nm/place:san_ysidro`
-- `ocd-division/country:us/state:nm/place:santa_rosa`
-- `ocd-division/country:us/state:nm/place:taos`
-- `ocd-division/country:us/state:tx`
-- `ocd-division/country:us/state:va/county:buckingham`
-- `ocd-division/country:us/state:vt/place:barre_city`
-- `ocd-division/country:us/state:vt/place:barre_town`
-- `ocd-division/country:us/state:vt/place:bennington`
-- `ocd-division/country:us/state:vt/place:brattleboro`
-- `ocd-division/country:us/state:vt/place:burlington`
-- `ocd-division/country:us/state:vt/place:colchester`
-- `ocd-division/country:us/state:vt/place:essex`
-- `ocd-division/country:us/state:vt/place:georgia`
-- `ocd-division/country:us/state:vt/place:hartford`
-- `ocd-division/country:us/state:vt/place:milton`
-- `ocd-division/country:us/state:vt/place:montpelier`
-- `ocd-division/country:us/state:vt/place:richmond`
-- `ocd-division/country:us/state:vt/place:rutland_city`
-- `ocd-division/country:us/state:vt/place:shelburne`
-- `ocd-division/country:us/state:vt/place:south_burlington`
-- `ocd-division/country:us/state:vt/place:springfield`
-- `ocd-division/country:us/state:vt/place:st_albans_city`
-- `ocd-division/country:us/state:vt/place:williston`
-- `ocd-division/country:us/state:vt/place:winooski`
-
-## 2022-03-05
-
-- `ocd-division/country:us/state:de/sldl:4`
-
 ## 2022-03-08
 
 - `ocd-division/country:us/state:az/place:tempe`
@@ -292,6 +236,10 @@ within may be out of date.
 
 ## 2022-04-05
 
+- `ocd-division/country:us/state:ak/borough:anchorage`
+- `ocd-division/country:us/state:ca/sldl:11`
+- `ocd-division/country:us/state:ca/sldl:62`
+- `ocd-division/country:us/state:ca/sldl:80`
 - `ocd-division/country:us/state:fl/place:bay_harbor_islands`
 - `ocd-division/country:us/state:fl/place:davenport`
 - `ocd-division/country:us/state:fl/place:dundee`

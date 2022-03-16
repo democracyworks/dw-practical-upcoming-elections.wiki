@@ -115,6 +115,7 @@ within may be out of date.
 - `ocd-division/country:us/state:fl/place:frostproof`
 - `ocd-division/country:us/state:fl/place:lake_wales`
 - `ocd-division/country:us/state:fl/place:mulberry`
+- `ocd-division/country:us/state:ga/sldl:45`
 - `ocd-division/country:us/state:ma/place:dartmouth`
 - `ocd-division/country:us/state:mo/county:adair`
 - `ocd-division/country:us/state:mo/county:barry`
@@ -191,6 +192,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:bolivar`
 - `ocd-division/country:us/state:mo/place:boonville`
 - `ocd-division/country:us/state:mo/place:branson`
+- `ocd-division/country:us/state:mo/place:buffalo`
 - `ocd-division/country:us/state:mo/place:caledonia`
 - `ocd-division/country:us/state:mo/place:california`
 - `ocd-division/country:us/state:mo/place:camdenton`
@@ -201,12 +203,15 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:clinton`
 - `ocd-division/country:us/state:mo/place:cole_camp`
 - `ocd-division/country:us/state:mo/place:creighton`
+- `ocd-division/country:us/state:mo/place:dearborn`
 - `ocd-division/country:us/state:mo/place:diamond`
 - `ocd-division/country:us/state:mo/place:drexel`
 - `ocd-division/country:us/state:mo/place:east_lynne`
+- `ocd-division/country:us/state:mo/place:edgerton`
 - `ocd-division/country:us/state:mo/place:fair_grove`
 - `ocd-division/country:us/state:mo/place:fair_play`
 - `ocd-division/country:us/state:mo/place:fairview`
+- `ocd-division/country:us/state:mo/place:ferrelview`
 - `ocd-division/country:us/state:mo/place:fisk`
 - `ocd-division/country:us/state:mo/place:flemington`
 - `ocd-division/country:us/state:mo/place:forsyth`
@@ -233,6 +238,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:kansas_city`
 - `ocd-division/country:us/state:mo/place:laddonia`
 - `ocd-division/country:us/state:mo/place:lake_annette`
+- `ocd-division/country:us/state:mo/place:lake_waukomis`
 - `ocd-division/country:us/state:mo/place:lake_winnebago`
 - `ocd-division/country:us/state:mo/place:laurie`
 - `ocd-division/country:us/state:mo/place:lebanon`
@@ -252,16 +258,21 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:new_franklin`
 - `ocd-division/country:us/state:mo/place:new_london`
 - `ocd-division/country:us/state:mo/place:noel`
+- `ocd-division/country:us/state:mo/place:northmoor`
 - `ocd-division/country:us/state:mo/place:osage_beach`
 - `ocd-division/country:us/state:mo/place:palmyra`
+- `ocd-division/country:us/state:mo/place:parkville`
 - `ocd-division/country:us/state:mo/place:peculiar`
 - `ocd-division/country:us/state:mo/place:perry`
 - `ocd-division/country:us/state:mo/place:pineville`
+- `ocd-division/country:us/state:mo/place:platte_city`
+- `ocd-division/country:us/state:mo/place:platte_woods`
 - `ocd-division/country:us/state:mo/place:pleasant_hill`
 - `ocd-division/country:us/state:mo/place:potosi`
 - `ocd-division/country:us/state:mo/place:prairie_home`
 - `ocd-division/country:us/state:mo/place:raymore`
 - `ocd-division/country:us/state:mo/place:richland`
+- `ocd-division/country:us/state:mo/place:riverside`
 - `ocd-division/country:us/state:mo/place:rock_port`
 - `ocd-division/country:us/state:mo/place:rockaway_beach`
 - `ocd-division/country:us/state:mo/place:rogersville`
@@ -269,15 +280,18 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:russellville`
 - `ocd-division/country:us/state:mo/place:seneca`
 - `ocd-division/country:us/state:mo/place:shelbina`
+- `ocd-division/country:us/state:mo/place:smithville`
 - `ocd-division/country:us/state:mo/place:southwest_city`
 - `ocd-division/country:us/state:mo/place:st_joseph`
 - `ocd-division/country:us/state:mo/place:st_louis`
 - `ocd-division/country:us/state:mo/place:stoutland`
+- `ocd-division/country:us/state:mo/place:stover`
 - `ocd-division/country:us/state:mo/place:strafford`
 - `ocd-division/country:us/state:mo/place:sunrise_beach`
 - `ocd-division/country:us/state:mo/place:tarkio`
 - `ocd-division/country:us/state:mo/place:thayer`
 - `ocd-division/country:us/state:mo/place:tipton`
+- `ocd-division/country:us/state:mo/place:urbana`
 - `ocd-division/country:us/state:mo/place:vandalia`
 - `ocd-division/country:us/state:mo/place:versailles`
 - `ocd-division/country:us/state:mo/place:village_of_four_seasons`
@@ -285,6 +299,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:warsaw`
 - `ocd-division/country:us/state:mo/place:west_line`
 - `ocd-division/country:us/state:mo/place:westboro`
+- `ocd-division/country:us/state:mo/place:weston`
 - `ocd-division/country:us/state:mo/place:willard`
 - `ocd-division/country:us/state:mo/place:windsor`
 - `ocd-division/country:us/state:sc/place:anderson`
@@ -337,6 +352,18 @@ within may be out of date.
 - `ocd-division/country:us/state:sc/place:jonesville`
 - `ocd-division/country:us/state:sc/place:williams`
 
+## 2022-04-19
+
+- `ocd-division/country:us/state:ca/sldl:17`
+
+## 2022-05-03
+
+- `ocd-division/country:us/state:oh`
+
 ## 2022-05-07
 
 - `ocd-division/country:us/state:tx`
+
+## 2022-05-10
+
+- `ocd-division/country:us/state:wv`

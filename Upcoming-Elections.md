@@ -8,35 +8,11 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-03-15
-
-- `ocd-division/country:us/state:fl/place:belleair`
-- `ocd-division/country:us/state:fl/place:belleair_beach`
-- `ocd-division/country:us/state:fl/place:belleair_bluffs`
-- `ocd-division/country:us/state:fl/place:clearwater`
-- `ocd-division/country:us/state:fl/place:madeira_beach`
-- `ocd-division/country:us/state:fl/place:oldsmar`
-- `ocd-division/country:us/state:fl/place:redington_beach`
-- `ocd-division/country:us/state:fl/place:surfside`
-- `ocd-division/country:us/state:fl/place:tarpon_springs`
-- `ocd-division/country:us/state:ga/county:barrow/council_district:4`
-- `ocd-division/country:us/state:ga/county:talbot/council_district:1`
-- `ocd-division/country:us/state:ga/county:wayne/council_district:5`
-- `ocd-division/country:us/state:ga/place:flowery_branch`
-- `ocd-division/country:us/state:ga/place:jenkinsburg`
-- `ocd-division/country:us/state:ga/place:menlo`
-- `ocd-division/country:us/state:ga/place:monticello`
-- `ocd-division/country:us/state:ga/place:stapleton`
-- `ocd-division/country:us/state:ga/place:sugar_hill`
-- `ocd-division/country:us/state:nh/place:manchester/ward:9`
-
-## 2022-03-19
-
-- `ocd-division/country:us/state:ma/place:winchester`
-
 ## 2022-03-22
 
 - `ocd-division/country:us/state:fl/place:cutler_bay`
+- `ocd-division/country:us/state:fl/place:lake_worth`
+- `ocd-division/country:us/state:fl/place:lantana`
 - `ocd-division/country:us/state:ny/sldl:43`
 - `ocd-division/country:us/state:sc/sldl:18`
 
@@ -302,6 +278,89 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:weston`
 - `ocd-division/country:us/state:mo/place:willard`
 - `ocd-division/country:us/state:mo/place:windsor`
+- `ocd-division/country:us/state:ok/county:adair/school_district:stilwell`
+- `ocd-division/country:us/state:ok/county:adair/school_district:westville`
+- `ocd-division/country:us/state:ok/county:atoka/school_district:atoka`
+- `ocd-division/country:us/state:ok/county:beckham/school_district:sayre`
+- `ocd-division/country:us/state:ok/county:bryan/school_district:rock_creek`
+- `ocd-division/country:us/state:ok/county:canadian/school_district:mustang`
+- `ocd-division/country:us/state:ok/county:canadian/school_district:yukon`
+- `ocd-division/country:us/state:ok/county:cherokee/school_district:keys`
+- `ocd-division/country:us/state:ok/county:cherokee/school_district:tahlequah`
+- `ocd-division/country:us/state:ok/county:cleveland/school_district:norman`
+- `ocd-division/country:us/state:ok/county:comanche/school_district:lawton`
+- `ocd-division/country:us/state:ok/county:cotton/school_district:walters`
+- `ocd-division/country:us/state:ok/county:creek/school_district:drumright`
+- `ocd-division/country:us/state:ok/county:creek/school_district:kiefer`
+- `ocd-division/country:us/state:ok/county:creek/school_district:mounds`
+- `ocd-division/country:us/state:ok/county:custer/school_district:clinton`
+- `ocd-division/country:us/state:ok/county:delaware/council_district:3`
+- `ocd-division/country:us/state:ok/county:delaware/school_district:jay`
+- `ocd-division/country:us/state:ok/county:garfield/school_district:chisholm`
+- `ocd-division/country:us/state:ok/county:garfield/school_district:waukomis`
+- `ocd-division/country:us/state:ok/county:grady/school_district:bridge_creek`
+- `ocd-division/country:us/state:ok/county:johnston/school_district:tishomingo`
+- `ocd-division/country:us/state:ok/county:kay/school_district:newkirk`
+- `ocd-division/country:us/state:ok/county:kingfisher/school_district:kingfisher`
+- `ocd-division/country:us/state:ok/county:le_flore/school_district:heavener`
+- `ocd-division/country:us/state:ok/county:le_flore/school_district:pocola`
+- `ocd-division/country:us/state:ok/county:le_flore/school_district:poteau`
+- `ocd-division/country:us/state:ok/county:marshall/school_district:kingston`
+- `ocd-division/country:us/state:ok/county:mayes/school_district:adair`
+- `ocd-division/country:us/state:ok/county:mayes/school_district:pryor`
+- `ocd-division/country:us/state:ok/county:mayes/school_district:salina`
+- `ocd-division/country:us/state:ok/county:mcclain/school_district:blanchard`
+- `ocd-division/country:us/state:ok/county:mcclain/school_district:dibble`
+- `ocd-division/country:us/state:ok/county:mcclain/school_district:washington`
+- `ocd-division/country:us/state:ok/county:nowata/school_district:nowata`
+- `ocd-division/country:us/state:ok/county:oklahoma/school_district:bethany`
+- `ocd-division/country:us/state:ok/county:oklahoma/school_district:deer_creek`
+- `ocd-division/country:us/state:ok/county:oklahoma/school_district:edmond`
+- `ocd-division/country:us/state:ok/county:oklahoma/school_district:oakdale`
+- `ocd-division/country:us/state:ok/county:oklahoma/school_district:oklahoma_city`
+- `ocd-division/country:us/state:ok/county:oklahoma/school_district:putnam_city`
+- `ocd-division/country:us/state:ok/county:okmulgee/school_district:henryetta`
+- `ocd-division/country:us/state:ok/county:payne/school_district:perkins-tryon`
+- `ocd-division/country:us/state:ok/county:pottawatomie/school_district:mcloud`
+- `ocd-division/country:us/state:ok/county:rogers/school_district:catoosa`
+- `ocd-division/country:us/state:ok/county:rogers/school_district:oologah-talala`
+- `ocd-division/country:us/state:ok/county:rogers/school_district:sequoyah`
+- `ocd-division/country:us/state:ok/county:rogers/school_district:verdigris`
+- `ocd-division/country:us/state:ok/county:seminole/school_district:konawa`
+- `ocd-division/country:us/state:ok/county:stephens/school_district:marlow`
+- `ocd-division/country:us/state:ok/county:tulsa/school_district:bixby`
+- `ocd-division/country:us/state:ok/county:tulsa/school_district:jenks`
+- `ocd-division/country:us/state:ok/county:tulsa/school_district:owasso`
+- `ocd-division/country:us/state:ok/county:tulsa/school_district:sand_springs`
+- `ocd-division/country:us/state:ok/county:tulsa/school_district:tulsa`
+- `ocd-division/country:us/state:ok/county:tulsa/school_district:union`
+- `ocd-division/country:us/state:ok/county:washington/school_district:bartlesville`
+- `ocd-division/country:us/state:ok/place:ada`
+- `ocd-division/country:us/state:ok/place:ardmore`
+- `ocd-division/country:us/state:ok/place:bristow`
+- `ocd-division/country:us/state:ok/place:catoosa`
+- `ocd-division/country:us/state:ok/place:chickasha`
+- `ocd-division/country:us/state:ok/place:commerce`
+- `ocd-division/country:us/state:ok/place:cushing`
+- `ocd-division/country:us/state:ok/place:guthrie`
+- `ocd-division/country:us/state:ok/place:harrah`
+- `ocd-division/country:us/state:ok/place:hartshorne`
+- `ocd-division/country:us/state:ok/place:healdton`
+- `ocd-division/country:us/state:ok/place:holdenville`
+- `ocd-division/country:us/state:ok/place:kingfisher`
+- `ocd-division/country:us/state:ok/place:lindsay`
+- `ocd-division/country:us/state:ok/place:newkirk`
+- `ocd-division/country:us/state:ok/place:norman`
+- `ocd-division/country:us/state:ok/place:perkins`
+- `ocd-division/country:us/state:ok/place:stillwater`
+- `ocd-division/country:us/state:ok/place:sulphur`
+- `ocd-division/country:us/state:ok/place:the_village`
+- `ocd-division/country:us/state:ok/place:tuttle`
+- `ocd-division/country:us/state:ok/place:woodward`
+- `ocd-division/country:us/state:ok/place:yale`
+- `ocd-division/country:us/state:pa/sldl:116`
+- `ocd-division/country:us/state:pa/sldl:19`
+- `ocd-division/country:us/state:pa/sldl:24`
 - `ocd-division/country:us/state:sc/place:anderson`
 - `ocd-division/country:us/state:sc/place:chesterfield`
 - `ocd-division/country:us/state:sc/place:edgefield`
@@ -355,6 +414,10 @@ within may be out of date.
 ## 2022-04-19
 
 - `ocd-division/country:us/state:ca/sldl:17`
+- `ocd-division/country:us/state:fl/place:callaway`
+- `ocd-division/country:us/state:fl/place:mexico_beach`
+- `ocd-division/country:us/state:fl/place:panama_city_beach`
+- `ocd-division/country:us/state:fl/place:springfield`
 
 ## 2022-05-03
 

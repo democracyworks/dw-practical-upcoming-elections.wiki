@@ -11,8 +11,10 @@ within may be out of date.
 ## 2022-03-22
 
 - `ocd-division/country:us/state:fl/place:cutler_bay`
+- `ocd-division/country:us/state:fl/place:jupiter`
 - `ocd-division/country:us/state:fl/place:lake_worth`
 - `ocd-division/country:us/state:fl/place:lantana`
+- `ocd-division/country:us/state:fl/place:riviera_beach`
 - `ocd-division/country:us/state:ny/sldl:43`
 - `ocd-division/country:us/state:sc/sldl:18`
 
@@ -184,6 +186,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:drexel`
 - `ocd-division/country:us/state:mo/place:east_lynne`
 - `ocd-division/country:us/state:mo/place:edgerton`
+- `ocd-division/country:us/state:mo/place:ellington`
 - `ocd-division/country:us/state:mo/place:fair_grove`
 - `ocd-division/country:us/state:mo/place:fair_play`
 - `ocd-division/country:us/state:mo/place:fairview`
@@ -236,10 +239,12 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:noel`
 - `ocd-division/country:us/state:mo/place:northmoor`
 - `ocd-division/country:us/state:mo/place:osage_beach`
+- `ocd-division/country:us/state:mo/place:otterville`
 - `ocd-division/country:us/state:mo/place:palmyra`
 - `ocd-division/country:us/state:mo/place:parkville`
 - `ocd-division/country:us/state:mo/place:peculiar`
 - `ocd-division/country:us/state:mo/place:perry`
+- `ocd-division/country:us/state:mo/place:pilot_grove`
 - `ocd-division/country:us/state:mo/place:pineville`
 - `ocd-division/country:us/state:mo/place:platte_city`
 - `ocd-division/country:us/state:mo/place:platte_woods`

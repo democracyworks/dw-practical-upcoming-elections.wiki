@@ -8,60 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-03-22
-
-- `ocd-division/country:us/state:fl/place:cutler_bay`
-- `ocd-division/country:us/state:fl/place:jupiter`
-- `ocd-division/country:us/state:fl/place:lake_worth`
-- `ocd-division/country:us/state:fl/place:lantana`
-- `ocd-division/country:us/state:fl/place:riviera_beach`
-- `ocd-division/country:us/state:ny/sldl:43`
-- `ocd-division/country:us/state:sc/sldl:18`
-
-## 2022-03-26
-
-- `ocd-division/country:us/state:la/parish:allen`
-- `ocd-division/country:us/state:la/parish:assumption/ward:7`
-- `ocd-division/country:us/state:la/parish:bossier`
-- `ocd-division/country:us/state:la/parish:caddo`
-- `ocd-division/country:us/state:la/parish:de_soto`
-- `ocd-division/country:us/state:la/parish:east_baton_rouge/council_district:5`
-- `ocd-division/country:us/state:la/parish:evangeline`
-- `ocd-division/country:us/state:la/parish:jefferson_davis`
-- `ocd-division/country:us/state:la/parish:lincoln`
-- `ocd-division/country:us/state:la/parish:livingston`
-- `ocd-division/country:us/state:la/parish:red_river`
-- `ocd-division/country:us/state:la/parish:st_john_the_baptist`
-- `ocd-division/country:us/state:la/parish:st_landry`
-- `ocd-division/country:us/state:la/parish:webster`
-- `ocd-division/country:us/state:la/parish:west_baton_rouge`
-- `ocd-division/country:us/state:la/place:abbeville`
-- `ocd-division/country:us/state:la/place:bunkie`
-- `ocd-division/country:us/state:la/place:colfax`
-- `ocd-division/country:us/state:la/place:deridder`
-- `ocd-division/country:us/state:la/place:franklin`
-- `ocd-division/country:us/state:la/place:hammond`
-- `ocd-division/country:us/state:la/place:harahan`
-- `ocd-division/country:us/state:la/place:kaplan`
-- `ocd-division/country:us/state:la/place:kenner`
-- `ocd-division/country:us/state:la/place:lake_charles/council_district:a`
-- `ocd-division/country:us/state:la/place:leesville`
-- `ocd-division/country:us/state:la/place:merryville`
-- `ocd-division/country:us/state:la/place:montgomery`
-- `ocd-division/country:us/state:la/place:natchez`
-- `ocd-division/country:us/state:la/place:oak_grove`
-- `ocd-division/country:us/state:la/place:patterson`
-- `ocd-division/country:us/state:la/place:pineville`
-- `ocd-division/country:us/state:la/place:rayville`
-- `ocd-division/country:us/state:la/place:slidell`
-- `ocd-division/country:us/state:la/place:st_martinville`
-- `ocd-division/country:us/state:la/place:tallulah`
-- `ocd-division/country:us/state:la/place:west_monroe`
-- `ocd-division/country:us/state:la/place:winnfield`
-- `ocd-division/country:us/state:la/place:winnsboro`
-- `ocd-division/country:us/state:la/sldl:101`
-- `ocd-division/country:us/state:tx/place:frisco`
-
 ## 2022-03-29
 
 - `ocd-division/country:us/state:ia/place:ankeny`
@@ -424,8 +370,92 @@ within may be out of date.
 - `ocd-division/country:us/state:fl/place:panama_city_beach`
 - `ocd-division/country:us/state:fl/place:springfield`
 
+## 2022-04-26
+
+- `ocd-division/country:us/state:wa/county:benton/school_district:kennewick_school_district`
+- `ocd-division/country:us/state:wa/county:clark/school_district:ridgefield_school_district`
+- `ocd-division/country:us/state:wa/county:cowlitz/school_district:longview_school_district`
+- `ocd-division/country:us/state:wa/county:king/school_district:issaquah_school_district`
+- `ocd-division/country:us/state:wa/county:kitsap/school_district:central_kitsap_school_district`
+- `ocd-division/country:us/state:wa/county:pierce/school_district:bethel_school_district`
+- `ocd-division/country:us/state:wa/county:snohomish/school_district:marysville_school_district`
+- `ocd-division/country:us/state:wa/county:snohomish/school_district:stanwood-camano_school_district`
+- `ocd-division/country:us/state:wa/county:snohomish/school_district:sultan_school_district`
+- `ocd-division/country:us/state:wa/county:yakima/school_district:grandview_school_district`
+- `ocd-division/country:us/state:wa/place:mill_creek`
+- `ocd-division/country:us/state:wa/place:olympia`
+- `ocd-division/country:us/state:wa/place:spokane`
+
 ## 2022-05-03
 
+- `ocd-division/country:us/state:in`
+- `ocd-division/country:us/state:mi/county:allegan/place:fillmore`
+- `ocd-division/country:us/state:mi/county:allegan/school_district:allegan_public_schools`
+- `ocd-division/country:us/state:mi/county:antrim/school_district:bellaire_public_schools`
+- `ocd-division/country:us/state:mi/county:antrim/school_district:central_lake_public_schools`
+- `ocd-division/country:us/state:mi/county:antrim/school_district:mancelona_public_schools`
+- `ocd-division/country:us/state:mi/county:branch/school_district:coldwater_community_schools`
+- `ocd-division/country:us/state:mi/county:cass/school_district:edwardsburg_public_schools`
+- `ocd-division/country:us/state:mi/county:charlevoix/school_district:east_jordan_public_schools`
+- `ocd-division/country:us/state:mi/county:cheboygan/school_district:inland_lakes_schools`
+- `ocd-division/country:us/state:mi/county:cheboygan/school_district:wolverine_community_schools`
+- `ocd-division/country:us/state:mi/county:crawford/school_district:crawford_ausable_schools`
+- `ocd-division/country:us/state:mi/county:eaton/school_district:charlotte_public_schools`
+- `ocd-division/country:us/state:mi/county:emmet/school_district:pellston_public_schools`
+- `ocd-division/country:us/state:mi/county:genesee/school_district:carman-ainsworth_community_schools`
+- `ocd-division/country:us/state:mi/county:genesee/school_district:kearsley_community_schools`
+- `ocd-division/country:us/state:mi/county:genesee/school_district:lake_fenton_community_schools`
+- `ocd-division/country:us/state:mi/county:grand_traverse/place:whitewater`
+- `ocd-division/country:us/state:mi/county:grand_traverse/school_district:kingsley_area_schools`
+- `ocd-division/country:us/state:mi/county:hillsdale/place:somerset`
+- `ocd-division/country:us/state:mi/county:huron/school_district:bad_axe_public_schools`
+- `ocd-division/country:us/state:mi/county:ionia/school_district:ionia_public_schools`
+- `ocd-division/country:us/state:mi/county:jackson/place:grass_lake_charter`
+- `ocd-division/country:us/state:mi/county:jackson/school_district:concord_community_schools`
+- `ocd-division/country:us/state:mi/county:jackson/school_district:western_school_district`
+- `ocd-division/country:us/state:mi/county:kalamazoo`
+- `ocd-division/country:us/state:mi/county:kalamazoo/school_district:climax-scotts_community_schools`
+- `ocd-division/country:us/state:mi/county:kalamazoo/school_district:gull_lake_community_schools`
+- `ocd-division/country:us/state:mi/county:kalamazoo/school_district:vicksburg_community_schools`
+- `ocd-division/country:us/state:mi/county:kalkaska/place:clearwater`
+- `ocd-division/country:us/state:mi/county:kalkaska/school_district:kalkaska_public_schools`
+- `ocd-division/country:us/state:mi/county:kent/school_district:kent_city_community_schools`
+- `ocd-division/country:us/state:mi/county:kent/school_district:wyoming_public_schools`
+- `ocd-division/country:us/state:mi/county:leelanau/council_district:3`
+- `ocd-division/country:us/state:mi/county:lenawee/school_district:morenci_area_schools`
+- `ocd-division/country:us/state:mi/county:lenawee/school_district:tecumseh_public_schools`
+- `ocd-division/country:us/state:mi/county:macomb/school_district:warren_consolidated_schools`
+- `ocd-division/country:us/state:mi/county:manistee/school_district:onekama_consolidated_schools`
+- `ocd-division/country:us/state:mi/county:marquette/school_district:marquette_area_public_schools`
+- `ocd-division/country:us/state:mi/county:mason/school_district:mason_county_central_schools`
+- `ocd-division/country:us/state:mi/county:mecosta/school_district:big_rapids_public_schools`
+- `ocd-division/country:us/state:mi/county:mecosta/school_district:chippewa_hills_school_district`
+- `ocd-division/country:us/state:mi/county:montcalm/school_district:greenville_public_schools`
+- `ocd-division/country:us/state:mi/county:oakland/school_district:berkley_school_district`
+- `ocd-division/country:us/state:mi/county:oakland/school_district:holly_area_school_district`
+- `ocd-division/country:us/state:mi/county:oceana/place:shelby`
+- `ocd-division/country:us/state:mi/county:ogemaw/school_district:west_branch-rose_city_area_schools`
+- `ocd-division/country:us/state:mi/county:tuscola/place:almer`
+- `ocd-division/country:us/state:mi/county:tuscola/place:indianfields`
+- `ocd-division/country:us/state:mi/county:van_buren/place:paw_paw`
+- `ocd-division/country:us/state:mi/county:van_buren/school_district:bangor_public_schools`
+- `ocd-division/country:us/state:mi/county:wayne/school_district:flat_rock_community_schools`
+- `ocd-division/country:us/state:mi/place:calumet`
+- `ocd-division/country:us/state:mi/place:caro`
+- `ocd-division/country:us/state:mi/place:clare`
+- `ocd-division/country:us/state:mi/place:clawson`
+- `ocd-division/country:us/state:mi/place:fennville`
+- `ocd-division/country:us/state:mi/place:houghton`
+- `ocd-division/country:us/state:mi/place:lake_linden`
+- `ocd-division/country:us/state:mi/place:ludington`
+- `ocd-division/country:us/state:mi/place:mount_pleasant`
+- `ocd-division/country:us/state:mi/place:pontiac`
+- `ocd-division/country:us/state:mi/place:sturgis`
+- `ocd-division/country:us/state:mi/place:wyoming`
+- `ocd-division/country:us/state:mi/sldl:15`
+- `ocd-division/country:us/state:mi/sldl:36`
+- `ocd-division/country:us/state:mi/sldl:43`
+- `ocd-division/country:us/state:mi/sldl:74`
 - `ocd-division/country:us/state:oh`
 
 ## 2022-05-07
@@ -435,3 +465,13 @@ within may be out of date.
 ## 2022-05-10
 
 - `ocd-division/country:us/state:wv`
+
+## 2022-05-17
+
+- `ocd-division/country:us/state:or`
+
+## 2022-05-24
+
+- `ocd-division/country:us/state:al`
+- `ocd-division/country:us/state:ar`
+- `ocd-division/country:us/state:mn/cd:1`

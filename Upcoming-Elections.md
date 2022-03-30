@@ -328,6 +328,10 @@ within may be out of date.
 - `ocd-division/country:us/state:sc/place:summerton`
 - `ocd-division/country:us/state:wi`
 
+## 2022-04-07
+
+- `ocd-division/country:us/state:ny/sldl:20`
+
 ## 2022-04-11
 
 - `ocd-division/country:us/state:ma/place:somerset`
@@ -370,8 +374,13 @@ within may be out of date.
 - `ocd-division/country:us/state:fl/place:panama_city_beach`
 - `ocd-division/country:us/state:fl/place:springfield`
 
+## 2022-04-23
+
+- `ocd-division/country:us/state:ma/place:bridgewater`
+
 ## 2022-04-26
 
+- `ocd-division/country:us/state:ma/place:westwood`
 - `ocd-division/country:us/state:wa/county:benton/school_district:kennewick_school_district`
 - `ocd-division/country:us/state:wa/county:clark/school_district:ridgefield_school_district`
 - `ocd-division/country:us/state:wa/county:cowlitz/school_district:longview_school_district`
@@ -386,9 +395,16 @@ within may be out of date.
 - `ocd-division/country:us/state:wa/place:olympia`
 - `ocd-division/country:us/state:wa/place:spokane`
 
+## 2022-05-02
+
+- `ocd-division/country:us/state:ma/place:foxborough`
+- `ocd-division/country:us/state:ma/place:west_newbury`
+
 ## 2022-05-03
 
+- `ocd-division/country:us/state:ca/county:alameda/school_district:livermore_valley_joint_unified`
 - `ocd-division/country:us/state:in`
+- `ocd-division/country:us/state:ma/place:danvers`
 - `ocd-division/country:us/state:mi/county:allegan/place:fillmore`
 - `ocd-division/country:us/state:mi/county:allegan/school_district:allegan_public_schools`
 - `ocd-division/country:us/state:mi/county:antrim/school_district:bellaire_public_schools`
@@ -457,6 +473,78 @@ within may be out of date.
 - `ocd-division/country:us/state:mi/sldl:43`
 - `ocd-division/country:us/state:mi/sldl:74`
 - `ocd-division/country:us/state:oh`
+- `ocd-division/country:us/state:ri/place:westerly`
+- `ocd-division/country:us/state:tn/county:anderson`
+- `ocd-division/country:us/state:tn/county:bedford`
+- `ocd-division/country:us/state:tn/county:benton`
+- `ocd-division/country:us/state:tn/county:bledsoe`
+- `ocd-division/country:us/state:tn/county:blount`
+- `ocd-division/country:us/state:tn/county:bradley`
+- `ocd-division/country:us/state:tn/county:cannon`
+- `ocd-division/country:us/state:tn/county:carroll`
+- `ocd-division/country:us/state:tn/county:carter`
+- `ocd-division/country:us/state:tn/county:cheatham`
+- `ocd-division/country:us/state:tn/county:chester`
+- `ocd-division/country:us/state:tn/county:cocke`
+- `ocd-division/country:us/state:tn/county:coffee`
+- `ocd-division/country:us/state:tn/county:crockett`
+- `ocd-division/country:us/state:tn/county:cumberland`
+- `ocd-division/country:us/state:tn/county:davidson`
+- `ocd-division/country:us/state:tn/county:decatur`
+- `ocd-division/country:us/state:tn/county:dekalb`
+- `ocd-division/country:us/state:tn/county:dickson`
+- `ocd-division/country:us/state:tn/county:fayette`
+- `ocd-division/country:us/state:tn/county:franklin`
+- `ocd-division/country:us/state:tn/county:gibson`
+- `ocd-division/country:us/state:tn/county:grainger`
+- `ocd-division/country:us/state:tn/county:greene`
+- `ocd-division/country:us/state:tn/county:grundy`
+- `ocd-division/country:us/state:tn/county:hamblen`
+- `ocd-division/country:us/state:tn/county:hamilton`
+- `ocd-division/country:us/state:tn/county:hancock`
+- `ocd-division/country:us/state:tn/county:hardeman`
+- `ocd-division/country:us/state:tn/county:hardin`
+- `ocd-division/country:us/state:tn/county:hawkins`
+- `ocd-division/country:us/state:tn/county:haywood`
+- `ocd-division/country:us/state:tn/county:henderson`
+- `ocd-division/country:us/state:tn/county:henry`
+- `ocd-division/country:us/state:tn/county:humphreys`
+- `ocd-division/country:us/state:tn/county:jefferson`
+- `ocd-division/country:us/state:tn/county:johnson`
+- `ocd-division/country:us/state:tn/county:knox`
+- `ocd-division/country:us/state:tn/county:lawrence`
+- `ocd-division/country:us/state:tn/county:loudon`
+- `ocd-division/country:us/state:tn/county:macon`
+- `ocd-division/country:us/state:tn/county:madison`
+- `ocd-division/country:us/state:tn/county:marion`
+- `ocd-division/country:us/state:tn/county:mcminn`
+- `ocd-division/country:us/state:tn/county:mcnairy`
+- `ocd-division/country:us/state:tn/county:meigs`
+- `ocd-division/country:us/state:tn/county:monroe`
+- `ocd-division/country:us/state:tn/county:montgomery`
+- `ocd-division/country:us/state:tn/county:obion`
+- `ocd-division/country:us/state:tn/county:pickett`
+- `ocd-division/country:us/state:tn/county:polk`
+- `ocd-division/country:us/state:tn/county:putnam`
+- `ocd-division/country:us/state:tn/county:rhea`
+- `ocd-division/country:us/state:tn/county:robertson`
+- `ocd-division/country:us/state:tn/county:rutherford`
+- `ocd-division/country:us/state:tn/county:sequatchie`
+- `ocd-division/country:us/state:tn/county:sevier`
+- `ocd-division/country:us/state:tn/county:shelby`
+- `ocd-division/country:us/state:tn/county:smith`
+- `ocd-division/country:us/state:tn/county:sullivan`
+- `ocd-division/country:us/state:tn/county:sumner`
+- `ocd-division/country:us/state:tn/county:tipton`
+- `ocd-division/country:us/state:tn/county:trousdale`
+- `ocd-division/country:us/state:tn/county:unicoi`
+- `ocd-division/country:us/state:tn/county:van_buren`
+- `ocd-division/country:us/state:tn/county:warren`
+- `ocd-division/country:us/state:tn/county:washington`
+- `ocd-division/country:us/state:tn/county:weakley`
+- `ocd-division/country:us/state:tn/county:white`
+- `ocd-division/country:us/state:tn/county:williamson`
+- `ocd-division/country:us/state:tn/county:wilson`
 
 ## 2022-05-07
 

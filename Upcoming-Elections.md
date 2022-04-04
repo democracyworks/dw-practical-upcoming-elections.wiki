@@ -8,19 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-03-29
-
-- `ocd-division/country:us/state:ia/place:ankeny`
-- `ocd-division/country:us/state:ma/place:acton`
-- `ocd-division/country:us/state:ma/place:north_andover`
-- `ocd-division/country:us/state:sc/county:georgetown`
-- `ocd-division/country:us/state:sc/sldu:31`
-
-## 2022-04-02
-
-- `ocd-division/country:us/state:ma/place:arlington`
-- `ocd-division/country:us/state:ma/place:billerica`
-
 ## 2022-04-04
 
 - `ocd-division/country:us/state:ma/place:seekonk`
@@ -128,10 +115,12 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:cole_camp`
 - `ocd-division/country:us/state:mo/place:creighton`
 - `ocd-division/country:us/state:mo/place:dearborn`
+- `ocd-division/country:us/state:mo/place:dexter`
 - `ocd-division/country:us/state:mo/place:diamond`
 - `ocd-division/country:us/state:mo/place:drexel`
 - `ocd-division/country:us/state:mo/place:east_lynne`
 - `ocd-division/country:us/state:mo/place:edgerton`
+- `ocd-division/country:us/state:mo/place:eldon`
 - `ocd-division/country:us/state:mo/place:ellington`
 - `ocd-division/country:us/state:mo/place:fair_grove`
 - `ocd-division/country:us/state:mo/place:fair_play`
@@ -161,6 +150,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:jefferson_city`
 - `ocd-division/country:us/state:mo/place:joplin`
 - `ocd-division/country:us/state:mo/place:kansas_city`
+- `ocd-division/country:us/state:mo/place:kennett`
 - `ocd-division/country:us/state:mo/place:laddonia`
 - `ocd-division/country:us/state:mo/place:lake_annette`
 - `ocd-division/country:us/state:mo/place:lake_waukomis`
@@ -184,6 +174,8 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:new_london`
 - `ocd-division/country:us/state:mo/place:noel`
 - `ocd-division/country:us/state:mo/place:northmoor`
+- `ocd-division/country:us/state:mo/place:oak_grove`
+- `ocd-division/country:us/state:mo/place:odessa`
 - `ocd-division/country:us/state:mo/place:osage_beach`
 - `ocd-division/country:us/state:mo/place:otterville`
 - `ocd-division/country:us/state:mo/place:palmyra`

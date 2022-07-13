@@ -68,3 +68,7 @@ within may be out of date.
 ## 2022-08-23
 
 - `ocd-division/country:us/state:fl`
+
+## 2022-09-06
+
+- `ocd-division/country:us/state:ma`

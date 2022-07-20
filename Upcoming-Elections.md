@@ -16,11 +16,16 @@ within may be out of date.
 
 ## 2022-07-26
 
+- `ocd-division/country:us/state:nc/county:franklin`
+- `ocd-division/country:us/state:nc/county:graham`
+- `ocd-division/country:us/state:nc/county:jackson`
 - `ocd-division/country:us/state:nc/place:charlotte`
 - `ocd-division/country:us/state:nc/place:fayetteville`
 - `ocd-division/country:us/state:nc/place:greensboro`
 - `ocd-division/country:us/state:nc/place:hickory`
+- `ocd-division/country:us/state:nc/place:new_bern`
 - `ocd-division/country:us/state:nc/place:sanford`
+- `ocd-division/country:us/state:nc/place:statesville`
 - `ocd-division/country:us/state:nj/county:monmouth/place:holmdel`
 
 ## 2022-08-02
@@ -61,6 +66,7 @@ within may be out of date.
 ## 2022-08-23
 
 - `ocd-division/country:us/state:fl`
+- `ocd-division/country:us/state:ok`
 - `ocd-division/country:us/state:or/place:bandon`
 - `ocd-division/country:us/state:or/place:oregon_city`
 
@@ -71,4 +77,5 @@ within may be out of date.
 ## 2022-09-13
 
 - `ocd-division/country:us/state:de`
+- `ocd-division/country:us/state:nh`
 - `ocd-division/country:us/state:ri`

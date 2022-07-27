@@ -13,6 +13,8 @@ within may be out of date.
 - `ocd-division/country:us/state:nc/county:franklin`
 - `ocd-division/country:us/state:nc/county:graham`
 - `ocd-division/country:us/state:nc/county:jackson`
+- `ocd-division/country:us/state:nc/county:wake`
+- `ocd-division/country:us/state:nc/place:cary`
 - `ocd-division/country:us/state:nc/place:charlotte`
 - `ocd-division/country:us/state:nc/place:fayetteville`
 - `ocd-division/country:us/state:nc/place:greensboro`
@@ -26,6 +28,7 @@ within may be out of date.
 
 - `ocd-division/country:us/state:az`
 - `ocd-division/country:us/state:ks`
+- `ocd-division/country:us/state:md/place:brunswick`
 - `ocd-division/country:us/state:mi`
 - `ocd-division/country:us/state:mo`
 - `ocd-division/country:us/state:oh`

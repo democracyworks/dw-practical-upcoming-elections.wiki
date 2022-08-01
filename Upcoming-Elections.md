@@ -8,22 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-07-26
-
-- `ocd-division/country:us/state:nc/county:franklin`
-- `ocd-division/country:us/state:nc/county:graham`
-- `ocd-division/country:us/state:nc/county:jackson`
-- `ocd-division/country:us/state:nc/county:wake`
-- `ocd-division/country:us/state:nc/place:cary`
-- `ocd-division/country:us/state:nc/place:charlotte`
-- `ocd-division/country:us/state:nc/place:fayetteville`
-- `ocd-division/country:us/state:nc/place:greensboro`
-- `ocd-division/country:us/state:nc/place:hickory`
-- `ocd-division/country:us/state:nc/place:new_bern`
-- `ocd-division/country:us/state:nc/place:sanford`
-- `ocd-division/country:us/state:nc/place:statesville`
-- `ocd-division/country:us/state:nj/county:monmouth/place:holmdel`
-
 ## 2022-08-02
 
 - `ocd-division/country:us/state:az`
@@ -67,6 +51,10 @@ within may be out of date.
 - `ocd-division/country:us/state:ok`
 - `ocd-division/country:us/state:or/place:bandon`
 - `ocd-division/country:us/state:or/place:oregon_city`
+
+## 2022-08-30
+
+- `ocd-division/country:us/state:id/county:blaine`
 
 ## 2022-09-06
 

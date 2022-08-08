@@ -8,20 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-08-02
-
-- `ocd-division/country:us/state:az`
-- `ocd-division/country:us/state:ks`
-- `ocd-division/country:us/state:md/place:brunswick`
-- `ocd-division/country:us/state:mi`
-- `ocd-division/country:us/state:mo`
-- `ocd-division/country:us/state:oh`
-- `ocd-division/country:us/state:wa`
-
-## 2022-08-04
-
-- `ocd-division/country:us/state:tn`
-
 ## 2022-08-09
 
 - `ocd-division/country:us/state:ar/place:fort_smith`

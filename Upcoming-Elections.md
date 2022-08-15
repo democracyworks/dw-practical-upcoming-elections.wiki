@@ -8,30 +8,15 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-08-09
-
-- `ocd-division/country:us/state:ar/place:fort_smith`
-- `ocd-division/country:us/state:ar/place:little_rock`
-- `ocd-division/country:us/state:ar/place:monticello`
-- `ocd-division/country:us/state:ar/place:north_little_rock`
-- `ocd-division/country:us/state:ct`
-- `ocd-division/country:us/state:mn`
-- `ocd-division/country:us/state:sc/place:blacksburg`
-- `ocd-division/country:us/state:sc/place:woodruff`
-- `ocd-division/country:us/state:vt`
-- `ocd-division/country:us/state:wi`
-
-## 2022-08-13
-
-- `ocd-division/country:us/state:hi`
-
 ## 2022-08-16
 
 - `ocd-division/country:us/state:ak`
+- `ocd-division/country:us/state:ma/place:springfield/ward:5`
 - `ocd-division/country:us/state:wy`
 
 ## 2022-08-23
 
+- `ocd-division/country:us/state:al/place:mountain_brook`
 - `ocd-division/country:us/state:fl`
 - `ocd-division/country:us/state:ny`
 - `ocd-division/country:us/state:ok`

@@ -8,12 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-08-16
-
-- `ocd-division/country:us/state:ak`
-- `ocd-division/country:us/state:ma/place:springfield/ward:5`
-- `ocd-division/country:us/state:wy`
-
 ## 2022-08-23
 
 - `ocd-division/country:us/state:al/place:mountain_brook`

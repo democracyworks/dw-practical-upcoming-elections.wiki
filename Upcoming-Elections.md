@@ -30,3 +30,19 @@ within may be out of date.
 - `ocd-division/country:us/state:de`
 - `ocd-division/country:us/state:nh`
 - `ocd-division/country:us/state:ri`
+
+## 2022-11-08
+
+- `ocd-division/country:us/district:dc`
+- `ocd-division/country:us/state:ar`
+- `ocd-division/country:us/state:de`
+- `ocd-division/country:us/state:hi`
+- `ocd-division/country:us/state:ia`
+- `ocd-division/country:us/state:id`
+- `ocd-division/country:us/state:nd`
+- `ocd-division/country:us/state:nh`
+- `ocd-division/country:us/state:nm`
+- `ocd-division/country:us/state:sc`
+- `ocd-division/country:us/state:sd`
+- `ocd-division/country:us/state:vt`
+- `ocd-division/country:us/state:wv`

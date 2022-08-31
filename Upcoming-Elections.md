@@ -26,6 +26,7 @@ within may be out of date.
 ## 2022-11-08
 
 - `ocd-division/country:us/district:dc`
+- `ocd-division/country:us/state:ak`
 - `ocd-division/country:us/state:al`
 - `ocd-division/country:us/state:ar`
 - `ocd-division/country:us/state:de`
@@ -33,16 +34,22 @@ within may be out of date.
 - `ocd-division/country:us/state:ia`
 - `ocd-division/country:us/state:id`
 - `ocd-division/country:us/state:ks`
+- `ocd-division/country:us/state:ky`
 - `ocd-division/country:us/state:la`
 - `ocd-division/country:us/state:md`
+- `ocd-division/country:us/state:mn`
 - `ocd-division/country:us/state:nd`
+- `ocd-division/country:us/state:ne`
 - `ocd-division/country:us/state:nh`
 - `ocd-division/country:us/state:nm`
+- `ocd-division/country:us/state:nv`
 - `ocd-division/country:us/state:or`
 - `ocd-division/country:us/state:sc`
 - `ocd-division/country:us/state:sd`
 - `ocd-division/country:us/state:tn`
 - `ocd-division/country:us/state:ut`
+- `ocd-division/country:us/state:va`
 - `ocd-division/country:us/state:vt`
+- `ocd-division/country:us/state:wa`
 - `ocd-division/country:us/state:wv`
 - `ocd-division/country:us/state:wy`

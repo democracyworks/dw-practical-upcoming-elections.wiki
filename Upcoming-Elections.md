@@ -8,11 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2022-08-30
-
-- `ocd-division/country:us/state:id/county:blaine`
-- `ocd-division/country:us/state:ms/county:lincoln`
-
 ## 2022-09-06
 
 - `ocd-division/country:us/state:ma`
@@ -30,14 +25,18 @@ within may be out of date.
 - `ocd-division/country:us/state:al`
 - `ocd-division/country:us/state:ar`
 - `ocd-division/country:us/state:de`
+- `ocd-division/country:us/state:ga`
 - `ocd-division/country:us/state:hi`
 - `ocd-division/country:us/state:ia`
 - `ocd-division/country:us/state:id`
+- `ocd-division/country:us/state:in`
 - `ocd-division/country:us/state:ks`
 - `ocd-division/country:us/state:ky`
 - `ocd-division/country:us/state:la`
 - `ocd-division/country:us/state:md`
+- `ocd-division/country:us/state:mi`
 - `ocd-division/country:us/state:mn`
+- `ocd-division/country:us/state:ms`
 - `ocd-division/country:us/state:nd`
 - `ocd-division/country:us/state:ne`
 - `ocd-division/country:us/state:nh`
@@ -51,5 +50,6 @@ within may be out of date.
 - `ocd-division/country:us/state:va`
 - `ocd-division/country:us/state:vt`
 - `ocd-division/country:us/state:wa`
+- `ocd-division/country:us/state:wi`
 - `ocd-division/country:us/state:wv`
 - `ocd-division/country:us/state:wy`

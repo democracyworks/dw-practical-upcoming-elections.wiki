@@ -37,12 +37,16 @@ within may be out of date.
 - `ocd-division/country:us/state:mi`
 - `ocd-division/country:us/state:mn`
 - `ocd-division/country:us/state:ms`
+- `ocd-division/country:us/state:mt`
+- `ocd-division/country:us/state:nc`
 - `ocd-division/country:us/state:nd`
 - `ocd-division/country:us/state:ne`
 - `ocd-division/country:us/state:nh`
+- `ocd-division/country:us/state:nj`
 - `ocd-division/country:us/state:nm`
 - `ocd-division/country:us/state:nv`
 - `ocd-division/country:us/state:or`
+- `ocd-division/country:us/state:ri`
 - `ocd-division/country:us/state:sc`
 - `ocd-division/country:us/state:sd`
 - `ocd-division/country:us/state:tn`

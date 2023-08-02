@@ -161,5 +161,10 @@ within may be out of date.
 
 ## 2023-08-29
 
+- `ocd-division/country:us/state:ca/place:tiburon`
 - `ocd-division/country:us/state:ia/county:warren`
 - `ocd-division/country:us/state:tn/place:knoxville`
+
+## 2023-10-03
+
+- `ocd-division/country:us/state:ca/place:anaheim`

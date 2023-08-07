@@ -8,71 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-08-01
-
-- `ocd-division/country:us/state:az/place:prescott`
-- `ocd-division/country:us/state:az/place:tucson`
-- `ocd-division/country:us/state:ia/county:pottawattamie`
-- `ocd-division/country:us/state:ks/county:sumner`
-- `ocd-division/country:us/state:ks/county:wyandotte`
-- `ocd-division/country:us/state:ks/place:lawrence`
-- `ocd-division/country:us/state:ks/place:liberal`
-- `ocd-division/country:us/state:ks/place:neodesha`
-- `ocd-division/country:us/state:ks/place:olathe`
-- `ocd-division/country:us/state:ks/place:parsons`
-- `ocd-division/country:us/state:ks/place:wichita`
-- `ocd-division/country:us/state:wa/county:chelan`
-- `ocd-division/country:us/state:wa/county:king`
-- `ocd-division/country:us/state:wa/county:snohomish`
-- `ocd-division/country:us/state:wa/county:whatcom`
-- `ocd-division/country:us/state:wa/place:aberdeen`
-- `ocd-division/country:us/state:wa/place:airway_heights`
-- `ocd-division/country:us/state:wa/place:auburn`
-- `ocd-division/country:us/state:wa/place:battle_ground`
-- `ocd-division/country:us/state:wa/place:bonney_lake`
-- `ocd-division/country:us/state:wa/place:bremerton`
-- `ocd-division/country:us/state:wa/place:centralia`
-- `ocd-division/country:us/state:wa/place:cheney`
-- `ocd-division/country:us/state:wa/place:colville`
-- `ocd-division/country:us/state:wa/place:edgewood`
-- `ocd-division/country:us/state:wa/place:ephrata`
-- `ocd-division/country:us/state:wa/place:fircrest`
-- `ocd-division/country:us/state:wa/place:kelso`
-- `ocd-division/country:us/state:wa/place:lakewood`
-- `ocd-division/country:us/state:wa/place:liberty_lake`
-- `ocd-division/country:us/state:wa/place:longview`
-- `ocd-division/country:us/state:wa/place:moses_lake`
-- `ocd-division/country:us/state:wa/place:oak_harbor`
-- `ocd-division/country:us/state:wa/place:ocean_shores`
-- `ocd-division/country:us/state:wa/place:olympia`
-- `ocd-division/country:us/state:wa/place:pacific`
-- `ocd-division/country:us/state:wa/place:port_angeles`
-- `ocd-division/country:us/state:wa/place:port_orchard`
-- `ocd-division/country:us/state:wa/place:prosser`
-- `ocd-division/country:us/state:wa/place:pullman`
-- `ocd-division/country:us/state:wa/place:quincy`
-- `ocd-division/country:us/state:wa/place:richland`
-- `ocd-division/country:us/state:wa/place:selah`
-- `ocd-division/country:us/state:wa/place:shelton`
-- `ocd-division/country:us/state:wa/place:spokane`
-- `ocd-division/country:us/state:wa/place:spokane_valley`
-- `ocd-division/country:us/state:wa/place:sunnyside`
-- `ocd-division/country:us/state:wa/place:tacoma`
-- `ocd-division/country:us/state:wa/place:tumwater`
-- `ocd-division/country:us/state:wa/place:union_gap`
-- `ocd-division/country:us/state:wa/place:wapato`
-- `ocd-division/country:us/state:wa/place:woodland`
-- `ocd-division/country:us/state:wa/place:yelm`
-
-## 2023-08-03
-
-- `ocd-division/country:us/state:tn/county:davidson`
-- `ocd-division/country:us/state:tn/place:winchester`
-- `ocd-division/country:us/state:tn/sldl:3`
-- `ocd-division/country:us/state:tn/sldl:51`
-- `ocd-division/country:us/state:tn/sldl:52`
-- `ocd-division/country:us/state:tn/sldl:86`
-
 ## 2023-08-08
 
 - `ocd-division/country:us/state:ar/county:chicot`
@@ -164,6 +99,37 @@ within may be out of date.
 - `ocd-division/country:us/state:ca/place:tiburon`
 - `ocd-division/country:us/state:ia/county:warren`
 - `ocd-division/country:us/state:tn/place:knoxville`
+
+## 2023-09-05
+
+- `ocd-division/country:us/state:ma/place:lynn`
+- `ocd-division/country:us/state:ma/place:woburn`
+- `ocd-division/country:us/state:ri/cd:1`
+- `ocd-division/country:us/state:ri/sldu:1`
+- `ocd-division/country:us/state:ut/place:bluffdale`
+- `ocd-division/country:us/state:ut/place:draper`
+- `ocd-division/country:us/state:ut/place:eagle_mountain`
+- `ocd-division/country:us/state:ut/place:hyrum`
+- `ocd-division/country:us/state:ut/place:layton`
+- `ocd-division/country:us/state:ut/place:logan`
+- `ocd-division/country:us/state:ut/place:north_logan`
+- `ocd-division/country:us/state:ut/place:north_ogden`
+- `ocd-division/country:us/state:ut/place:ogden`
+- `ocd-division/country:us/state:ut/place:orem`
+- `ocd-division/country:us/state:ut/place:park_city`
+- `ocd-division/country:us/state:ut/place:provo`
+- `ocd-division/country:us/state:ut/place:roy`
+- `ocd-division/country:us/state:ut/place:smithfield`
+- `ocd-division/country:us/state:ut/place:tremonton`
+- `ocd-division/country:us/state:ut/place:west_point`
+
+## 2023-09-12
+
+- `ocd-division/country:us/state:ia/place:marshalltown`
+
+## 2023-09-19
+
+- `ocd-division/country:us/state:fl/place:ocala`
 
 ## 2023-10-03
 

@@ -106,6 +106,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:woburn`
 - `ocd-division/country:us/state:ri/cd:1`
 - `ocd-division/country:us/state:ri/sldu:1`
+- `ocd-division/country:us/state:ut/cd:2`
 - `ocd-division/country:us/state:ut/place:bluffdale`
 - `ocd-division/country:us/state:ut/place:draper`
 - `ocd-division/country:us/state:ut/place:eagle_mountain`
@@ -121,11 +122,18 @@ within may be out of date.
 - `ocd-division/country:us/state:ut/place:roy`
 - `ocd-division/country:us/state:ut/place:smithfield`
 - `ocd-division/country:us/state:ut/place:tremonton`
+- `ocd-division/country:us/state:ut/place:west_jordan/council_district:2`
+- `ocd-division/country:us/state:ut/place:west_jordan/council_district:4`
 - `ocd-division/country:us/state:ut/place:west_point`
 
 ## 2023-09-12
 
 - `ocd-division/country:us/state:ia/place:marshalltown`
+
+## 2023-09-14
+
+- `ocd-division/country:us/state:tn/place:dickson`
+- `ocd-division/country:us/state:tn/place:lexington`
 
 ## 2023-09-19
 

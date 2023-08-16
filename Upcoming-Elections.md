@@ -24,6 +24,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ca/place:tiburon`
 - `ocd-division/country:us/state:ia/county:warren`
 - `ocd-division/country:us/state:tn/place:knoxville`
+- `ocd-division/country:us/state:va/sldl:6`
 
 ## 2023-09-05
 
@@ -38,6 +39,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ut/place:hyrum`
 - `ocd-division/country:us/state:ut/place:layton`
 - `ocd-division/country:us/state:ut/place:logan`
+- `ocd-division/country:us/state:ut/place:nephi`
 - `ocd-division/country:us/state:ut/place:north_logan`
 - `ocd-division/country:us/state:ut/place:north_ogden`
 - `ocd-division/country:us/state:ut/place:ogden`

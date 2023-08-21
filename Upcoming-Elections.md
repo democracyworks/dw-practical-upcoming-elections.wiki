@@ -8,11 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-08-15
-
-- `ocd-division/country:us/state:ca/county:san_diego/council_district:4`
-- `ocd-division/country:us/state:sc/county:aiken/council_district:8`
-
 ## 2023-08-22
 
 - `ocd-division/country:us/state:al/place:montgomery`
@@ -56,7 +51,13 @@ within may be out of date.
 ## 2023-09-12
 
 - `ocd-division/country:us/state:ia/place:marshalltown`
+- `ocd-division/country:us/state:ma/place:boston/council_district:3`
+- `ocd-division/country:us/state:ma/place:boston/council_district:5`
+- `ocd-division/country:us/state:ma/place:boston/council_district:6`
+- `ocd-division/country:us/state:ma/place:boston/council_district:7`
 - `ocd-division/country:us/state:ma/place:haverhill`
+- `ocd-division/country:us/state:ma/place:newton/ward:2`
+- `ocd-division/country:us/state:ma/place:newton/ward:6`
 - `ocd-division/country:us/state:ma/place:springfield`
 - `ocd-division/country:us/state:ma/place:waltham`
 - `ocd-division/country:us/state:nc/place:charlotte`
@@ -70,7 +71,12 @@ within may be out of date.
 ## 2023-09-19
 
 - `ocd-division/country:us/state:fl/place:ocala`
+- `ocd-division/country:us/state:ga/county:emanuel`
 
 ## 2023-10-03
 
 - `ocd-division/country:us/state:ca/place:anaheim`
+
+## 2023-10-14
+
+- `ocd-division/country:us/state:la`

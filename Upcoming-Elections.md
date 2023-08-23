@@ -61,6 +61,12 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:springfield`
 - `ocd-division/country:us/state:ma/place:waltham`
 - `ocd-division/country:us/state:nc/place:charlotte`
+- `ocd-division/country:us/state:ok/place:commerce`
+- `ocd-division/country:us/state:ok/place:grove`
+- `ocd-division/country:us/state:ok/place:lawton`
+- `ocd-division/country:us/state:ok/place:mcalester`
+- `ocd-division/country:us/state:ok/place:norman`
+- `ocd-division/country:us/state:ok/place:pauls_valley`
 
 ## 2023-09-14
 
@@ -71,7 +77,24 @@ within may be out of date.
 ## 2023-09-19
 
 - `ocd-division/country:us/state:fl/place:ocala`
+- `ocd-division/country:us/state:ga/county:chatham/council_district:2`
 - `ocd-division/country:us/state:ga/county:emanuel`
+- `ocd-division/country:us/state:ma/place:amesbury`
+- `ocd-division/country:us/state:ma/place:brockton`
+- `ocd-division/country:us/state:ma/place:everett`
+- `ocd-division/country:us/state:ma/place:fall_river`
+- `ocd-division/country:us/state:ma/place:gloucester`
+- `ocd-division/country:us/state:ma/place:lawrence`
+- `ocd-division/country:us/state:ma/place:melrose`
+- `ocd-division/country:us/state:ma/place:newburyport`
+- `ocd-division/country:us/state:ma/place:pittsfield`
+- `ocd-division/country:us/state:ma/place:revere`
+- `ocd-division/country:us/state:pa/sldl:21`
+
+## 2023-09-26
+
+- `ocd-division/country:us/state:ma/place:beverly`
+- `ocd-division/country:us/state:ma/place:fitchburg`
 
 ## 2023-10-03
 

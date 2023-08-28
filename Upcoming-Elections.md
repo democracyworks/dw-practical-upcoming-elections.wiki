@@ -12,6 +12,42 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ca/place:tiburon`
 - `ocd-division/country:us/state:ia/county:warren`
+- `ocd-division/country:us/state:ms/county:alcorn`
+- `ocd-division/country:us/state:ms/county:benton`
+- `ocd-division/country:us/state:ms/county:calhoun`
+- `ocd-division/country:us/state:ms/county:claiborne`
+- `ocd-division/country:us/state:ms/county:coahoma`
+- `ocd-division/country:us/state:ms/county:forrest`
+- `ocd-division/country:us/state:ms/county:greene`
+- `ocd-division/country:us/state:ms/county:hancock`
+- `ocd-division/country:us/state:ms/county:humphreys`
+- `ocd-division/country:us/state:ms/county:itawamba`
+- `ocd-division/country:us/state:ms/county:jefferson`
+- `ocd-division/country:us/state:ms/county:jefferson_davis`
+- `ocd-division/country:us/state:ms/county:jones`
+- `ocd-division/country:us/state:ms/county:lauderdale`
+- `ocd-division/country:us/state:ms/county:lawrence`
+- `ocd-division/country:us/state:ms/county:lowndes`
+- `ocd-division/country:us/state:ms/county:neshoba`
+- `ocd-division/country:us/state:ms/county:noxubee`
+- `ocd-division/country:us/state:ms/county:pearl_river`
+- `ocd-division/country:us/state:ms/county:pike`
+- `ocd-division/country:us/state:ms/county:sharkey`
+- `ocd-division/country:us/state:ms/county:stone`
+- `ocd-division/country:us/state:ms/county:tallahatchie`
+- `ocd-division/country:us/state:ms/county:tate`
+- `ocd-division/country:us/state:ms/county:tippah`
+- `ocd-division/country:us/state:ms/county:union`
+- `ocd-division/country:us/state:ms/county:washington`
+- `ocd-division/country:us/state:ms/county:webster`
+- `ocd-division/country:us/state:ms/county:winston`
+- `ocd-division/country:us/state:ms/county:yazoo`
+- `ocd-division/country:us/state:ms/sldl:105`
+- `ocd-division/country:us/state:ms/sldl:115`
+- `ocd-division/country:us/state:ms/sldl:2`
+- `ocd-division/country:us/state:ms/sldl:66`
+- `ocd-division/country:us/state:ms/sldl:69`
+- `ocd-division/country:us/state:ms/sldl:72`
 - `ocd-division/country:us/state:tn/place:knoxville`
 - `ocd-division/country:us/state:va/sldl:6`
 
@@ -44,6 +80,24 @@ within may be out of date.
 
 ## 2023-09-12
 
+- `ocd-division/country:us/state:ct/place:bethel`
+- `ocd-division/country:us/state:ct/place:bloomfield`
+- `ocd-division/country:us/state:ct/place:bridgeport`
+- `ocd-division/country:us/state:ct/place:brookfield`
+- `ocd-division/country:us/state:ct/place:derby`
+- `ocd-division/country:us/state:ct/place:durham`
+- `ocd-division/country:us/state:ct/place:griswold`
+- `ocd-division/country:us/state:ct/place:hamden`
+- `ocd-division/country:us/state:ct/place:hartford`
+- `ocd-division/country:us/state:ct/place:killingworth`
+- `ocd-division/country:us/state:ct/place:marlborough`
+- `ocd-division/country:us/state:ct/place:middletown`
+- `ocd-division/country:us/state:ct/place:new_haven`
+- `ocd-division/country:us/state:ct/place:north_haven`
+- `ocd-division/country:us/state:ct/place:putnam`
+- `ocd-division/country:us/state:ct/place:thompson`
+- `ocd-division/country:us/state:ct/place:waterbury`
+- `ocd-division/country:us/state:ct/place:west_haven`
 - `ocd-division/country:us/state:ia/place:marshalltown`
 - `ocd-division/country:us/state:ma/place:boston/council_district:3`
 - `ocd-division/country:us/state:ma/place:boston/council_district:5`

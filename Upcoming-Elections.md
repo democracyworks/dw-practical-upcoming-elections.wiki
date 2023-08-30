@@ -109,6 +109,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:springfield`
 - `ocd-division/country:us/state:ma/place:waltham`
 - `ocd-division/country:us/state:nc/place:charlotte`
+- `ocd-division/country:us/state:ny/sldl:27`
 - `ocd-division/country:us/state:ok/county:cleveland/council_district:2`
 - `ocd-division/country:us/state:ok/place:commerce`
 - `ocd-division/country:us/state:ok/place:grove`
@@ -138,12 +139,17 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:newburyport`
 - `ocd-division/country:us/state:ma/place:pittsfield`
 - `ocd-division/country:us/state:ma/place:revere`
+- `ocd-division/country:us/state:ma/place:salem/ward:1`
 - `ocd-division/country:us/state:pa/sldl:21`
 
 ## 2023-09-26
 
 - `ocd-division/country:us/state:ma/place:beverly`
 - `ocd-division/country:us/state:ma/place:fitchburg`
+- `ocd-division/country:us/state:nj/county:cumberland/place:lawrence`
+- `ocd-division/country:us/state:nj/place:butler`
+- `ocd-division/country:us/state:nj/place:closter`
+- `ocd-division/country:us/state:nj/place:hopatcong`
 
 ## 2023-10-03
 

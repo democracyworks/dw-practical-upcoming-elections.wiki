@@ -8,49 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-08-29
-
-- `ocd-division/country:us/state:ca/place:tiburon`
-- `ocd-division/country:us/state:ia/county:warren`
-- `ocd-division/country:us/state:ms/county:alcorn`
-- `ocd-division/country:us/state:ms/county:benton`
-- `ocd-division/country:us/state:ms/county:calhoun`
-- `ocd-division/country:us/state:ms/county:claiborne`
-- `ocd-division/country:us/state:ms/county:coahoma`
-- `ocd-division/country:us/state:ms/county:forrest`
-- `ocd-division/country:us/state:ms/county:greene`
-- `ocd-division/country:us/state:ms/county:hancock`
-- `ocd-division/country:us/state:ms/county:humphreys`
-- `ocd-division/country:us/state:ms/county:itawamba`
-- `ocd-division/country:us/state:ms/county:jefferson`
-- `ocd-division/country:us/state:ms/county:jefferson_davis`
-- `ocd-division/country:us/state:ms/county:jones`
-- `ocd-division/country:us/state:ms/county:lauderdale`
-- `ocd-division/country:us/state:ms/county:lawrence`
-- `ocd-division/country:us/state:ms/county:lowndes`
-- `ocd-division/country:us/state:ms/county:neshoba`
-- `ocd-division/country:us/state:ms/county:noxubee`
-- `ocd-division/country:us/state:ms/county:pearl_river`
-- `ocd-division/country:us/state:ms/county:pike`
-- `ocd-division/country:us/state:ms/county:sharkey`
-- `ocd-division/country:us/state:ms/county:stone`
-- `ocd-division/country:us/state:ms/county:tallahatchie`
-- `ocd-division/country:us/state:ms/county:tate`
-- `ocd-division/country:us/state:ms/county:tippah`
-- `ocd-division/country:us/state:ms/county:union`
-- `ocd-division/country:us/state:ms/county:washington`
-- `ocd-division/country:us/state:ms/county:webster`
-- `ocd-division/country:us/state:ms/county:winston`
-- `ocd-division/country:us/state:ms/county:yazoo`
-- `ocd-division/country:us/state:ms/sldl:105`
-- `ocd-division/country:us/state:ms/sldl:115`
-- `ocd-division/country:us/state:ms/sldl:2`
-- `ocd-division/country:us/state:ms/sldl:66`
-- `ocd-division/country:us/state:ms/sldl:69`
-- `ocd-division/country:us/state:ms/sldl:72`
-- `ocd-division/country:us/state:tn/place:knoxville`
-- `ocd-division/country:us/state:va/sldl:6`
-
 ## 2023-09-05
 
 - `ocd-division/country:us/state:ma/place:lynn`
@@ -144,6 +101,8 @@ within may be out of date.
 
 ## 2023-09-26
 
+- `ocd-division/country:us/state:al/sldl:16`
+- `ocd-division/country:us/state:al/sldl:55`
 - `ocd-division/country:us/state:ma/place:beverly`
 - `ocd-division/country:us/state:ma/place:fitchburg`
 - `ocd-division/country:us/state:nj/county:cumberland/place:lawrence`

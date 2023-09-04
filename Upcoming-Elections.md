@@ -97,6 +97,8 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:pittsfield`
 - `ocd-division/country:us/state:ma/place:revere`
 - `ocd-division/country:us/state:ma/place:salem/ward:1`
+- `ocd-division/country:us/state:ma/place:westfield`
+- `ocd-division/country:us/state:nh/sldl:rockingham_1`
 - `ocd-division/country:us/state:pa/sldl:21`
 
 ## 2023-09-26
@@ -113,6 +115,7 @@ within may be out of date.
 ## 2023-10-03
 
 - `ocd-division/country:us/state:ca/place:anaheim`
+- `ocd-division/country:us/state:fl/place:homestead`
 
 ## 2023-10-14
 

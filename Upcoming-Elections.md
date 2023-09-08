@@ -8,33 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-09-05
-
-- `ocd-division/country:us/state:ma/place:lynn`
-- `ocd-division/country:us/state:ma/place:woburn`
-- `ocd-division/country:us/state:ri/cd:1`
-- `ocd-division/country:us/state:ri/sldu:1`
-- `ocd-division/country:us/state:ut/cd:2`
-- `ocd-division/country:us/state:ut/place:bluffdale`
-- `ocd-division/country:us/state:ut/place:draper`
-- `ocd-division/country:us/state:ut/place:eagle_mountain`
-- `ocd-division/country:us/state:ut/place:hyrum`
-- `ocd-division/country:us/state:ut/place:layton`
-- `ocd-division/country:us/state:ut/place:logan`
-- `ocd-division/country:us/state:ut/place:nephi`
-- `ocd-division/country:us/state:ut/place:north_logan`
-- `ocd-division/country:us/state:ut/place:north_ogden`
-- `ocd-division/country:us/state:ut/place:ogden`
-- `ocd-division/country:us/state:ut/place:orem`
-- `ocd-division/country:us/state:ut/place:park_city`
-- `ocd-division/country:us/state:ut/place:provo`
-- `ocd-division/country:us/state:ut/place:roy`
-- `ocd-division/country:us/state:ut/place:smithfield`
-- `ocd-division/country:us/state:ut/place:tremonton`
-- `ocd-division/country:us/state:ut/place:west_jordan/council_district:2`
-- `ocd-division/country:us/state:ut/place:west_jordan/council_district:4`
-- `ocd-division/country:us/state:ut/place:west_point`
-
 ## 2023-09-12
 
 - `ocd-division/country:us/state:ct/place:bethel`
@@ -63,8 +36,10 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:haverhill`
 - `ocd-division/country:us/state:ma/place:newton/ward:2`
 - `ocd-division/country:us/state:ma/place:newton/ward:6`
+- `ocd-division/country:us/state:ma/place:peabody`
 - `ocd-division/country:us/state:ma/place:springfield`
 - `ocd-division/country:us/state:ma/place:waltham`
+- `ocd-division/country:us/state:mt/place:missoula`
 - `ocd-division/country:us/state:nc/place:charlotte`
 - `ocd-division/country:us/state:ny/sldl:27`
 - `ocd-division/country:us/state:ok/county:cleveland/council_district:2`
@@ -111,9 +86,12 @@ within may be out of date.
 - `ocd-division/country:us/state:nj/place:butler`
 - `ocd-division/country:us/state:nj/place:closter`
 - `ocd-division/country:us/state:nj/place:hopatcong`
+- `ocd-division/country:us/state:nj/place:north_caldwell`
 
 ## 2023-10-03
 
+- `ocd-division/country:us/state:ak/borough:fairbanks_north_star`
+- `ocd-division/country:us/state:ak/borough:juneau`
 - `ocd-division/country:us/state:ca/place:anaheim`
 - `ocd-division/country:us/state:fl/place:homestead`
 

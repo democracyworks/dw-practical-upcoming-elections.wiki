@@ -52,6 +52,7 @@ within may be out of date.
 
 ## 2023-09-14
 
+- `ocd-division/country:us/state:tn/county:davidson`
 - `ocd-division/country:us/state:tn/place:dickson`
 - `ocd-division/country:us/state:tn/place:lexington`
 - `ocd-division/country:us/state:tn/sldl:51`
@@ -94,6 +95,10 @@ within may be out of date.
 - `ocd-division/country:us/state:ak/borough:juneau`
 - `ocd-division/country:us/state:ca/place:anaheim`
 - `ocd-division/country:us/state:fl/place:homestead`
+
+## 2023-10-05
+
+- `ocd-division/country:us/state:tn/place:memphis`
 
 ## 2023-10-14
 

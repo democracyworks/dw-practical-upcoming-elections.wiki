@@ -95,10 +95,29 @@ within may be out of date.
 - `ocd-division/country:us/state:ak/borough:juneau`
 - `ocd-division/country:us/state:ca/place:anaheim`
 - `ocd-division/country:us/state:fl/place:homestead`
+- `ocd-division/country:us/state:ma/place:new_bedford`
 
 ## 2023-10-05
 
 - `ocd-division/country:us/state:tn/place:memphis`
+
+## 2023-10-10
+
+- `ocd-division/country:us/state:ia/place:burlington`
+- `ocd-division/country:us/state:ia/place:carter_lake`
+- `ocd-division/country:us/state:ia/place:davenport`
+- `ocd-division/country:us/state:ia/place:ottumwa`
+- `ocd-division/country:us/state:nc/place:burlington`
+- `ocd-division/country:us/state:nc/place:cary`
+- `ocd-division/country:us/state:nc/place:dunn`
+- `ocd-division/country:us/state:nc/place:durham`
+- `ocd-division/country:us/state:nc/place:elizabeth_city`
+- `ocd-division/country:us/state:nc/place:fayetteville`
+- `ocd-division/country:us/state:nc/place:goldsboro`
+- `ocd-division/country:us/state:nc/place:henderson`
+- `ocd-division/country:us/state:nc/place:high_point`
+- `ocd-division/country:us/state:nc/place:mooresville`
+- `ocd-division/country:us/state:nc/place:rocky_mount`
 
 ## 2023-10-14
 

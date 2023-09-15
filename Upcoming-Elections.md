@@ -8,48 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-09-12
-
-- `ocd-division/country:us/state:ct/place:bethel`
-- `ocd-division/country:us/state:ct/place:bloomfield`
-- `ocd-division/country:us/state:ct/place:bridgeport`
-- `ocd-division/country:us/state:ct/place:brookfield`
-- `ocd-division/country:us/state:ct/place:derby`
-- `ocd-division/country:us/state:ct/place:durham`
-- `ocd-division/country:us/state:ct/place:griswold`
-- `ocd-division/country:us/state:ct/place:hamden`
-- `ocd-division/country:us/state:ct/place:hartford`
-- `ocd-division/country:us/state:ct/place:killingworth`
-- `ocd-division/country:us/state:ct/place:marlborough`
-- `ocd-division/country:us/state:ct/place:middletown`
-- `ocd-division/country:us/state:ct/place:new_haven`
-- `ocd-division/country:us/state:ct/place:north_haven`
-- `ocd-division/country:us/state:ct/place:putnam`
-- `ocd-division/country:us/state:ct/place:thompson`
-- `ocd-division/country:us/state:ct/place:waterbury`
-- `ocd-division/country:us/state:ct/place:west_haven`
-- `ocd-division/country:us/state:ia/place:marshalltown`
-- `ocd-division/country:us/state:ma/place:boston/council_district:3`
-- `ocd-division/country:us/state:ma/place:boston/council_district:5`
-- `ocd-division/country:us/state:ma/place:boston/council_district:6`
-- `ocd-division/country:us/state:ma/place:boston/council_district:7`
-- `ocd-division/country:us/state:ma/place:haverhill`
-- `ocd-division/country:us/state:ma/place:newton/ward:2`
-- `ocd-division/country:us/state:ma/place:newton/ward:6`
-- `ocd-division/country:us/state:ma/place:peabody`
-- `ocd-division/country:us/state:ma/place:springfield`
-- `ocd-division/country:us/state:ma/place:waltham`
-- `ocd-division/country:us/state:mt/place:missoula`
-- `ocd-division/country:us/state:nc/place:charlotte`
-- `ocd-division/country:us/state:ny/sldl:27`
-- `ocd-division/country:us/state:ok/county:cleveland/council_district:2`
-- `ocd-division/country:us/state:ok/place:commerce`
-- `ocd-division/country:us/state:ok/place:grove`
-- `ocd-division/country:us/state:ok/place:lawton`
-- `ocd-division/country:us/state:ok/place:mcalester`
-- `ocd-division/country:us/state:ok/place:norman`
-- `ocd-division/country:us/state:ok/place:pauls_valley`
-
 ## 2023-09-14
 
 - `ocd-division/country:us/state:tn/county:davidson`

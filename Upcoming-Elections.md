@@ -8,13 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-09-14
-
-- `ocd-division/country:us/state:tn/county:davidson`
-- `ocd-division/country:us/state:tn/place:dickson`
-- `ocd-division/country:us/state:tn/place:lexington`
-- `ocd-division/country:us/state:tn/sldl:51`
-
 ## 2023-09-19
 
 - `ocd-division/country:us/state:fl/place:ocala`
@@ -32,6 +25,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:revere`
 - `ocd-division/country:us/state:ma/place:salem/ward:1`
 - `ocd-division/country:us/state:ma/place:westfield`
+- `ocd-division/country:us/state:nh/place:manchester`
 - `ocd-division/country:us/state:nh/sldl:rockingham_1`
 - `ocd-division/country:us/state:pa/sldl:21`
 
@@ -65,6 +59,8 @@ within may be out of date.
 - `ocd-division/country:us/state:ia/place:carter_lake`
 - `ocd-division/country:us/state:ia/place:davenport`
 - `ocd-division/country:us/state:ia/place:ottumwa`
+- `ocd-division/country:us/state:ma/place:gardner`
+- `ocd-division/country:us/state:ma/place:marlborough`
 - `ocd-division/country:us/state:nc/place:burlington`
 - `ocd-division/country:us/state:nc/place:cary`
 - `ocd-division/country:us/state:nc/place:dunn`
@@ -80,3 +76,7 @@ within may be out of date.
 ## 2023-10-14
 
 - `ocd-division/country:us/state:la`
+
+## 2023-10-24
+
+- `ocd-division/country:us/state:tn/place:franklin`

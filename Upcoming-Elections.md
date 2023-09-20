@@ -59,6 +59,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ia/place:carter_lake`
 - `ocd-division/country:us/state:ia/place:davenport`
 - `ocd-division/country:us/state:ia/place:ottumwa`
+- `ocd-division/country:us/state:ia/place:sioux_city`
 - `ocd-division/country:us/state:ma/place:gardner`
 - `ocd-division/country:us/state:ma/place:marlborough`
 - `ocd-division/country:us/state:nc/place:burlington`
@@ -80,3 +81,8 @@ within may be out of date.
 ## 2023-10-24
 
 - `ocd-division/country:us/state:tn/place:franklin`
+
+## 2023-11-07
+
+- `ocd-division/country:us/state:tn/place:knoxville`
+- `ocd-division/country:us/state:tn/place:milan`

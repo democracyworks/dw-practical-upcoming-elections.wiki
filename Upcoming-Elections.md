@@ -8,27 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-09-19
-
-- `ocd-division/country:us/state:fl/place:ocala`
-- `ocd-division/country:us/state:ga/county:chatham/council_district:2`
-- `ocd-division/country:us/state:ga/county:emanuel`
-- `ocd-division/country:us/state:ma/place:amesbury`
-- `ocd-division/country:us/state:ma/place:brockton`
-- `ocd-division/country:us/state:ma/place:everett`
-- `ocd-division/country:us/state:ma/place:fall_river`
-- `ocd-division/country:us/state:ma/place:gloucester`
-- `ocd-division/country:us/state:ma/place:lawrence`
-- `ocd-division/country:us/state:ma/place:melrose`
-- `ocd-division/country:us/state:ma/place:newburyport`
-- `ocd-division/country:us/state:ma/place:pittsfield`
-- `ocd-division/country:us/state:ma/place:revere`
-- `ocd-division/country:us/state:ma/place:salem/ward:1`
-- `ocd-division/country:us/state:ma/place:westfield`
-- `ocd-division/country:us/state:nh/place:manchester`
-- `ocd-division/country:us/state:nh/sldl:rockingham_1`
-- `ocd-division/country:us/state:pa/sldl:21`
-
 ## 2023-09-26
 
 - `ocd-division/country:us/state:al/sldl:16`
@@ -73,6 +52,12 @@ within may be out of date.
 - `ocd-division/country:us/state:nc/place:high_point`
 - `ocd-division/country:us/state:nc/place:mooresville`
 - `ocd-division/country:us/state:nc/place:rocky_mount`
+- `ocd-division/country:us/state:ok/county:latimer`
+- `ocd-division/country:us/state:ok/place:bartlesville`
+- `ocd-division/country:us/state:ok/place:nichols_hills`
+- `ocd-division/country:us/state:ok/place:norman`
+- `ocd-division/country:us/state:ok/place:tishomingo`
+- `ocd-division/country:us/state:ok/place:wewoka`
 
 ## 2023-10-14
 
@@ -84,5 +69,12 @@ within may be out of date.
 
 ## 2023-11-07
 
+- `ocd-division/country:us/state:co`
+- `ocd-division/country:us/state:ia`
+- `ocd-division/country:us/state:ky`
+- `ocd-division/country:us/state:ms`
+- `ocd-division/country:us/state:ny`
+- `ocd-division/country:us/state:oh`
 - `ocd-division/country:us/state:tn/place:knoxville`
 - `ocd-division/country:us/state:tn/place:milan`
+- `ocd-division/country:us/state:tx`

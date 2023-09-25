@@ -20,13 +20,25 @@ within may be out of date.
 - `ocd-division/country:us/state:nj/place:hopatcong`
 - `ocd-division/country:us/state:nj/place:north_caldwell`
 
+## 2023-10-02
+
+- `ocd-division/country:us/state:md/place:bladensburg`
+
 ## 2023-10-03
 
 - `ocd-division/country:us/state:ak/borough:fairbanks_north_star`
 - `ocd-division/country:us/state:ak/borough:juneau`
+- `ocd-division/country:us/state:ak/borough:kenai_peninsula`
+- `ocd-division/country:us/state:ak/borough:ketchikan_gateway`
+- `ocd-division/country:us/state:ak/borough:kodiak_island`
+- `ocd-division/country:us/state:ak/borough:sitka`
+- `ocd-division/country:us/state:ak/place:palmer`
+- `ocd-division/country:us/state:ak/place:wasilla`
 - `ocd-division/country:us/state:ca/place:anaheim`
 - `ocd-division/country:us/state:fl/place:homestead`
 - `ocd-division/country:us/state:ma/place:new_bedford`
+- `ocd-division/country:us/state:nh/place:franklin`
+- `ocd-division/country:us/state:ri/place:coventry`
 
 ## 2023-10-05
 
@@ -41,6 +53,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ia/place:sioux_city`
 - `ocd-division/country:us/state:ma/place:gardner`
 - `ocd-division/country:us/state:ma/place:marlborough`
+- `ocd-division/country:us/state:ma/sldu:worcester_and_hampshire`
 - `ocd-division/country:us/state:nc/place:burlington`
 - `ocd-division/country:us/state:nc/place:cary`
 - `ocd-division/country:us/state:nc/place:dunn`
@@ -72,9 +85,27 @@ within may be out of date.
 - `ocd-division/country:us/state:co`
 - `ocd-division/country:us/state:ia`
 - `ocd-division/country:us/state:ky`
+- `ocd-division/country:us/state:mo/county:barton`
+- `ocd-division/country:us/state:mo/place:arnold`
+- `ocd-division/country:us/state:mo/place:clinton`
+- `ocd-division/country:us/state:mo/place:harrisonville`
+- `ocd-division/country:us/state:mo/place:kansas_city`
+- `ocd-division/country:us/state:mo/place:ladue`
+- `ocd-division/country:us/state:mo/place:manchester`
+- `ocd-division/country:us/state:mo/place:marshfield`
+- `ocd-division/country:us/state:mo/place:parkville`
+- `ocd-division/country:us/state:mo/place:pleasant_hill`
+- `ocd-division/country:us/state:mo/place:st_john`
 - `ocd-division/country:us/state:ms`
+- `ocd-division/country:us/state:nj`
 - `ocd-division/country:us/state:ny`
 - `ocd-division/country:us/state:oh`
+- `ocd-division/country:us/state:pa`
 - `ocd-division/country:us/state:tn/place:knoxville`
 - `ocd-division/country:us/state:tn/place:milan`
 - `ocd-division/country:us/state:tx`
+- `ocd-division/country:us/state:va`
+
+## 2023-11-18
+
+- `ocd-division/country:us/state:la`

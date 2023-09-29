@@ -8,18 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-09-26
-
-- `ocd-division/country:us/state:al/sldl:16`
-- `ocd-division/country:us/state:al/sldl:55`
-- `ocd-division/country:us/state:ma/place:beverly`
-- `ocd-division/country:us/state:ma/place:fitchburg`
-- `ocd-division/country:us/state:nj/county:cumberland/place:lawrence`
-- `ocd-division/country:us/state:nj/place:butler`
-- `ocd-division/country:us/state:nj/place:closter`
-- `ocd-division/country:us/state:nj/place:hopatcong`
-- `ocd-division/country:us/state:nj/place:north_caldwell`
-
 ## 2023-10-02
 
 - `ocd-division/country:us/state:md/place:bladensburg`
@@ -83,7 +71,18 @@ within may be out of date.
 
 ## 2023-11-07
 
+- `ocd-division/country:us/state:ca/place:chula_vista`
+- `ocd-division/country:us/state:ca/place:orange_cove`
 - `ocd-division/country:us/state:co`
+- `ocd-division/country:us/state:fl/place:hialeah`
+- `ocd-division/country:us/state:fl/place:high_springs`
+- `ocd-division/country:us/state:fl/place:homestead`
+- `ocd-division/country:us/state:fl/place:lakeland`
+- `ocd-division/country:us/state:fl/place:miami_beach`
+- `ocd-division/country:us/state:fl/place:orlando`
+- `ocd-division/country:us/state:fl/place:tarpon_springs`
+- `ocd-division/country:us/state:fl/place:tavares`
+- `ocd-division/country:us/state:fl/place:venice`
 - `ocd-division/country:us/state:ga/county:bacon`
 - `ocd-division/country:us/state:ga/county:baker`
 - `ocd-division/country:us/state:ga/county:baldwin`
@@ -136,6 +135,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ga/place:lyons`
 - `ocd-division/country:us/state:ga/place:nashville`
 - `ocd-division/country:us/state:ga/place:peachtree_city`
+- `ocd-division/country:us/state:ga/place:port_wentworth`
 - `ocd-division/country:us/state:ga/place:ringgold`
 - `ocd-division/country:us/state:ga/place:stone_mountain`
 - `ocd-division/country:us/state:ga/place:summerville`
@@ -145,6 +145,53 @@ within may be out of date.
 - `ocd-division/country:us/state:ga/place:waynesboro`
 - `ocd-division/country:us/state:ga/place:woodstock`
 - `ocd-division/country:us/state:ia`
+- `ocd-division/country:us/state:in/county:marion`
+- `ocd-division/country:us/state:in/place:alexandria`
+- `ocd-division/country:us/state:in/place:anderson`
+- `ocd-division/country:us/state:in/place:auburn`
+- `ocd-division/country:us/state:in/place:aurora`
+- `ocd-division/country:us/state:in/place:avon`
+- `ocd-division/country:us/state:in/place:boonville`
+- `ocd-division/country:us/state:in/place:carmel`
+- `ocd-division/country:us/state:in/place:cedar_lake`
+- `ocd-division/country:us/state:in/place:columbia_city`
+- `ocd-division/country:us/state:in/place:connersville`
+- `ocd-division/country:us/state:in/place:crown_point`
+- `ocd-division/country:us/state:in/place:dyer`
+- `ocd-division/country:us/state:in/place:east_chicago`
+- `ocd-division/country:us/state:in/place:edinburgh`
+- `ocd-division/country:us/state:in/place:elwood`
+- `ocd-division/country:us/state:in/place:evansville`
+- `ocd-division/country:us/state:in/place:fishers`
+- `ocd-division/country:us/state:in/place:fort_wayne`
+- `ocd-division/country:us/state:in/place:garrett`
+- `ocd-division/country:us/state:in/place:gary`
+- `ocd-division/country:us/state:in/place:gas_city`
+- `ocd-division/country:us/state:in/place:goshen`
+- `ocd-division/country:us/state:in/place:greencastle`
+- `ocd-division/country:us/state:in/place:greendale`
+- `ocd-division/country:us/state:in/place:greenfield`
+- `ocd-division/country:us/state:in/place:highland`
+- `ocd-division/country:us/state:in/place:hobart`
+- `ocd-division/country:us/state:in/place:huntingburg`
+- `ocd-division/country:us/state:in/place:jasper`
+- `ocd-division/country:us/state:in/place:lake_station`
+- `ocd-division/country:us/state:in/place:lawrenceburg`
+- `ocd-division/country:us/state:in/place:linton`
+- `ocd-division/country:us/state:in/place:lowell`
+- `ocd-division/country:us/state:in/place:madison`
+- `ocd-division/country:us/state:in/place:marion`
+- `ocd-division/country:us/state:in/place:mccordsville`
+- `ocd-division/country:us/state:in/place:mitchell`
+- `ocd-division/country:us/state:in/place:new_castle`
+- `ocd-division/country:us/state:in/place:north_vernon`
+- `ocd-division/country:us/state:in/place:pendleton`
+- `ocd-division/country:us/state:in/place:rensselaer`
+- `ocd-division/country:us/state:in/place:shelbyville`
+- `ocd-division/country:us/state:in/place:vincennes`
+- `ocd-division/country:us/state:in/place:washington`
+- `ocd-division/country:us/state:in/place:whiteland`
+- `ocd-division/country:us/state:in/place:zionsville`
 - `ocd-division/country:us/state:ks/county:anderson`
 - `ocd-division/country:us/state:ks/county:atchison`
 - `ocd-division/country:us/state:ks/county:brown`
@@ -178,10 +225,50 @@ within may be out of date.
 - `ocd-division/country:us/state:ny`
 - `ocd-division/country:us/state:oh`
 - `ocd-division/country:us/state:pa`
+- `ocd-division/country:us/state:ri/place:east_greenwich`
+- `ocd-division/country:us/state:ri/place:north_kingstown`
+- `ocd-division/country:us/state:sc/county:beaufort`
+- `ocd-division/country:us/state:sc/county:spartanburg`
+- `ocd-division/country:us/state:sc/place:aiken`
+- `ocd-division/country:us/state:sc/place:belton`
+- `ocd-division/country:us/state:sc/place:bennettsville`
+- `ocd-division/country:us/state:sc/place:blythewood`
+- `ocd-division/country:us/state:sc/place:cayce`
+- `ocd-division/country:us/state:sc/place:central`
+- `ocd-division/country:us/state:sc/place:charleston`
+- `ocd-division/country:us/state:sc/place:cheraw`
+- `ocd-division/country:us/state:sc/place:clover`
+- `ocd-division/country:us/state:sc/place:columbia`
+- `ocd-division/country:us/state:sc/place:conway`
+- `ocd-division/country:us/state:sc/place:darlington`
+- `ocd-division/country:us/state:sc/place:easley`
+- `ocd-division/country:us/state:sc/place:fort_mill`
+- `ocd-division/country:us/state:sc/place:fountain_inn`
+- `ocd-division/country:us/state:sc/place:georgetown`
+- `ocd-division/country:us/state:sc/place:greenville`
+- `ocd-division/country:us/state:sc/place:greer`
+- `ocd-division/country:us/state:sc/place:honea_path`
+- `ocd-division/country:us/state:sc/place:irmo`
+- `ocd-division/country:us/state:sc/place:isle_of_palms`
+- `ocd-division/country:us/state:sc/place:lexington`
+- `ocd-division/country:us/state:sc/place:mauldin`
+- `ocd-division/country:us/state:sc/place:moncks_corner`
+- `ocd-division/country:us/state:sc/place:myrtle_beach`
+- `ocd-division/country:us/state:sc/place:newberry`
+- `ocd-division/country:us/state:sc/place:simpsonville`
+- `ocd-division/country:us/state:sc/place:springdale`
+- `ocd-division/country:us/state:sc/place:summerville`
+- `ocd-division/country:us/state:sc/place:surfside_beach`
+- `ocd-division/country:us/state:sc/place:tega_cay`
+- `ocd-division/country:us/state:sc/place:walhalla`
+- `ocd-division/country:us/state:sc/place:walterboro`
+- `ocd-division/country:us/state:sc/place:west_columbia`
+- `ocd-division/country:us/state:sc/place:york`
 - `ocd-division/country:us/state:tn/place:knoxville`
 - `ocd-division/country:us/state:tn/place:milan`
 - `ocd-division/country:us/state:tx`
 - `ocd-division/country:us/state:va`
+- `ocd-division/country:us/state:wa`
 
 ## 2023-11-18
 

@@ -8,34 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-10-10
-
-- `ocd-division/country:us/state:ia/place:burlington`
-- `ocd-division/country:us/state:ia/place:carter_lake`
-- `ocd-division/country:us/state:ia/place:davenport`
-- `ocd-division/country:us/state:ia/place:ottumwa`
-- `ocd-division/country:us/state:ia/place:sioux_city`
-- `ocd-division/country:us/state:ma/place:gardner`
-- `ocd-division/country:us/state:ma/place:marlborough`
-- `ocd-division/country:us/state:ma/sldu:worcester_and_hampshire`
-- `ocd-division/country:us/state:nc/place:burlington`
-- `ocd-division/country:us/state:nc/place:cary`
-- `ocd-division/country:us/state:nc/place:dunn`
-- `ocd-division/country:us/state:nc/place:durham`
-- `ocd-division/country:us/state:nc/place:elizabeth_city`
-- `ocd-division/country:us/state:nc/place:fayetteville`
-- `ocd-division/country:us/state:nc/place:goldsboro`
-- `ocd-division/country:us/state:nc/place:henderson`
-- `ocd-division/country:us/state:nc/place:high_point`
-- `ocd-division/country:us/state:nc/place:mooresville`
-- `ocd-division/country:us/state:nc/place:rocky_mount`
-- `ocd-division/country:us/state:ok/county:latimer`
-- `ocd-division/country:us/state:ok/place:bartlesville`
-- `ocd-division/country:us/state:ok/place:nichols_hills`
-- `ocd-division/country:us/state:ok/place:norman`
-- `ocd-division/country:us/state:ok/place:tishomingo`
-- `ocd-division/country:us/state:ok/place:wewoka`
-
 ## 2023-10-14
 
 - `ocd-division/country:us/state:la`
@@ -293,7 +265,6 @@ within may be out of date.
 - `ocd-division/country:us/state:ga/place:leesburg`
 - `ocd-division/country:us/state:ga/place:lilburn`
 - `ocd-division/country:us/state:ga/place:lithonia`
-- `ocd-division/country:us/state:ga/place:locust_grove`
 - `ocd-division/country:us/state:ga/place:loganville`
 - `ocd-division/country:us/state:ga/place:lyons`
 - `ocd-division/country:us/state:ga/place:mcdonough`
@@ -341,6 +312,7 @@ within may be out of date.
 - `ocd-division/country:us/state:id/place:emmett`
 - `ocd-division/country:us/state:id/place:hailey`
 - `ocd-division/country:us/state:id/place:idaho_falls`
+- `ocd-division/country:us/state:id/place:ketchum`
 - `ocd-division/country:us/state:id/place:lewiston`
 - `ocd-division/country:us/state:id/place:middleton`
 - `ocd-division/country:us/state:id/place:moscow`
@@ -514,6 +486,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ks/county:woodson`
 - `ocd-division/country:us/state:ks/county:wyandotte`
 - `ocd-division/country:us/state:ky`
+- `ocd-division/country:us/state:ma/place:amesbury_town`
 - `ocd-division/country:us/state:ma/place:amherst`
 - `ocd-division/country:us/state:ma/place:attleboro`
 - `ocd-division/country:us/state:ma/place:barnstable_town`
@@ -539,8 +512,10 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:leominster`
 - `ocd-division/country:us/state:ma/place:lowell`
 - `ocd-division/country:us/state:ma/place:malden`
+- `ocd-division/country:us/state:ma/place:marlborough`
 - `ocd-division/country:us/state:ma/place:medford`
 - `ocd-division/country:us/state:ma/place:melrose`
+- `ocd-division/country:us/state:ma/place:methuen`
 - `ocd-division/country:us/state:ma/place:new_bedford`
 - `ocd-division/country:us/state:ma/place:newburyport`
 - `ocd-division/country:us/state:ma/place:newton`
@@ -699,6 +674,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mn/place:st_anthony`
 - `ocd-division/country:us/state:mn/place:st_louis_park`
 - `ocd-division/country:us/state:mn/place:st_paul`
+- `ocd-division/country:us/state:mn/place:st_paul_park`
 - `ocd-division/country:us/state:mn/place:st_peter`
 - `ocd-division/country:us/state:mo/county:barton`
 - `ocd-division/country:us/state:mo/county:clay`
@@ -971,6 +947,7 @@ within may be out of date.
 - `ocd-division/country:us/state:tx`
 - `ocd-division/country:us/state:va`
 - `ocd-division/country:us/state:wa`
+- `ocd-division/country:us/state:wy/county:platte`
 
 ## 2023-11-18
 

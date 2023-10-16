@@ -8,10 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-10-14
-
-- `ocd-division/country:us/state:la`
-
 ## 2023-10-24
 
 - `ocd-division/country:us/state:sc/sldu:19`
@@ -66,6 +62,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ct/place:east_granby`
 - `ocd-division/country:us/state:ct/place:east_haddam`
 - `ocd-division/country:us/state:ct/place:east_hampton`
+- `ocd-division/country:us/state:ct/place:east_hartford`
 - `ocd-division/country:us/state:ct/place:east_haven`
 - `ocd-division/country:us/state:ct/place:easton`
 - `ocd-division/country:us/state:ct/place:enfield`
@@ -73,6 +70,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ct/place:fairfield`
 - `ocd-division/country:us/state:ct/place:farmington`
 - `ocd-division/country:us/state:ct/place:glastonbury`
+- `ocd-division/country:us/state:ct/place:greenwich`
 - `ocd-division/country:us/state:ct/place:griswold`
 - `ocd-division/country:us/state:ct/place:guilford`
 - `ocd-division/country:us/state:ct/place:hamden`
@@ -140,9 +138,11 @@ within may be out of date.
 - `ocd-division/country:us/state:ct/place:weston`
 - `ocd-division/country:us/state:ct/place:westport`
 - `ocd-division/country:us/state:ct/place:wethersfield`
+- `ocd-division/country:us/state:ct/place:willington`
 - `ocd-division/country:us/state:ct/place:wilton`
 - `ocd-division/country:us/state:ct/place:windham`
 - `ocd-division/country:us/state:ct/place:windsor`
+- `ocd-division/country:us/state:ct/place:windsor_locks`
 - `ocd-division/country:us/state:ct/place:wolcott`
 - `ocd-division/country:us/state:ct/place:woodbridge`
 - `ocd-division/country:us/state:ct/place:woodbury`
@@ -511,6 +511,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:lawrence`
 - `ocd-division/country:us/state:ma/place:leominster`
 - `ocd-division/country:us/state:ma/place:lowell`
+- `ocd-division/country:us/state:ma/place:lynn`
 - `ocd-division/country:us/state:ma/place:malden`
 - `ocd-division/country:us/state:ma/place:marlborough`
 - `ocd-division/country:us/state:ma/place:medford`
@@ -554,6 +555,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mi/place:adrian`
 - `ocd-division/country:us/state:mi/place:allen_park`
 - `ocd-division/country:us/state:mi/place:auburn_hills`
+- `ocd-division/country:us/state:mi/place:belleville`
 - `ocd-division/country:us/state:mi/place:benton_harbor`
 - `ocd-division/country:us/state:mi/place:berkley`
 - `ocd-division/country:us/state:mi/place:big_rapids`
@@ -569,6 +571,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mi/place:chelsea`
 - `ocd-division/country:us/state:mi/place:clawson`
 - `ocd-division/country:us/state:mi/place:clio`
+- `ocd-division/country:us/state:mi/place:coldwater`
 - `ocd-division/country:us/state:mi/place:coopersville`
 - `ocd-division/country:us/state:mi/place:dearborn_heights`
 - `ocd-division/country:us/state:mi/place:dowagiac`
@@ -578,6 +581,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mi/place:east_lansing`
 - `ocd-division/country:us/state:mi/place:eastpointe`
 - `ocd-division/country:us/state:mi/place:escanaba`
+- `ocd-division/country:us/state:mi/place:essexville`
 - `ocd-division/country:us/state:mi/place:farmington`
 - `ocd-division/country:us/state:mi/place:farmington_hills`
 - `ocd-division/country:us/state:mi/place:fenton`
@@ -589,6 +593,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mi/place:grandville`
 - `ocd-division/country:us/state:mi/place:greenville`
 - `ocd-division/country:us/state:mi/place:grosse_pointe`
+- `ocd-division/country:us/state:mi/place:grosse_pointe_farms`
 - `ocd-division/country:us/state:mi/place:grosse_pointe_park`
 - `ocd-division/country:us/state:mi/place:hamtramck`
 - `ocd-division/country:us/state:mi/place:harper_woods`
@@ -596,6 +601,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mi/place:hazel_park`
 - `ocd-division/country:us/state:mi/place:holland`
 - `ocd-division/country:us/state:mi/place:howell`
+- `ocd-division/country:us/state:mi/place:hudson`
 - `ocd-division/country:us/state:mi/place:hudsonville`
 - `ocd-division/country:us/state:mi/place:inkster`
 - `ocd-division/country:us/state:mi/place:ionia`
@@ -647,6 +653,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mi/place:three_rivers`
 - `ocd-division/country:us/state:mi/place:traverse_city`
 - `ocd-division/country:us/state:mi/place:trenton`
+- `ocd-division/country:us/state:mi/place:walled_lake`
 - `ocd-division/country:us/state:mi/place:warren`
 - `ocd-division/country:us/state:mi/place:wayland`
 - `ocd-division/country:us/state:mi/place:westland`
@@ -869,6 +876,10 @@ within may be out of date.
 - `ocd-division/country:us/state:nh/place:rochester`
 - `ocd-division/country:us/state:nh/place:somersworth`
 - `ocd-division/country:us/state:nj`
+- `ocd-division/country:us/state:nm/place:albuquerque/council_district:2`
+- `ocd-division/country:us/state:nm/place:albuquerque/council_district:4`
+- `ocd-division/country:us/state:nm/place:albuquerque/council_district:6`
+- `ocd-division/country:us/state:nm/place:albuquerque/council_district:8`
 - `ocd-division/country:us/state:nm/place:anthony`
 - `ocd-division/country:us/state:nm/place:aztec`
 - `ocd-division/country:us/state:nm/place:belen`

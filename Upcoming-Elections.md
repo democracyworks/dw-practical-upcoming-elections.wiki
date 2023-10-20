@@ -35,6 +35,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ca/place:orange_cove`
 - `ocd-division/country:us/state:co`
 - `ocd-division/country:us/state:ct/place:ansonia`
+- `ocd-division/country:us/state:ct/place:ashford`
 - `ocd-division/country:us/state:ct/place:avon`
 - `ocd-division/country:us/state:ct/place:beacon_falls`
 - `ocd-division/country:us/state:ct/place:berlin`
@@ -46,7 +47,9 @@ within may be out of date.
 - `ocd-division/country:us/state:ct/place:bridgeport`
 - `ocd-division/country:us/state:ct/place:bristol`
 - `ocd-division/country:us/state:ct/place:brookfield`
+- `ocd-division/country:us/state:ct/place:brooklyn`
 - `ocd-division/country:us/state:ct/place:burlington`
+- `ocd-division/country:us/state:ct/place:canterbury`
 - `ocd-division/country:us/state:ct/place:canton`
 - `ocd-division/country:us/state:ct/place:cheshire`
 - `ocd-division/country:us/state:ct/place:clinton`
@@ -64,19 +67,26 @@ within may be out of date.
 - `ocd-division/country:us/state:ct/place:east_hampton`
 - `ocd-division/country:us/state:ct/place:east_hartford`
 - `ocd-division/country:us/state:ct/place:east_haven`
+- `ocd-division/country:us/state:ct/place:east_lyme`
+- `ocd-division/country:us/state:ct/place:east_windsor`
 - `ocd-division/country:us/state:ct/place:easton`
+- `ocd-division/country:us/state:ct/place:ellington`
 - `ocd-division/country:us/state:ct/place:enfield`
 - `ocd-division/country:us/state:ct/place:essex`
 - `ocd-division/country:us/state:ct/place:fairfield`
 - `ocd-division/country:us/state:ct/place:farmington`
 - `ocd-division/country:us/state:ct/place:glastonbury`
+- `ocd-division/country:us/state:ct/place:granby`
 - `ocd-division/country:us/state:ct/place:greenwich`
 - `ocd-division/country:us/state:ct/place:griswold`
 - `ocd-division/country:us/state:ct/place:guilford`
+- `ocd-division/country:us/state:ct/place:haddam`
 - `ocd-division/country:us/state:ct/place:hamden`
 - `ocd-division/country:us/state:ct/place:hartford`
+- `ocd-division/country:us/state:ct/place:harwinton`
 - `ocd-division/country:us/state:ct/place:hebron`
 - `ocd-division/country:us/state:ct/place:killingly`
+- `ocd-division/country:us/state:ct/place:killingworth`
 - `ocd-division/country:us/state:ct/place:lebanon`
 - `ocd-division/country:us/state:ct/place:ledyard`
 - `ocd-division/country:us/state:ct/place:lisbon`
@@ -89,11 +99,13 @@ within may be out of date.
 - `ocd-division/country:us/state:ct/place:middlebury`
 - `ocd-division/country:us/state:ct/place:middletown`
 - `ocd-division/country:us/state:ct/place:milford`
+- `ocd-division/country:us/state:ct/place:monroe`
 - `ocd-division/country:us/state:ct/place:montville`
 - `ocd-division/country:us/state:ct/place:naugatuck`
 - `ocd-division/country:us/state:ct/place:new_britain`
 - `ocd-division/country:us/state:ct/place:new_canaan`
 - `ocd-division/country:us/state:ct/place:new_fairfield`
+- `ocd-division/country:us/state:ct/place:new_hartford`
 - `ocd-division/country:us/state:ct/place:new_haven`
 - `ocd-division/country:us/state:ct/place:new_london`
 - `ocd-division/country:us/state:ct/place:new_milford`
@@ -104,26 +116,34 @@ within may be out of date.
 - `ocd-division/country:us/state:ct/place:north_stonington`
 - `ocd-division/country:us/state:ct/place:norwalk`
 - `ocd-division/country:us/state:ct/place:norwich`
+- `ocd-division/country:us/state:ct/place:old_lyme`
 - `ocd-division/country:us/state:ct/place:old_saybrook`
 - `ocd-division/country:us/state:ct/place:orange`
 - `ocd-division/country:us/state:ct/place:oxford`
 - `ocd-division/country:us/state:ct/place:plainfield`
 - `ocd-division/country:us/state:ct/place:plainville`
+- `ocd-division/country:us/state:ct/place:plymouth`
+- `ocd-division/country:us/state:ct/place:portland`
 - `ocd-division/country:us/state:ct/place:preston`
 - `ocd-division/country:us/state:ct/place:prospect`
 - `ocd-division/country:us/state:ct/place:putnam`
 - `ocd-division/country:us/state:ct/place:redding`
 - `ocd-division/country:us/state:ct/place:ridgefield`
 - `ocd-division/country:us/state:ct/place:rocky_hill`
+- `ocd-division/country:us/state:ct/place:salisbury`
 - `ocd-division/country:us/state:ct/place:seymour`
 - `ocd-division/country:us/state:ct/place:shelton`
 - `ocd-division/country:us/state:ct/place:simsbury`
+- `ocd-division/country:us/state:ct/place:somers`
 - `ocd-division/country:us/state:ct/place:south_windsor`
 - `ocd-division/country:us/state:ct/place:southbury`
 - `ocd-division/country:us/state:ct/place:southington`
+- `ocd-division/country:us/state:ct/place:stafford`
 - `ocd-division/country:us/state:ct/place:stamford`
 - `ocd-division/country:us/state:ct/place:stonington_town`
 - `ocd-division/country:us/state:ct/place:stratford`
+- `ocd-division/country:us/state:ct/place:suffield`
+- `ocd-division/country:us/state:ct/place:thomaston`
 - `ocd-division/country:us/state:ct/place:thompson`
 - `ocd-division/country:us/state:ct/place:tolland`
 - `ocd-division/country:us/state:ct/place:torrington`
@@ -135,11 +155,13 @@ within may be out of date.
 - `ocd-division/country:us/state:ct/place:watertown`
 - `ocd-division/country:us/state:ct/place:west_hartford`
 - `ocd-division/country:us/state:ct/place:west_haven`
+- `ocd-division/country:us/state:ct/place:westbrook`
 - `ocd-division/country:us/state:ct/place:weston`
 - `ocd-division/country:us/state:ct/place:westport`
 - `ocd-division/country:us/state:ct/place:wethersfield`
 - `ocd-division/country:us/state:ct/place:willington`
 - `ocd-division/country:us/state:ct/place:wilton`
+- `ocd-division/country:us/state:ct/place:winchester`
 - `ocd-division/country:us/state:ct/place:windham`
 - `ocd-division/country:us/state:ct/place:windsor`
 - `ocd-division/country:us/state:ct/place:windsor_locks`
@@ -704,10 +726,13 @@ within may be out of date.
 - `ocd-division/country:us/state:mt/place:bozeman`
 - `ocd-division/country:us/state:mt/place:columbia_falls`
 - `ocd-division/country:us/state:mt/place:dillon`
+- `ocd-division/country:us/state:mt/place:eureka`
 - `ocd-division/country:us/state:mt/place:great_falls`
 - `ocd-division/country:us/state:mt/place:kalispell`
+- `ocd-division/country:us/state:mt/place:libby`
 - `ocd-division/country:us/state:mt/place:missoula`
 - `ocd-division/country:us/state:mt/place:red_lodge`
+- `ocd-division/country:us/state:mt/place:troy`
 - `ocd-division/country:us/state:mt/place:whitefish`
 - `ocd-division/country:us/state:nc/county:mecklenburg`
 - `ocd-division/country:us/state:nc/place:aberdeen`
@@ -960,6 +985,19 @@ within may be out of date.
 - `ocd-division/country:us/state:wa`
 - `ocd-division/country:us/state:wy/county:platte`
 
+## 2023-11-14
+
+- `ocd-division/country:us/state:ar/county:lafayette`
+- `ocd-division/country:us/state:ar/place:crossett`
+- `ocd-division/country:us/state:ar/place:gravette`
+
 ## 2023-11-18
 
 - `ocd-division/country:us/state:la`
+
+## 2023-11-21
+
+- `ocd-division/country:us/state:ut/place:midway`
+- `ocd-division/country:us/state:ut/place:price`
+- `ocd-division/country:us/state:ut/place:roosevelt`
+- `ocd-division/country:us/state:ut/place:tremonton`

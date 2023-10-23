@@ -990,6 +990,13 @@ within may be out of date.
 - `ocd-division/country:us/state:ar/county:lafayette`
 - `ocd-division/country:us/state:ar/place:crossett`
 - `ocd-division/country:us/state:ar/place:gravette`
+- `ocd-division/country:us/state:ok/county:garfield`
+- `ocd-division/country:us/state:ok/place:atoka`
+- `ocd-division/country:us/state:ok/place:mcloud`
+- `ocd-division/country:us/state:ok/place:moore`
+- `ocd-division/country:us/state:ok/place:skiatook`
+- `ocd-division/country:us/state:ok/place:sulphur`
+- `ocd-division/country:us/state:ok/place:wewoka`
 
 ## 2023-11-18
 

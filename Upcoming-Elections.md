@@ -10,6 +10,8 @@ within may be out of date.
 
 ## 2023-10-24
 
+- `ocd-division/country:us/state:al/sldl:16`
+- `ocd-division/country:us/state:al/sldl:55`
 - `ocd-division/country:us/state:sc/sldu:19`
 - `ocd-division/country:us/state:tn/place:franklin`
 

@@ -8,13 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-10-24
-
-- `ocd-division/country:us/state:al/sldl:16`
-- `ocd-division/country:us/state:al/sldl:55`
-- `ocd-division/country:us/state:sc/sldu:19`
-- `ocd-division/country:us/state:tn/place:franklin`
-
 ## 2023-11-05
 
 - `ocd-division/country:us/state:md/place:college_park`
@@ -1006,6 +999,7 @@ within may be out of date.
 
 ## 2023-11-21
 
+- `ocd-division/country:us/state:ut/cd:2`
 - `ocd-division/country:us/state:ut/place:midway`
 - `ocd-division/country:us/state:ut/place:price`
 - `ocd-division/country:us/state:ut/place:roosevelt`

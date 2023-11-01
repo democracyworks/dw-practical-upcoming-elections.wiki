@@ -278,7 +278,6 @@ within may be out of date.
 - `ocd-division/country:us/state:ga/place:jesup`
 - `ocd-division/country:us/state:ga/place:johns_creek`
 - `ocd-division/country:us/state:ga/place:kennesaw`
-- `ocd-division/country:us/state:ga/place:lawrenceville`
 - `ocd-division/country:us/state:ga/place:leesburg`
 - `ocd-division/country:us/state:ga/place:lilburn`
 - `ocd-division/country:us/state:ga/place:lithonia`
@@ -503,6 +502,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ks/county:woodson`
 - `ocd-division/country:us/state:ks/county:wyandotte`
 - `ocd-division/country:us/state:ky`
+- `ocd-division/country:us/state:ma/place:agawam_town`
 - `ocd-division/country:us/state:ma/place:amesbury_town`
 - `ocd-division/country:us/state:ma/place:amherst`
 - `ocd-division/country:us/state:ma/place:attleboro`
@@ -545,6 +545,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:randolph`
 - `ocd-division/country:us/state:ma/place:revere`
 - `ocd-division/country:us/state:ma/place:salem`
+- `ocd-division/country:us/state:ma/place:saugus`
 - `ocd-division/country:us/state:ma/place:somerville`
 - `ocd-division/country:us/state:ma/place:springfield`
 - `ocd-division/country:us/state:ma/place:taunton`
@@ -552,9 +553,16 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:west_springfield_town`
 - `ocd-division/country:us/state:ma/place:westfield`
 - `ocd-division/country:us/state:ma/place:weymouth_town`
+- `ocd-division/country:us/state:ma/place:winthrop_town`
 - `ocd-division/country:us/state:ma/place:woburn`
 - `ocd-division/country:us/state:ma/place:worcester`
+- `ocd-division/country:us/state:md/place:bel_air`
+- `ocd-division/country:us/state:md/place:denton`
 - `ocd-division/country:us/state:md/place:gaithersburg`
+- `ocd-division/country:us/state:md/place:greenbelt`
+- `ocd-division/country:us/state:md/place:laurel`
+- `ocd-division/country:us/state:md/place:rockville`
+- `ocd-division/country:us/state:md/place:salisbury`
 - `ocd-division/country:us/state:me`
 - `ocd-division/country:us/state:mi/county:allegan/place:otsego`
 - `ocd-division/country:us/state:mi/county:benzie`
@@ -763,6 +771,7 @@ within may be out of date.
 - `ocd-division/country:us/state:nc/place:dallas`
 - `ocd-division/country:us/state:nc/place:davidson`
 - `ocd-division/country:us/state:nc/place:drexel`
+- `ocd-division/country:us/state:nc/place:dunn`
 - `ocd-division/country:us/state:nc/place:durham`
 - `ocd-division/country:us/state:nc/place:eastover`
 - `ocd-division/country:us/state:nc/place:edenton`
@@ -787,6 +796,7 @@ within may be out of date.
 - `ocd-division/country:us/state:nc/place:hamlet`
 - `ocd-division/country:us/state:nc/place:harrisburg`
 - `ocd-division/country:us/state:nc/place:haw_river`
+- `ocd-division/country:us/state:nc/place:henderson`
 - `ocd-division/country:us/state:nc/place:high_point`
 - `ocd-division/country:us/state:nc/place:high_shoals`
 - `ocd-division/country:us/state:nc/place:hillsborough`
@@ -847,6 +857,7 @@ within may be out of date.
 - `ocd-division/country:us/state:nc/place:red_springs`
 - `ocd-division/country:us/state:nc/place:reidsville`
 - `ocd-division/country:us/state:nc/place:rockingham`
+- `ocd-division/country:us/state:nc/place:rocky_mount`
 - `ocd-division/country:us/state:nc/place:rolesville`
 - `ocd-division/country:us/state:nc/place:rural_hall`
 - `ocd-division/country:us/state:nc/place:salisbury`
@@ -1020,12 +1031,15 @@ within may be out of date.
 - `ocd-division/country:us/state:ut/place:nephi`
 - `ocd-division/country:us/state:ut/place:nibley`
 - `ocd-division/country:us/state:ut/place:north_logan`
+- `ocd-division/country:us/state:ut/place:orem`
 - `ocd-division/country:us/state:ut/place:pleasant_grove`
 - `ocd-division/country:us/state:ut/place:price`
 - `ocd-division/country:us/state:ut/place:providence`
+- `ocd-division/country:us/state:ut/place:provo`
 - `ocd-division/country:us/state:ut/place:roosevelt`
 - `ocd-division/country:us/state:ut/place:sandy`
 - `ocd-division/country:us/state:ut/place:smithfield`
+- `ocd-division/country:us/state:ut/place:spanish_fork`
 - `ocd-division/country:us/state:ut/place:springville`
 - `ocd-division/country:us/state:ut/place:syracuse`
 - `ocd-division/country:us/state:ut/place:tremonton`

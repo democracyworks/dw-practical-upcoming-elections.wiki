@@ -13,6 +13,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ar/county:lafayette`
 - `ocd-division/country:us/state:ar/place:crossett`
 - `ocd-division/country:us/state:ar/place:gravette`
+- `ocd-division/country:us/state:ms/place:eupora`
 - `ocd-division/country:us/state:ok/county:garfield`
 - `ocd-division/country:us/state:ok/place:atoka`
 - `ocd-division/country:us/state:ok/place:mcloud`
@@ -48,6 +49,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ut/place:nibley`
 - `ocd-division/country:us/state:ut/place:north_logan`
 - `ocd-division/country:us/state:ut/place:orem`
+- `ocd-division/country:us/state:ut/place:park_city`
 - `ocd-division/country:us/state:ut/place:pleasant_grove`
 - `ocd-division/country:us/state:ut/place:price`
 - `ocd-division/country:us/state:ut/place:providence`

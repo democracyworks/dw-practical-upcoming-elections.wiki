@@ -8,19 +8,9 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-11-14
+## 2023-11-16
 
-- `ocd-division/country:us/state:ar/county:lafayette`
-- `ocd-division/country:us/state:ar/place:crossett`
-- `ocd-division/country:us/state:ar/place:gravette`
-- `ocd-division/country:us/state:ms/place:eupora`
-- `ocd-division/country:us/state:ok/county:garfield`
-- `ocd-division/country:us/state:ok/place:atoka`
-- `ocd-division/country:us/state:ok/place:mcloud`
-- `ocd-division/country:us/state:ok/place:moore`
-- `ocd-division/country:us/state:ok/place:skiatook`
-- `ocd-division/country:us/state:ok/place:sulphur`
-- `ocd-division/country:us/state:ok/place:wewoka`
+- `ocd-division/country:us/state:mn/sldl:52b`
 
 ## 2023-11-18
 
@@ -69,3 +59,12 @@ within may be out of date.
 ## 2023-12-09
 
 - `ocd-division/country:us/state:tx/place:pearland`
+
+## 2023-12-12
+
+- `ocd-division/country:us/state:nj/county:morris/place:montville`
+- `ocd-division/country:us/state:nj/county:morris/place:mount_olive`
+- `ocd-division/country:us/state:nj/place:madison`
+- `ocd-division/country:us/state:nj/place:oradell`
+- `ocd-division/country:us/state:nj/place:pompton_lakes`
+- `ocd-division/country:us/state:nj/place:river_edge`

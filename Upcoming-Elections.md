@@ -8,16 +8,11 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-11-16
-
-- `ocd-division/country:us/state:mn/sldl:52b`
-
-## 2023-11-18
-
-- `ocd-division/country:us/state:la`
-
 ## 2023-11-21
 
+- `ocd-division/country:us/state:fl/place:miami/council_district:1`
+- `ocd-division/country:us/state:fl/place:miami/council_district:2`
+- `ocd-division/country:us/state:fl/place:miami_beach`
 - `ocd-division/country:us/state:ut/cd:2`
 - `ocd-division/country:us/state:ut/place:american_fork`
 - `ocd-division/country:us/state:ut/place:bluffdale`
@@ -58,6 +53,7 @@ within may be out of date.
 
 ## 2023-12-09
 
+- `ocd-division/country:us/state:tx/place:el_paso/council_district:2`
 - `ocd-division/country:us/state:tx/place:pearland`
 
 ## 2023-12-12
@@ -68,3 +64,6 @@ within may be out of date.
 - `ocd-division/country:us/state:nj/place:oradell`
 - `ocd-division/country:us/state:nj/place:pompton_lakes`
 - `ocd-division/country:us/state:nj/place:river_edge`
+- `ocd-division/country:us/state:ok/place:oklahoma_city`
+- `ocd-division/country:us/state:ok/sldl:39`
+- `ocd-division/country:us/state:ok/sldu:32`

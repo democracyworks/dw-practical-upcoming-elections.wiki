@@ -13,6 +13,11 @@ within may be out of date.
 - `ocd-division/country:us/state:fl/place:miami/council_district:1`
 - `ocd-division/country:us/state:fl/place:miami/council_district:2`
 - `ocd-division/country:us/state:fl/place:miami_beach`
+- `ocd-division/country:us/state:sc/place:central`
+- `ocd-division/country:us/state:sc/place:charleston`
+- `ocd-division/country:us/state:sc/place:easley`
+- `ocd-division/country:us/state:sc/place:myrtle_beach`
+- `ocd-division/country:us/state:sc/place:simpsonville`
 - `ocd-division/country:us/state:ut/cd:2`
 - `ocd-division/country:us/state:ut/place:american_fork`
 - `ocd-division/country:us/state:ut/place:bluffdale`

@@ -34,6 +34,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ia/place:waterloo`
 - `ocd-division/country:us/state:id/place:eagle`
 - `ocd-division/country:us/state:id/place:mountain_home`
+- `ocd-division/country:us/state:mn/sldl:52b`
 
 ## 2023-12-09
 

@@ -8,20 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2023-12-09
-
-- `ocd-division/country:us/state:tx/place:bellaire`
-- `ocd-division/country:us/state:tx/place:donna`
-- `ocd-division/country:us/state:tx/place:el_paso/council_district:2`
-- `ocd-division/country:us/state:tx/place:fair_oaks_ranch`
-- `ocd-division/country:us/state:tx/place:granbury`
-- `ocd-division/country:us/state:tx/place:houston`
-- `ocd-division/country:us/state:tx/place:mission`
-- `ocd-division/country:us/state:tx/place:pearland`
-- `ocd-division/country:us/state:tx/place:robstown`
-- `ocd-division/country:us/state:tx/place:rowlett`
-- `ocd-division/country:us/state:tx/place:schertz`
-
 ## 2023-12-12
 
 - `ocd-division/country:us/state:me/place:lewiston`
@@ -35,3 +21,12 @@ within may be out of date.
 - `ocd-division/country:us/state:ok/place:oklahoma_city`
 - `ocd-division/country:us/state:ok/sldl:39`
 - `ocd-division/country:us/state:ok/sldu:32`
+
+## 2024-01-09
+
+- `ocd-division/country:us/state:al/sldl:16`
+- `ocd-division/country:us/state:al/sldu:9`
+
+## 2024-01-13
+
+- `ocd-division/country:us/state:tx/place:league_city`

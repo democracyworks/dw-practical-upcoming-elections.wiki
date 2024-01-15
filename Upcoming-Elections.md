@@ -8,10 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-01-13
-
-- `ocd-division/country:us/state:tx/place:league_city`
-
 ## 2024-01-23
 
 - `ocd-division/country:us/state:co/place:pueblo`

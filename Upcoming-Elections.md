@@ -14,6 +14,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ct/place:bridgeport`
 - `ocd-division/country:us/state:ct/sldl:115`
 - `ocd-division/country:us/state:nh`
+- `ocd-division/country:us/state:nj/county:union/place:cranford`
 
 ## 2024-01-30
 
@@ -33,6 +34,79 @@ within may be out of date.
 ## 2024-02-06
 
 - `ocd-division/country:us/state:nv`
+
+## 2024-02-13
+
+- `ocd-division/country:us/state:ny/cd:3`
+- `ocd-division/country:us/state:ok/county:kiowa`
+- `ocd-division/country:us/state:ok/county:le_flore`
+- `ocd-division/country:us/state:ok/place:alva`
+- `ocd-division/country:us/state:ok/place:durant`
+- `ocd-division/country:us/state:ok/place:mcalester`
+- `ocd-division/country:us/state:ok/place:moore`
+- `ocd-division/country:us/state:ok/place:muskogee`
+- `ocd-division/country:us/state:ok/place:perkins`
+- `ocd-division/country:us/state:ok/place:ponca_city`
+- `ocd-division/country:us/state:ok/place:weatherford`
+- `ocd-division/country:us/state:ok/sldl:39`
+- `ocd-division/country:us/state:wa/county:chelan/school_district:cashmere_school_district`
+- `ocd-division/country:us/state:wa/county:chelan/school_district:lake_chelan_school_district`
+- `ocd-division/country:us/state:wa/county:clark/school_district:battle_ground_school_district`
+- `ocd-division/country:us/state:wa/county:clark/school_district:camas_school_district`
+- `ocd-division/country:us/state:wa/county:cowlitz/school_district:castle_rock_school_district`
+- `ocd-division/country:us/state:wa/county:cowlitz/school_district:kelso_school_district`
+- `ocd-division/country:us/state:wa/county:cowlitz/school_district:longview_school_district`
+- `ocd-division/country:us/state:wa/county:cowlitz/school_district:woodland_school_district`
+- `ocd-division/country:us/state:wa/county:douglas/school_district:eastmont_school_district`
+- `ocd-division/country:us/state:wa/county:grant/school_district:wahluke_school_district`
+- `ocd-division/country:us/state:wa/county:jefferson/school_district:chimacum_school_district`
+- `ocd-division/country:us/state:wa/county:king/school_district:auburn_school_district`
+- `ocd-division/country:us/state:wa/county:king/school_district:tukwila_school_district`
+- `ocd-division/country:us/state:wa/county:king/school_district:vashon_island_school_district`
+- `ocd-division/country:us/state:wa/county:kitsap/school_district:bainbridge_island_school_district`
+- `ocd-division/country:us/state:wa/county:kitsap/school_district:central_kitsap_school_district`
+- `ocd-division/country:us/state:wa/county:kitsap/school_district:north_kitsap_school_district`
+- `ocd-division/country:us/state:wa/county:kittitas/school_district:cle_elum-roslyn_school_district`
+- `ocd-division/country:us/state:wa/county:klickitat/school_district:goldendale_school_district`
+- `ocd-division/country:us/state:wa/county:lewis/school_district:centralia_school_district`
+- `ocd-division/country:us/state:wa/county:lewis/school_district:chehalis_school_district`
+- `ocd-division/country:us/state:wa/county:mason`
+- `ocd-division/country:us/state:wa/county:pierce/school_district:clover_park_school_district`
+- `ocd-division/country:us/state:wa/county:pierce/school_district:eatonville_school_district`
+- `ocd-division/country:us/state:wa/county:pierce/school_district:orting_school_district`
+- `ocd-division/country:us/state:wa/county:pierce/school_district:puyallup_school_district`
+- `ocd-division/country:us/state:wa/county:pierce/school_district:sumner_school_district`
+- `ocd-division/country:us/state:wa/county:pierce/school_district:tacoma_school_district`
+- `ocd-division/country:us/state:wa/county:san_juan/school_district:san_juan_island_school_district`
+- `ocd-division/country:us/state:wa/county:skagit/school_district:concrete_school_district`
+- `ocd-division/country:us/state:wa/county:skagit/school_district:mount_vernon_school_district`
+- `ocd-division/country:us/state:wa/county:snohomish/school_district:arlington_school_district`
+- `ocd-division/country:us/state:wa/county:snohomish/school_district:edmonds_school_district`
+- `ocd-division/country:us/state:wa/county:snohomish/school_district:stanwood-camano_school_district`
+- `ocd-division/country:us/state:wa/county:snohomish/school_district:sultan_school_district`
+- `ocd-division/country:us/state:wa/county:thurston/school_district:griffin_school_district`
+- `ocd-division/country:us/state:wa/county:thurston/school_district:north_thurston_public_schools`
+- `ocd-division/country:us/state:wa/county:thurston/school_district:olympia_school_district`
+- `ocd-division/country:us/state:wa/county:thurston/school_district:rainier_school_district`
+- `ocd-division/country:us/state:wa/county:thurston/school_district:rochester_school_district`
+- `ocd-division/country:us/state:wa/county:thurston/school_district:tenino_school_district`
+- `ocd-division/country:us/state:wa/county:thurston/school_district:tumwater_school_district`
+- `ocd-division/country:us/state:wa/county:whatcom/school_district:bellingham_school_district`
+- `ocd-division/country:us/state:wa/county:whatcom/school_district:blaine_school_district`
+- `ocd-division/country:us/state:wa/county:whatcom/school_district:ferndale_school_district`
+- `ocd-division/country:us/state:wa/county:whatcom/school_district:lynden_school_district`
+- `ocd-division/country:us/state:wa/county:whatcom/school_district:meridian_school_district`
+- `ocd-division/country:us/state:wa/county:whatcom/school_district:nooksack_valley_school_district`
+- `ocd-division/country:us/state:wa/county:yakima/school_district:granger_school_district`
+- `ocd-division/country:us/state:wa/county:yakima/school_district:sunnyside_school_district`
+- `ocd-division/country:us/state:wa/county:yakima/school_district:wapato_school_district`
+- `ocd-division/country:us/state:wa/county:yakima/school_district:yakima_school_district`
+- `ocd-division/country:us/state:wa/place:marysville`
+- `ocd-division/country:us/state:wa/place:spokane`
+
+## 2024-02-27
+
+- `ocd-division/country:us/state:mi`
 
 ## 2024-03-05
 

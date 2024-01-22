@@ -49,6 +49,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ok/place:ponca_city`
 - `ocd-division/country:us/state:ok/place:weatherford`
 - `ocd-division/country:us/state:ok/sldl:39`
+- `ocd-division/country:us/state:pa/sldl:140`
 - `ocd-division/country:us/state:wa/county:chelan/school_district:cashmere_school_district`
 - `ocd-division/country:us/state:wa/county:chelan/school_district:lake_chelan_school_district`
 - `ocd-division/country:us/state:wa/county:clark/school_district:battle_ground_school_district`
@@ -104,6 +105,10 @@ within may be out of date.
 - `ocd-division/country:us/state:wa/place:marysville`
 - `ocd-division/country:us/state:wa/place:spokane`
 
+## 2024-02-24
+
+- `ocd-division/country:us/state:sc`
+
 ## 2024-02-27
 
 - `ocd-division/country:us/state:mi`
@@ -111,3 +116,10 @@ within may be out of date.
 ## 2024-03-05
 
 - `ocd-division/country:us/state:ca`
+- `ocd-division/country:us/state:co`
+- `ocd-division/country:us/state:ma`
+- `ocd-division/country:us/state:mn`
+- `ocd-division/country:us/state:nc`
+- `ocd-division/country:us/state:ok`
+- `ocd-division/country:us/state:tx`
+- `ocd-division/country:us/state:va`

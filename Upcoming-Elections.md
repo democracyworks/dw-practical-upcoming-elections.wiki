@@ -33,13 +33,18 @@ within may be out of date.
 
 ## 2024-02-06
 
+- `ocd-division/country:us/state:ma/sldl:6th_worcester`
+- `ocd-division/country:us/state:mo/place:ashland`
+- `ocd-division/country:us/state:mo/place:sedalia`
 - `ocd-division/country:us/state:nv`
 
 ## 2024-02-13
 
 - `ocd-division/country:us/state:ny/cd:3`
+- `ocd-division/country:us/state:ny/sldl:77`
 - `ocd-division/country:us/state:ok/county:kiowa`
 - `ocd-division/country:us/state:ok/county:le_flore`
+- `ocd-division/country:us/state:ok/place:altus`
 - `ocd-division/country:us/state:ok/place:alva`
 - `ocd-division/country:us/state:ok/place:durant`
 - `ocd-division/country:us/state:ok/place:mcalester`
@@ -47,6 +52,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ok/place:muskogee`
 - `ocd-division/country:us/state:ok/place:perkins`
 - `ocd-division/country:us/state:ok/place:ponca_city`
+- `ocd-division/country:us/state:ok/place:purcell`
 - `ocd-division/country:us/state:ok/place:weatherford`
 - `ocd-division/country:us/state:ok/sldl:39`
 - `ocd-division/country:us/state:pa/sldl:140`
@@ -115,11 +121,15 @@ within may be out of date.
 
 ## 2024-03-05
 
+- `ocd-division/country:us/state:al`
+- `ocd-division/country:us/state:ar`
 - `ocd-division/country:us/state:ca`
 - `ocd-division/country:us/state:co`
 - `ocd-division/country:us/state:ma`
+- `ocd-division/country:us/state:me`
 - `ocd-division/country:us/state:mn`
 - `ocd-division/country:us/state:nc`
 - `ocd-division/country:us/state:ok`
+- `ocd-division/country:us/state:tn`
 - `ocd-division/country:us/state:tx`
 - `ocd-division/country:us/state:va`

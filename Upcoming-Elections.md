@@ -42,12 +42,17 @@ within may be out of date.
 - `ocd-division/country:us/state:ok/place:mcalester`
 - `ocd-division/country:us/state:ok/place:moore`
 - `ocd-division/country:us/state:ok/place:muskogee`
+- `ocd-division/country:us/state:ok/place:norman/ward:2`
+- `ocd-division/country:us/state:ok/place:norman/ward:4`
+- `ocd-division/country:us/state:ok/place:norman/ward:6`
+- `ocd-division/country:us/state:ok/place:norman/ward:8`
 - `ocd-division/country:us/state:ok/place:perkins`
 - `ocd-division/country:us/state:ok/place:ponca_city`
 - `ocd-division/country:us/state:ok/place:purcell`
 - `ocd-division/country:us/state:ok/place:weatherford`
 - `ocd-division/country:us/state:ok/sldl:39`
 - `ocd-division/country:us/state:pa/sldl:140`
+- `ocd-division/country:us/state:sc/place:bluffton`
 - `ocd-division/country:us/state:wa/county:chelan/school_district:cashmere_school_district`
 - `ocd-division/country:us/state:wa/county:chelan/school_district:lake_chelan_school_district`
 - `ocd-division/country:us/state:wa/county:clark/school_district:battle_ground_school_district`
@@ -103,6 +108,22 @@ within may be out of date.
 - `ocd-division/country:us/state:wa/place:marysville`
 - `ocd-division/country:us/state:wa/place:spokane`
 
+## 2024-02-20
+
+- `ocd-division/country:us/state:sc/county:jasper`
+- `ocd-division/country:us/state:wi/county:jefferson/place:ixonia`
+- `ocd-division/country:us/state:wi/county:kenosha`
+- `ocd-division/country:us/state:wi/county:outagamie/place:grand_chute`
+- `ocd-division/country:us/state:wi/county:winnebago`
+- `ocd-division/country:us/state:wi/place:algoma`
+- `ocd-division/country:us/state:wi/place:mayville`
+- `ocd-division/country:us/state:wi/place:menasha`
+- `ocd-division/country:us/state:wi/place:milwaukee`
+- `ocd-division/country:us/state:wi/place:nekoosa`
+- `ocd-division/country:us/state:wi/place:portage`
+- `ocd-division/country:us/state:wi/place:wausau`
+- `ocd-division/country:us/state:wi/place:wisconsin_rapids`
+
 ## 2024-02-24
 
 - `ocd-division/country:us/state:sc`
@@ -110,6 +131,8 @@ within may be out of date.
 ## 2024-02-27
 
 - `ocd-division/country:us/state:mi`
+- `ocd-division/country:us/state:sc/place:blythewood`
+- `ocd-division/country:us/state:sc/place:irmo`
 
 ## 2024-03-05
 
@@ -125,3 +148,4 @@ within may be out of date.
 - `ocd-division/country:us/state:tn`
 - `ocd-division/country:us/state:tx`
 - `ocd-division/country:us/state:va`
+- `ocd-division/country:us/state:vt`

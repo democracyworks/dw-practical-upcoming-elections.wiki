@@ -29,6 +29,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:ashland`
 - `ocd-division/country:us/state:mo/place:sedalia`
 - `ocd-division/country:us/state:nv`
+- `ocd-division/country:us/state:ri/place:woonsocket`
 
 ## 2024-02-13
 
@@ -149,3 +150,9 @@ within may be out of date.
 - `ocd-division/country:us/state:tx`
 - `ocd-division/country:us/state:va`
 - `ocd-division/country:us/state:vt`
+
+## 2024-03-12
+
+- `ocd-division/country:us/state:ga`
+- `ocd-division/country:us/state:ms`
+- `ocd-division/country:us/state:wa`

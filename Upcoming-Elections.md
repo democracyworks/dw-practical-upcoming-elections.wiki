@@ -108,6 +108,7 @@ within may be out of date.
 
 ## 2024-02-27
 
+- `ocd-division/country:us/state:ct/place:bridgeport`
 - `ocd-division/country:us/state:mi`
 - `ocd-division/country:us/state:sc/place:blythewood`
 - `ocd-division/country:us/state:sc/place:irmo`
@@ -118,6 +119,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ar`
 - `ocd-division/country:us/state:ca`
 - `ocd-division/country:us/state:co`
+- `ocd-division/country:us/state:ct/place:glastonbury`
 - `ocd-division/country:us/state:ma`
 - `ocd-division/country:us/state:me`
 - `ocd-division/country:us/state:mn`
@@ -128,11 +130,19 @@ within may be out of date.
 - `ocd-division/country:us/state:va`
 - `ocd-division/country:us/state:vt`
 
+## 2024-03-09
+
+- `ocd-division/country:us/state:ma/place:bedford`
+
 ## 2024-03-12
 
+- `ocd-division/country:us/state:az/place:litchfield_park`
+- `ocd-division/country:us/state:az/place:tempe`
 - `ocd-division/country:us/state:ga`
+- `ocd-division/country:us/state:ma/place:westborough`
 - `ocd-division/country:us/state:ms`
 - `ocd-division/country:us/state:nj/county:camden/place:haddon`
+- `ocd-division/country:us/state:nj/county:morris/school_district:west_morris_regional_high`
 - `ocd-division/country:us/state:nj/place:east_newark`
 - `ocd-division/country:us/state:wa`
 
@@ -140,5 +150,12 @@ within may be out of date.
 
 - `ocd-division/country:us/state:az`
 - `ocd-division/country:us/state:fl`
+- `ocd-division/country:us/state:ia/place:des_moines`
 - `ocd-division/country:us/state:il`
+- `ocd-division/country:us/state:ks`
+- `ocd-division/country:us/state:mt/place:kalispell`
 - `ocd-division/country:us/state:oh`
+
+## 2024-03-23
+
+- `ocd-division/country:us/state:la`

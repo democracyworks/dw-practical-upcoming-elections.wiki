@@ -82,7 +82,20 @@ within may be out of date.
 
 - `ocd-division/country:us/state:la`
 
+## 2024-03-26
+
+- `ocd-division/country:us/state:ma/place:andover`
+- `ocd-division/country:us/state:ma/place:natick`
+- `ocd-division/country:us/state:ma/place:north_andover`
+
 ## 2024-04-02
 
 - `ocd-division/country:us/state:de`
 - `ocd-division/country:us/state:ri`
+- `ocd-division/country:us/state:sc/place:anderson`
+- `ocd-division/country:us/state:sc/place:clover`
+- `ocd-division/country:us/state:sc/place:manning`
+
+## 2024-04-23
+
+- `ocd-division/country:us/state:sc/county:jasper`

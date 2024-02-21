@@ -90,11 +90,14 @@ within may be out of date.
 
 ## 2024-04-02
 
+- `ocd-division/country:us/state:ct`
 - `ocd-division/country:us/state:de`
+- `ocd-division/country:us/state:ny`
 - `ocd-division/country:us/state:ri`
 - `ocd-division/country:us/state:sc/place:anderson`
 - `ocd-division/country:us/state:sc/place:clover`
 - `ocd-division/country:us/state:sc/place:manning`
+- `ocd-division/country:us/state:wi`
 
 ## 2024-04-23
 

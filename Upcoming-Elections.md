@@ -8,22 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-02-20
-
-- `ocd-division/country:us/state:sc/county:jasper`
-- `ocd-division/country:us/state:wi/county:jefferson/place:ixonia`
-- `ocd-division/country:us/state:wi/county:kenosha`
-- `ocd-division/country:us/state:wi/county:outagamie/place:grand_chute`
-- `ocd-division/country:us/state:wi/county:winnebago`
-- `ocd-division/country:us/state:wi/place:algoma`
-- `ocd-division/country:us/state:wi/place:mayville`
-- `ocd-division/country:us/state:wi/place:menasha`
-- `ocd-division/country:us/state:wi/place:milwaukee`
-- `ocd-division/country:us/state:wi/place:nekoosa`
-- `ocd-division/country:us/state:wi/place:portage`
-- `ocd-division/country:us/state:wi/place:wausau`
-- `ocd-division/country:us/state:wi/place:wisconsin_rapids`
-
 ## 2024-02-24
 
 - `ocd-division/country:us/state:sc`

@@ -43,6 +43,43 @@ within may be out of date.
 - `ocd-division/country:us/state:ga`
 - `ocd-division/country:us/state:ma/place:westborough`
 - `ocd-division/country:us/state:ms`
+- `ocd-division/country:us/state:nh/place:alton`
+- `ocd-division/country:us/state:nh/place:amherst`
+- `ocd-division/country:us/state:nh/place:atkinson`
+- `ocd-division/country:us/state:nh/place:auburn`
+- `ocd-division/country:us/state:nh/place:barrington`
+- `ocd-division/country:us/state:nh/place:belmont`
+- `ocd-division/country:us/state:nh/place:epping`
+- `ocd-division/country:us/state:nh/place:exeter`
+- `ocd-division/country:us/state:nh/place:gilford`
+- `ocd-division/country:us/state:nh/place:goffstown`
+- `ocd-division/country:us/state:nh/place:hampstead`
+- `ocd-division/country:us/state:nh/place:hampton`
+- `ocd-division/country:us/state:nh/place:hollis`
+- `ocd-division/country:us/state:nh/place:hooksett`
+- `ocd-division/country:us/state:nh/place:hudson`
+- `ocd-division/country:us/state:nh/place:kingston`
+- `ocd-division/country:us/state:nh/place:lee`
+- `ocd-division/country:us/state:nh/place:litchfield`
+- `ocd-division/country:us/state:nh/place:littleton`
+- `ocd-division/country:us/state:nh/place:londonderry`
+- `ocd-division/country:us/state:nh/place:new_boston`
+- `ocd-division/country:us/state:nh/place:new_ipswich`
+- `ocd-division/country:us/state:nh/place:newmarket`
+- `ocd-division/country:us/state:nh/place:newport`
+- `ocd-division/country:us/state:nh/place:nottingham`
+- `ocd-division/country:us/state:nh/place:pelham`
+- `ocd-division/country:us/state:nh/place:plaistow`
+- `ocd-division/country:us/state:nh/place:raymond`
+- `ocd-division/country:us/state:nh/place:rye`
+- `ocd-division/country:us/state:nh/place:salem`
+- `ocd-division/country:us/state:nh/place:sandown`
+- `ocd-division/country:us/state:nh/place:seabrook`
+- `ocd-division/country:us/state:nh/place:swanzey`
+- `ocd-division/country:us/state:nh/place:wakefield`
+- `ocd-division/country:us/state:nh/place:weare`
+- `ocd-division/country:us/state:nh/place:windham`
+- `ocd-division/country:us/state:nh/place:wolfeboro`
 - `ocd-division/country:us/state:nj/county:camden/place:haddon`
 - `ocd-division/country:us/state:nj/county:morris/school_district:west_morris_regional_high`
 - `ocd-division/country:us/state:nj/place:east_newark`
@@ -61,22 +98,44 @@ within may be out of date.
 ## 2024-03-23
 
 - `ocd-division/country:us/state:la`
+- `ocd-division/country:us/state:ma/place:duxbury`
+
+## 2024-03-25
+
+- `ocd-division/country:us/state:ma/place:lincoln`
+- `ocd-division/country:us/state:ma/place:ludlow`
+- `ocd-division/country:us/state:ma/place:sudbury`
 
 ## 2024-03-26
 
+- `ocd-division/country:us/state:al/sldl:10`
 - `ocd-division/country:us/state:ma/place:andover`
 - `ocd-division/country:us/state:ma/place:natick`
 - `ocd-division/country:us/state:ma/place:north_andover`
+- `ocd-division/country:us/state:ma/place:winchester`
+
+## 2024-04-01
+
+- `ocd-division/country:us/state:ma/place:athol`
+- `ocd-division/country:us/state:ma/place:barre`
+- `ocd-division/country:us/state:ma/place:freetown`
+- `ocd-division/country:us/state:ma/place:seekonk`
 
 ## 2024-04-02
 
 - `ocd-division/country:us/state:ct`
 - `ocd-division/country:us/state:de`
+- `ocd-division/country:us/state:ma/place:belmont`
+- `ocd-division/country:us/state:ma/place:canton`
+- `ocd-division/country:us/state:ma/place:chelmsford`
+- `ocd-division/country:us/state:ma/place:dartmouth`
+- `ocd-division/country:us/state:ma/place:milford`
 - `ocd-division/country:us/state:ny`
 - `ocd-division/country:us/state:ri`
 - `ocd-division/country:us/state:sc/place:anderson`
 - `ocd-division/country:us/state:sc/place:clover`
 - `ocd-division/country:us/state:sc/place:manning`
+- `ocd-division/country:us/state:sc/sldl:109`
 - `ocd-division/country:us/state:wi`
 
 ## 2024-04-23

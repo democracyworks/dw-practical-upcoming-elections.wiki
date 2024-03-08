@@ -8,23 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-03-05
-
-- `ocd-division/country:us/state:al`
-- `ocd-division/country:us/state:ar`
-- `ocd-division/country:us/state:ca`
-- `ocd-division/country:us/state:co`
-- `ocd-division/country:us/state:ma`
-- `ocd-division/country:us/state:me`
-- `ocd-division/country:us/state:mn`
-- `ocd-division/country:us/state:ms/place:richland`
-- `ocd-division/country:us/state:nc`
-- `ocd-division/country:us/state:ok`
-- `ocd-division/country:us/state:tn`
-- `ocd-division/country:us/state:tx`
-- `ocd-division/country:us/state:va`
-- `ocd-division/country:us/state:vt`
-
 ## 2024-03-09
 
 - `ocd-division/country:us/state:ma/place:bedford`
@@ -41,6 +24,7 @@ within may be out of date.
 - `ocd-division/country:us/state:nh/place:atkinson`
 - `ocd-division/country:us/state:nh/place:auburn`
 - `ocd-division/country:us/state:nh/place:barrington`
+- `ocd-division/country:us/state:nh/place:bedford`
 - `ocd-division/country:us/state:nh/place:belmont`
 - `ocd-division/country:us/state:nh/place:epping`
 - `ocd-division/country:us/state:nh/place:exeter`
@@ -56,6 +40,7 @@ within may be out of date.
 - `ocd-division/country:us/state:nh/place:litchfield`
 - `ocd-division/country:us/state:nh/place:littleton`
 - `ocd-division/country:us/state:nh/place:londonderry`
+- `ocd-division/country:us/state:nh/place:milford`
 - `ocd-division/country:us/state:nh/place:new_boston`
 - `ocd-division/country:us/state:nh/place:new_ipswich`
 - `ocd-division/country:us/state:nh/place:newmarket`
@@ -116,6 +101,7 @@ within may be out of date.
 
 ## 2024-04-02
 
+- `ocd-division/country:us/state:ak/borough:anchorage`
 - `ocd-division/country:us/state:ct`
 - `ocd-division/country:us/state:de`
 - `ocd-division/country:us/state:ma/place:belmont`
@@ -222,4 +208,9 @@ within may be out of date.
 
 ## 2024-04-23
 
+- `ocd-division/country:us/state:pa`
 - `ocd-division/country:us/state:sc/county:jasper`
+
+## 2024-04-30
+
+- `ocd-division/country:us/state:ny/cd:26`

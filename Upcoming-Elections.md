@@ -55,7 +55,9 @@ within may be out of date.
 - `ocd-division/country:us/state:nh/place:windham`
 - `ocd-division/country:us/state:nh/place:wolfeboro`
 - `ocd-division/country:us/state:nj/county:camden/place:haddon`
+- `ocd-division/country:us/state:nj/county:mercer/place:robbinsville`
 - `ocd-division/country:us/state:nj/county:morris/school_district:west_morris_regional_high`
+- `ocd-division/country:us/state:nj/county:passaic/place:wayne`
 - `ocd-division/country:us/state:nj/place:east_newark`
 - `ocd-division/country:us/state:wa`
 
@@ -92,7 +94,10 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ma/place:athol`
 - `ocd-division/country:us/state:ma/place:barre`
+- `ocd-division/country:us/state:ma/place:fairhaven`
 - `ocd-division/country:us/state:ma/place:freetown`
+- `ocd-division/country:us/state:ma/place:lakeville`
+- `ocd-division/country:us/state:ma/place:norwood`
 - `ocd-division/country:us/state:ma/place:seekonk`
 
 ## 2024-04-02
@@ -201,6 +206,26 @@ within may be out of date.
 - `ocd-division/country:us/state:sc/place:manning`
 - `ocd-division/country:us/state:sc/sldl:109`
 - `ocd-division/country:us/state:wi`
+
+## 2024-04-06
+
+- `ocd-division/country:us/state:ma/place:arlington`
+- `ocd-division/country:us/state:ma/place:billerica`
+- `ocd-division/country:us/state:ma/place:burlington`
+- `ocd-division/country:us/state:ma/place:middleborough`
+- `ocd-division/country:us/state:ma/place:tewksbury`
+
+## 2024-04-09
+
+- `ocd-division/country:us/state:fl/place:alachua`
+- `ocd-division/country:us/state:fl/place:dade_city`
+- `ocd-division/country:us/state:fl/place:new_port_richey`
+- `ocd-division/country:us/state:fl/place:orange_park`
+- `ocd-division/country:us/state:fl/place:zephyrhills`
+
+## 2024-04-13
+
+- `ocd-division/country:us/state:tn/place:lenoir_city`
 
 ## 2024-04-23
 

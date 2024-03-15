@@ -8,59 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-03-12
-
-- `ocd-division/country:us/state:az/place:litchfield_park`
-- `ocd-division/country:us/state:az/place:tempe`
-- `ocd-division/country:us/state:ga`
-- `ocd-division/country:us/state:ma/place:westborough`
-- `ocd-division/country:us/state:ms`
-- `ocd-division/country:us/state:nh/place:alton`
-- `ocd-division/country:us/state:nh/place:amherst`
-- `ocd-division/country:us/state:nh/place:atkinson`
-- `ocd-division/country:us/state:nh/place:auburn`
-- `ocd-division/country:us/state:nh/place:barrington`
-- `ocd-division/country:us/state:nh/place:bedford`
-- `ocd-division/country:us/state:nh/place:belmont`
-- `ocd-division/country:us/state:nh/place:epping`
-- `ocd-division/country:us/state:nh/place:exeter`
-- `ocd-division/country:us/state:nh/place:gilford`
-- `ocd-division/country:us/state:nh/place:goffstown`
-- `ocd-division/country:us/state:nh/place:hampstead`
-- `ocd-division/country:us/state:nh/place:hampton`
-- `ocd-division/country:us/state:nh/place:hollis`
-- `ocd-division/country:us/state:nh/place:hooksett`
-- `ocd-division/country:us/state:nh/place:hudson`
-- `ocd-division/country:us/state:nh/place:kingston`
-- `ocd-division/country:us/state:nh/place:lee`
-- `ocd-division/country:us/state:nh/place:litchfield`
-- `ocd-division/country:us/state:nh/place:littleton`
-- `ocd-division/country:us/state:nh/place:londonderry`
-- `ocd-division/country:us/state:nh/place:milford`
-- `ocd-division/country:us/state:nh/place:new_boston`
-- `ocd-division/country:us/state:nh/place:new_ipswich`
-- `ocd-division/country:us/state:nh/place:newmarket`
-- `ocd-division/country:us/state:nh/place:newport`
-- `ocd-division/country:us/state:nh/place:nottingham`
-- `ocd-division/country:us/state:nh/place:pelham`
-- `ocd-division/country:us/state:nh/place:plaistow`
-- `ocd-division/country:us/state:nh/place:raymond`
-- `ocd-division/country:us/state:nh/place:rye`
-- `ocd-division/country:us/state:nh/place:salem`
-- `ocd-division/country:us/state:nh/place:sandown`
-- `ocd-division/country:us/state:nh/place:seabrook`
-- `ocd-division/country:us/state:nh/place:swanzey`
-- `ocd-division/country:us/state:nh/place:wakefield`
-- `ocd-division/country:us/state:nh/place:weare`
-- `ocd-division/country:us/state:nh/place:windham`
-- `ocd-division/country:us/state:nh/place:wolfeboro`
-- `ocd-division/country:us/state:nj/county:camden/place:haddon`
-- `ocd-division/country:us/state:nj/county:mercer/place:robbinsville`
-- `ocd-division/country:us/state:nj/county:morris/school_district:west_morris_regional_high`
-- `ocd-division/country:us/state:nj/county:passaic/place:wayne`
-- `ocd-division/country:us/state:nj/place:east_newark`
-- `ocd-division/country:us/state:wa`
-
 ## 2024-03-19
 
 - `ocd-division/country:us/state:az`

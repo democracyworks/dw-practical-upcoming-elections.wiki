@@ -41,6 +41,7 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ma/place:athol`
 - `ocd-division/country:us/state:ma/place:barre`
+- `ocd-division/country:us/state:ma/place:blackstone`
 - `ocd-division/country:us/state:ma/place:fairhaven`
 - `ocd-division/country:us/state:ma/place:freetown`
 - `ocd-division/country:us/state:ma/place:lakeville`
@@ -50,6 +51,7 @@ within may be out of date.
 ## 2024-04-02
 
 - `ocd-division/country:us/state:ak/borough:anchorage`
+- `ocd-division/country:us/state:al/sldl:27`
 - `ocd-division/country:us/state:ct`
 - `ocd-division/country:us/state:de`
 - `ocd-division/country:us/state:ma/place:belmont`
@@ -170,9 +172,17 @@ within may be out of date.
 - `ocd-division/country:us/state:fl/place:orange_park`
 - `ocd-division/country:us/state:fl/place:zephyrhills`
 
+## 2024-04-12
+
+- `ocd-division/country:us/state:mo/place:bridgeton`
+
 ## 2024-04-13
 
 - `ocd-division/country:us/state:tn/place:lenoir_city`
+
+## 2024-04-16
+
+- `ocd-division/country:us/state:ny/county:westchester/place:yorktown`
 
 ## 2024-04-23
 

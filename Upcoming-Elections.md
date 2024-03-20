@@ -27,6 +27,7 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ma/place:lincoln`
 - `ocd-division/country:us/state:ma/place:ludlow`
+- `ocd-division/country:us/state:ma/place:medfield`
 - `ocd-division/country:us/state:ma/place:sudbury`
 
 ## 2024-03-26
@@ -171,6 +172,8 @@ within may be out of date.
 - `ocd-division/country:us/state:fl/place:new_port_richey`
 - `ocd-division/country:us/state:fl/place:orange_park`
 - `ocd-division/country:us/state:fl/place:zephyrhills`
+- `ocd-division/country:us/state:nh/place:conway`
+- `ocd-division/country:us/state:nh/place:merrimack`
 
 ## 2024-04-12
 
@@ -182,6 +185,8 @@ within may be out of date.
 
 ## 2024-04-16
 
+- `ocd-division/country:us/state:mi/sldl:13`
+- `ocd-division/country:us/state:mi/sldl:25`
 - `ocd-division/country:us/state:ny/county:westchester/place:yorktown`
 
 ## 2024-04-23
@@ -192,3 +197,7 @@ within may be out of date.
 ## 2024-04-30
 
 - `ocd-division/country:us/state:ny/cd:26`
+
+## 2024-05-07
+
+- `ocd-division/country:us/state:in`

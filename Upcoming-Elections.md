@@ -8,16 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-03-19
-
-- `ocd-division/country:us/state:az`
-- `ocd-division/country:us/state:fl`
-- `ocd-division/country:us/state:ia/place:des_moines`
-- `ocd-division/country:us/state:il`
-- `ocd-division/country:us/state:ks`
-- `ocd-division/country:us/state:mt/place:kalispell`
-- `ocd-division/country:us/state:oh`
-
 ## 2024-03-23
 
 - `ocd-division/country:us/state:la`
@@ -54,7 +44,6 @@ within may be out of date.
 - `ocd-division/country:us/state:ak/borough:anchorage`
 - `ocd-division/country:us/state:al/sldl:27`
 - `ocd-division/country:us/state:ct`
-- `ocd-division/country:us/state:de`
 - `ocd-division/country:us/state:ma/place:belmont`
 - `ocd-division/country:us/state:ma/place:canton`
 - `ocd-division/country:us/state:ma/place:chelmsford`

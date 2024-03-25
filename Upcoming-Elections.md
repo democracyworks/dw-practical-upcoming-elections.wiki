@@ -8,11 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-03-23
-
-- `ocd-division/country:us/state:la`
-- `ocd-division/country:us/state:ma/place:duxbury`
-
 ## 2024-03-25
 
 - `ocd-division/country:us/state:ma/place:lincoln`
@@ -38,6 +33,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:lakeville`
 - `ocd-division/country:us/state:ma/place:norwood`
 - `ocd-division/country:us/state:ma/place:seekonk`
+- `ocd-division/country:us/state:md/place:middletown`
 
 ## 2024-04-02
 
@@ -139,6 +135,16 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:willard`
 - `ocd-division/country:us/state:mo/place:windsor`
 - `ocd-division/country:us/state:ny`
+- `ocd-division/country:us/state:ok/place:bartlesville`
+- `ocd-division/country:us/state:ok/place:chickasha`
+- `ocd-division/country:us/state:ok/place:clinton`
+- `ocd-division/country:us/state:ok/place:guthrie`
+- `ocd-division/country:us/state:ok/place:harrah`
+- `ocd-division/country:us/state:ok/place:holdenville`
+- `ocd-division/country:us/state:ok/place:idabel`
+- `ocd-division/country:us/state:ok/place:kingfisher`
+- `ocd-division/country:us/state:ok/place:mustang`
+- `ocd-division/country:us/state:ok/place:the_village`
 - `ocd-division/country:us/state:ri`
 - `ocd-division/country:us/state:sc/place:anderson`
 - `ocd-division/country:us/state:sc/place:clover`
@@ -151,6 +157,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:arlington`
 - `ocd-division/country:us/state:ma/place:billerica`
 - `ocd-division/country:us/state:ma/place:burlington`
+- `ocd-division/country:us/state:ma/place:dighton`
 - `ocd-division/country:us/state:ma/place:middleborough`
 - `ocd-division/country:us/state:ma/place:tewksbury`
 
@@ -164,19 +171,31 @@ within may be out of date.
 - `ocd-division/country:us/state:nh/place:conway`
 - `ocd-division/country:us/state:nh/place:merrimack`
 
+## 2024-04-11
+
+- `ocd-division/country:us/state:ma/place:hamilton`
+- `ocd-division/country:us/state:ma/place:wenham`
+
 ## 2024-04-12
 
 - `ocd-division/country:us/state:mo/place:bridgeton`
 
 ## 2024-04-13
 
+- `ocd-division/country:us/state:ma/place:dedham`
+- `ocd-division/country:us/state:ma/place:west_bridgewater`
 - `ocd-division/country:us/state:tn/place:lenoir_city`
 
 ## 2024-04-16
 
 - `ocd-division/country:us/state:mi/sldl:13`
 - `ocd-division/country:us/state:mi/sldl:25`
+- `ocd-division/country:us/state:ms/county:leflore`
 - `ocd-division/country:us/state:ny/county:westchester/place:yorktown`
+
+## 2024-04-20
+
+- `ocd-division/country:us/state:ma/place:easton`
 
 ## 2024-04-23
 

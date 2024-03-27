@@ -8,13 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-03-25
-
-- `ocd-division/country:us/state:ma/place:lincoln`
-- `ocd-division/country:us/state:ma/place:ludlow`
-- `ocd-division/country:us/state:ma/place:medfield`
-- `ocd-division/country:us/state:ma/place:sudbury`
-
 ## 2024-03-26
 
 - `ocd-division/country:us/state:al/sldl:10`
@@ -32,7 +25,9 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:freetown`
 - `ocd-division/country:us/state:ma/place:lakeville`
 - `ocd-division/country:us/state:ma/place:norwood`
+- `ocd-division/country:us/state:ma/place:plainville`
 - `ocd-division/country:us/state:ma/place:seekonk`
+- `ocd-division/country:us/state:ma/place:wrentham`
 - `ocd-division/country:us/state:md/place:middletown`
 
 ## 2024-04-02
@@ -45,6 +40,8 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:chelmsford`
 - `ocd-division/country:us/state:ma/place:dartmouth`
 - `ocd-division/country:us/state:ma/place:milford`
+- `ocd-division/country:us/state:ma/place:north_attleborough`
+- `ocd-division/country:us/state:ma/place:stoughton`
 - `ocd-division/country:us/state:mo/county:andrew`
 - `ocd-division/country:us/state:mo/county:atchison`
 - `ocd-division/country:us/state:mo/county:barton`
@@ -144,6 +141,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ok/place:idabel`
 - `ocd-division/country:us/state:ok/place:kingfisher`
 - `ocd-division/country:us/state:ok/place:mustang`
+- `ocd-division/country:us/state:ok/place:sulphur`
 - `ocd-division/country:us/state:ok/place:the_village`
 - `ocd-division/country:us/state:ri`
 - `ocd-division/country:us/state:sc/place:anderson`
@@ -161,6 +159,11 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:middleborough`
 - `ocd-division/country:us/state:ma/place:tewksbury`
 
+## 2024-04-08
+
+- `ocd-division/country:us/state:ma/place:somerset`
+- `ocd-division/country:us/state:ma/place:swansea`
+
 ## 2024-04-09
 
 - `ocd-division/country:us/state:fl/place:alachua`
@@ -168,11 +171,16 @@ within may be out of date.
 - `ocd-division/country:us/state:fl/place:new_port_richey`
 - `ocd-division/country:us/state:fl/place:orange_park`
 - `ocd-division/country:us/state:fl/place:zephyrhills`
+- `ocd-division/country:us/state:ma/place:avon`
+- `ocd-division/country:us/state:ma/place:concord`
+- `ocd-division/country:us/state:ma/place:lynnfield`
+- `ocd-division/country:us/state:ma/place:westport`
 - `ocd-division/country:us/state:nh/place:conway`
 - `ocd-division/country:us/state:nh/place:merrimack`
 
 ## 2024-04-11
 
+- `ocd-division/country:us/state:ma/place:edgartown`
 - `ocd-division/country:us/state:ma/place:hamilton`
 - `ocd-division/country:us/state:ma/place:wenham`
 
@@ -209,3 +217,8 @@ within may be out of date.
 ## 2024-05-07
 
 - `ocd-division/country:us/state:in`
+
+## 2024-05-14
+
+- `ocd-division/country:us/state:md`
+- `ocd-division/country:us/state:ne`

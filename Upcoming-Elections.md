@@ -8,14 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-03-26
-
-- `ocd-division/country:us/state:al/sldl:10`
-- `ocd-division/country:us/state:ma/place:andover`
-- `ocd-division/country:us/state:ma/place:natick`
-- `ocd-division/country:us/state:ma/place:north_andover`
-- `ocd-division/country:us/state:ma/place:winchester`
-
 ## 2024-04-01
 
 - `ocd-division/country:us/state:ma/place:athol`

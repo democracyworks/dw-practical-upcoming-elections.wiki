@@ -31,6 +31,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:canton`
 - `ocd-division/country:us/state:ma/place:chelmsford`
 - `ocd-division/country:us/state:ma/place:dartmouth`
+- `ocd-division/country:us/state:ma/place:groton`
 - `ocd-division/country:us/state:ma/place:milford`
 - `ocd-division/country:us/state:ma/place:north_attleborough`
 - `ocd-division/country:us/state:ma/place:stoughton`
@@ -123,6 +124,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mo/place:st_louis`
 - `ocd-division/country:us/state:mo/place:willard`
 - `ocd-division/country:us/state:mo/place:windsor`
+- `ocd-division/country:us/state:ms/cd:2`
 - `ocd-division/country:us/state:ny`
 - `ocd-division/country:us/state:ok/place:bartlesville`
 - `ocd-division/country:us/state:ok/place:chickasha`

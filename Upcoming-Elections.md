@@ -8,20 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-04-01
-
-- `ocd-division/country:us/state:ma/place:athol`
-- `ocd-division/country:us/state:ma/place:barre`
-- `ocd-division/country:us/state:ma/place:blackstone`
-- `ocd-division/country:us/state:ma/place:fairhaven`
-- `ocd-division/country:us/state:ma/place:freetown`
-- `ocd-division/country:us/state:ma/place:lakeville`
-- `ocd-division/country:us/state:ma/place:norwood`
-- `ocd-division/country:us/state:ma/place:plainville`
-- `ocd-division/country:us/state:ma/place:seekonk`
-- `ocd-division/country:us/state:ma/place:wrentham`
-- `ocd-division/country:us/state:md/place:middletown`
-
 ## 2024-04-02
 
 - `ocd-division/country:us/state:ak/borough:anchorage`
@@ -193,6 +179,11 @@ within may be out of date.
 - `ocd-division/country:us/state:mi/sldl:13`
 - `ocd-division/country:us/state:mi/sldl:25`
 - `ocd-division/country:us/state:ms/county:leflore`
+- `ocd-division/country:us/state:nj/county:hudson/place:north_bergen`
+- `ocd-division/country:us/state:nj/county:hudson/place:weehawken`
+- `ocd-division/country:us/state:nj/place:passaic`
+- `ocd-division/country:us/state:nj/place:totowa`
+- `ocd-division/country:us/state:nj/place:west_new_york`
 - `ocd-division/country:us/state:ny/county:westchester/place:yorktown`
 
 ## 2024-04-20

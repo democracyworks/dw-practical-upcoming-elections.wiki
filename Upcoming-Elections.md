@@ -8,12 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-04-08
-
-- `ocd-division/country:us/state:ma/place:somerset`
-- `ocd-division/country:us/state:ma/place:swansea`
-- `ocd-division/country:us/state:ma/place:ware`
-
 ## 2024-04-09
 
 - `ocd-division/country:us/state:fl/place:alachua`
@@ -27,6 +21,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:harvard`
 - `ocd-division/country:us/state:ma/place:harwich`
 - `ocd-division/country:us/state:ma/place:lynnfield`
+- `ocd-division/country:us/state:ma/place:needham`
 - `ocd-division/country:us/state:ma/place:westport`
 - `ocd-division/country:us/state:nh/place:conway`
 - `ocd-division/country:us/state:nh/place:merrimack`
@@ -44,11 +39,23 @@ within may be out of date.
 ## 2024-04-13
 
 - `ocd-division/country:us/state:ma/place:dedham`
+- `ocd-division/country:us/state:ma/place:rockland`
 - `ocd-division/country:us/state:ma/place:west_bridgewater`
 - `ocd-division/country:us/state:tn/place:lenoir_city`
 
 ## 2024-04-16
 
+- `ocd-division/country:us/state:al/county:calhoun`
+- `ocd-division/country:us/state:al/county:coosa`
+- `ocd-division/country:us/state:al/county:covington`
+- `ocd-division/country:us/state:al/county:dale`
+- `ocd-division/country:us/state:al/county:franklin`
+- `ocd-division/country:us/state:al/county:jefferson`
+- `ocd-division/country:us/state:al/county:marion`
+- `ocd-division/country:us/state:al/county:morgan`
+- `ocd-division/country:us/state:al/county:st_clair`
+- `ocd-division/country:us/state:al/county:walker`
+- `ocd-division/country:us/state:al/county:winston`
 - `ocd-division/country:us/state:mi/sldl:13`
 - `ocd-division/country:us/state:mi/sldl:25`
 - `ocd-division/country:us/state:ms/county:leflore`
@@ -69,10 +76,13 @@ within may be out of date.
 - `ocd-division/country:us/state:sc/county:jasper`
 - `ocd-division/country:us/state:wa/county:clark/school_district:ridgefield_school_district`
 - `ocd-division/country:us/state:wa/county:douglas/school_district:eastmont_school_district`
+- `ocd-division/country:us/state:wa/county:king/school_district:kent_school_district`
+- `ocd-division/country:us/state:wa/county:king/school_district:tahoma_school_district`
 - `ocd-division/country:us/state:wa/county:kitsap/school_district:central_kitsap_school_district`
 - `ocd-division/country:us/state:wa/county:kittitas`
 - `ocd-division/country:us/state:wa/county:skagit`
 - `ocd-division/country:us/state:wa/place:camas`
+- `ocd-division/country:us/state:wa/place:enumclaw`
 - `ocd-division/country:us/state:wa/place:gig_harbor`
 
 ## 2024-04-27
@@ -116,6 +126,7 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/county:brazoria`
 - `ocd-division/country:us/state:tx/county:cameron`
 - `ocd-division/country:us/state:tx/county:comal`
+- `ocd-division/country:us/state:tx/county:dallas`
 - `ocd-division/country:us/state:tx/county:denton`
 - `ocd-division/country:us/state:tx/county:ellis`
 - `ocd-division/country:us/state:tx/county:fort_bend`
@@ -129,6 +140,7 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/county:nueces`
 - `ocd-division/country:us/state:tx/county:parker`
 - `ocd-division/country:us/state:tx/county:refugio`
+- `ocd-division/country:us/state:tx/county:tarrant`
 - `ocd-division/country:us/state:tx/county:terry`
 - `ocd-division/country:us/state:tx/county:titus`
 - `ocd-division/country:us/state:tx/county:travis`
@@ -246,3 +258,4 @@ within may be out of date.
 
 - `ocd-division/country:us/state:md`
 - `ocd-division/country:us/state:ne`
+- `ocd-division/country:us/state:wv`

@@ -8,24 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-04-09
-
-- `ocd-division/country:us/state:fl/place:alachua`
-- `ocd-division/country:us/state:fl/place:dade_city`
-- `ocd-division/country:us/state:fl/place:new_port_richey`
-- `ocd-division/country:us/state:fl/place:orange_park`
-- `ocd-division/country:us/state:fl/place:zephyrhills`
-- `ocd-division/country:us/state:ga/county:wilkinson`
-- `ocd-division/country:us/state:ma/place:avon`
-- `ocd-division/country:us/state:ma/place:concord`
-- `ocd-division/country:us/state:ma/place:harvard`
-- `ocd-division/country:us/state:ma/place:harwich`
-- `ocd-division/country:us/state:ma/place:lynnfield`
-- `ocd-division/country:us/state:ma/place:needham`
-- `ocd-division/country:us/state:ma/place:westport`
-- `ocd-division/country:us/state:nh/place:conway`
-- `ocd-division/country:us/state:nh/place:merrimack`
-
 ## 2024-04-11
 
 - `ocd-division/country:us/state:ma/place:edgartown`

@@ -8,23 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-04-11
-
-- `ocd-division/country:us/state:ma/place:edgartown`
-- `ocd-division/country:us/state:ma/place:hamilton`
-- `ocd-division/country:us/state:ma/place:wenham`
-
-## 2024-04-12
-
-- `ocd-division/country:us/state:mo/place:bridgeton`
-
-## 2024-04-13
-
-- `ocd-division/country:us/state:ma/place:dedham`
-- `ocd-division/country:us/state:ma/place:rockland`
-- `ocd-division/country:us/state:ma/place:west_bridgewater`
-- `ocd-division/country:us/state:tn/place:lenoir_city`
-
 ## 2024-04-16
 
 - `ocd-division/country:us/state:al/county:calhoun`
@@ -43,6 +26,8 @@ within may be out of date.
 - `ocd-division/country:us/state:ms/county:leflore`
 - `ocd-division/country:us/state:nj/county:hudson/place:north_bergen`
 - `ocd-division/country:us/state:nj/county:hudson/place:weehawken`
+- `ocd-division/country:us/state:nj/county:middlesex/place:monroe`
+- `ocd-division/country:us/state:nj/place:new_brunswick`
 - `ocd-division/country:us/state:nj/place:passaic`
 - `ocd-division/country:us/state:nj/place:totowa`
 - `ocd-division/country:us/state:nj/place:west_new_york`
@@ -98,6 +83,7 @@ within may be out of date.
 
 ## 2024-04-30
 
+- `ocd-division/country:us/state:ia/place:washington`
 - `ocd-division/country:us/state:ma/place:swampscott`
 - `ocd-division/country:us/state:ny/cd:26`
 

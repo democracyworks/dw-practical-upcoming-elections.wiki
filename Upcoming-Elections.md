@@ -10,6 +10,7 @@ within may be out of date.
 
 ## 2024-04-16
 
+- `ocd-division/country:us/state:al/cd:2`
 - `ocd-division/country:us/state:al/county:calhoun`
 - `ocd-division/country:us/state:al/county:coosa`
 - `ocd-division/country:us/state:al/county:covington`
@@ -21,6 +22,8 @@ within may be out of date.
 - `ocd-division/country:us/state:al/county:st_clair`
 - `ocd-division/country:us/state:al/county:walker`
 - `ocd-division/country:us/state:al/county:winston`
+- `ocd-division/country:us/state:ca/place:calexico`
+- `ocd-division/country:us/state:fl/place:winter_park`
 - `ocd-division/country:us/state:mi/sldl:13`
 - `ocd-division/country:us/state:mi/sldl:25`
 - `ocd-division/country:us/state:ms/county:leflore`
@@ -132,6 +135,7 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/place:celina`
 - `ocd-division/country:us/state:tx/place:childress`
 - `ocd-division/country:us/state:tx/place:cisco`
+- `ocd-division/country:us/state:tx/place:clarksville`
 - `ocd-division/country:us/state:tx/place:cleveland`
 - `ocd-division/country:us/state:tx/place:commerce`
 - `ocd-division/country:us/state:tx/place:copperas_cove`
@@ -141,11 +145,14 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/place:denver_city`
 - `ocd-division/country:us/state:tx/place:dublin`
 - `ocd-division/country:us/state:tx/place:dumas`
+- `ocd-division/country:us/state:tx/place:eastland`
 - `ocd-division/country:us/state:tx/place:electra`
 - `ocd-division/country:us/state:tx/place:falfurrias`
 - `ocd-division/country:us/state:tx/place:farmersville`
 - `ocd-division/country:us/state:tx/place:fate`
 - `ocd-division/country:us/state:tx/place:floresville`
+- `ocd-division/country:us/state:tx/place:floydada`
+- `ocd-division/country:us/state:tx/place:forney`
 - `ocd-division/country:us/state:tx/place:fort_worth`
 - `ocd-division/country:us/state:tx/place:fredericksburg`
 - `ocd-division/country:us/state:tx/place:friendswood`
@@ -155,6 +162,7 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/place:garland`
 - `ocd-division/country:us/state:tx/place:giddings`
 - `ocd-division/country:us/state:tx/place:gladewater`
+- `ocd-division/country:us/state:tx/place:glen_rose`
 - `ocd-division/country:us/state:tx/place:granite_shoals`
 - `ocd-division/country:us/state:tx/place:groesbeck`
 - `ocd-division/country:us/state:tx/place:gun_barrel_city`
@@ -167,6 +175,7 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/place:hooks`
 - `ocd-division/country:us/state:tx/place:ingleside`
 - `ocd-division/country:us/state:tx/place:iowa_park`
+- `ocd-division/country:us/state:tx/place:jasper`
 - `ocd-division/country:us/state:tx/place:jefferson`
 - `ocd-division/country:us/state:tx/place:kemah`
 - `ocd-division/country:us/state:tx/place:kermit`
@@ -196,6 +205,7 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/place:panhandle`
 - `ocd-division/country:us/state:tx/place:parker`
 - `ocd-division/country:us/state:tx/place:pecos`
+- `ocd-division/country:us/state:tx/place:perryton`
 - `ocd-division/country:us/state:tx/place:pleasanton`
 - `ocd-division/country:us/state:tx/place:prairie_view`
 - `ocd-division/country:us/state:tx/place:rowlett`

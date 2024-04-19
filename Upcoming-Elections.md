@@ -8,34 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-04-16
-
-- `ocd-division/country:us/state:al/cd:2`
-- `ocd-division/country:us/state:al/county:calhoun`
-- `ocd-division/country:us/state:al/county:coosa`
-- `ocd-division/country:us/state:al/county:covington`
-- `ocd-division/country:us/state:al/county:dale`
-- `ocd-division/country:us/state:al/county:franklin`
-- `ocd-division/country:us/state:al/county:jefferson`
-- `ocd-division/country:us/state:al/county:marion`
-- `ocd-division/country:us/state:al/county:morgan`
-- `ocd-division/country:us/state:al/county:st_clair`
-- `ocd-division/country:us/state:al/county:walker`
-- `ocd-division/country:us/state:al/county:winston`
-- `ocd-division/country:us/state:ca/place:calexico`
-- `ocd-division/country:us/state:fl/place:winter_park`
-- `ocd-division/country:us/state:mi/sldl:13`
-- `ocd-division/country:us/state:mi/sldl:25`
-- `ocd-division/country:us/state:ms/county:leflore`
-- `ocd-division/country:us/state:nj/county:hudson/place:north_bergen`
-- `ocd-division/country:us/state:nj/county:hudson/place:weehawken`
-- `ocd-division/country:us/state:nj/county:middlesex/place:monroe`
-- `ocd-division/country:us/state:nj/place:new_brunswick`
-- `ocd-division/country:us/state:nj/place:passaic`
-- `ocd-division/country:us/state:nj/place:totowa`
-- `ocd-division/country:us/state:nj/place:west_new_york`
-- `ocd-division/country:us/state:ny/county:westchester/place:yorktown`
-
 ## 2024-04-20
 
 - `ocd-division/country:us/state:ma/place:easton`
@@ -237,3 +209,8 @@ within may be out of date.
 - `ocd-division/country:us/state:md`
 - `ocd-division/country:us/state:ne`
 - `ocd-division/country:us/state:wv`
+
+## 2024-05-21
+
+- `ocd-division/country:us/state:ga`
+- `ocd-division/country:us/state:ky`

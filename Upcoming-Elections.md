@@ -8,12 +8,13 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-04-20
+## 2024-04-22
 
-- `ocd-division/country:us/state:ma/place:easton`
+- `ocd-division/country:us/state:ma/place:pepperell`
 
 ## 2024-04-23
 
+- `ocd-division/country:us/state:ma/place:groton`
 - `ocd-division/country:us/state:pa`
 - `ocd-division/country:us/state:sc/county:jasper`
 - `ocd-division/country:us/state:wa/county:clark/school_district:ridgefield_school_district`
@@ -213,4 +214,6 @@ within may be out of date.
 ## 2024-05-21
 
 - `ocd-division/country:us/state:ga`
+- `ocd-division/country:us/state:id`
 - `ocd-division/country:us/state:ky`
+- `ocd-division/country:us/state:or`

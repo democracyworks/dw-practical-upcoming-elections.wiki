@@ -8,13 +8,10 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-04-22
-
-- `ocd-division/country:us/state:ma/place:pepperell`
-
 ## 2024-04-23
 
 - `ocd-division/country:us/state:ma/place:groton`
+- `ocd-division/country:us/state:ma/place:wakefield`
 - `ocd-division/country:us/state:pa`
 - `ocd-division/country:us/state:sc/county:jasper`
 - `ocd-division/country:us/state:wa/county:clark/school_district:ridgefield_school_district`
@@ -30,6 +27,7 @@ within may be out of date.
 
 ## 2024-04-27
 
+- `ocd-division/country:us/state:de/place:milford`
 - `ocd-division/country:us/state:la/parish:ascension`
 - `ocd-division/country:us/state:la/parish:beauregard`
 - `ocd-division/country:us/state:la/parish:bienville`
@@ -55,12 +53,24 @@ within may be out of date.
 - `ocd-division/country:us/state:la/place:slidell`
 - `ocd-division/country:us/state:la/place:walker`
 - `ocd-division/country:us/state:la/place:west_monroe`
+- `ocd-division/country:us/state:ma/place:bridgewater`
+- `ocd-division/country:us/state:ma/place:carver`
 - `ocd-division/country:us/state:ma/place:hingham`
+- `ocd-division/country:us/state:ma/place:marshfield`
+- `ocd-division/country:us/state:ma/place:norton`
+- `ocd-division/country:us/state:ma/place:raynham`
+- `ocd-division/country:us/state:ma/place:wilmington`
 
 ## 2024-04-30
 
 - `ocd-division/country:us/state:ia/place:washington`
+- `ocd-division/country:us/state:ma/place:acton`
+- `ocd-division/country:us/state:ma/place:millbury`
+- `ocd-division/country:us/state:ma/place:milton`
 - `ocd-division/country:us/state:ma/place:swampscott`
+- `ocd-division/country:us/state:ma/place:westminster`
+- `ocd-division/country:us/state:ma/place:westwood`
+- `ocd-division/country:us/state:mn/county:hennepin/council_district:6`
 - `ocd-division/country:us/state:ny/cd:26`
 
 ## 2024-05-04
@@ -98,6 +108,7 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/place:brady`
 - `ocd-division/country:us/state:tx/place:breckenridge`
 - `ocd-division/country:us/state:tx/place:bridge_city`
+- `ocd-division/country:us/state:tx/place:buffalo`
 - `ocd-division/country:us/state:tx/place:burkburnett`
 - `ocd-division/country:us/state:tx/place:burnet`
 - `ocd-division/country:us/state:tx/place:caddo_mills`
@@ -114,12 +125,14 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/place:copperas_cove`
 - `ocd-division/country:us/state:tx/place:dalhart`
 - `ocd-division/country:us/state:tx/place:dallas`
+- `ocd-division/country:us/state:tx/place:decatur`
 - `ocd-division/country:us/state:tx/place:del_rio`
 - `ocd-division/country:us/state:tx/place:denver_city`
 - `ocd-division/country:us/state:tx/place:dublin`
 - `ocd-division/country:us/state:tx/place:dumas`
 - `ocd-division/country:us/state:tx/place:eastland`
 - `ocd-division/country:us/state:tx/place:electra`
+- `ocd-division/country:us/state:tx/place:fair_oaks_ranch`
 - `ocd-division/country:us/state:tx/place:falfurrias`
 - `ocd-division/country:us/state:tx/place:farmersville`
 - `ocd-division/country:us/state:tx/place:fate`
@@ -136,6 +149,7 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/place:giddings`
 - `ocd-division/country:us/state:tx/place:gladewater`
 - `ocd-division/country:us/state:tx/place:glen_rose`
+- `ocd-division/country:us/state:tx/place:grand_saline`
 - `ocd-division/country:us/state:tx/place:granite_shoals`
 - `ocd-division/country:us/state:tx/place:groesbeck`
 - `ocd-division/country:us/state:tx/place:gun_barrel_city`
@@ -151,6 +165,7 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/place:jasper`
 - `ocd-division/country:us/state:tx/place:jefferson`
 - `ocd-division/country:us/state:tx/place:kemah`
+- `ocd-division/country:us/state:tx/place:kenedy`
 - `ocd-division/country:us/state:tx/place:kermit`
 - `ocd-division/country:us/state:tx/place:kerrville`
 - `ocd-division/country:us/state:tx/place:kilgore`
@@ -174,6 +189,7 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/place:navasota`
 - `ocd-division/country:us/state:tx/place:new_boston`
 - `ocd-division/country:us/state:tx/place:olney`
+- `ocd-division/country:us/state:tx/place:onalaska`
 - `ocd-division/country:us/state:tx/place:palacios`
 - `ocd-division/country:us/state:tx/place:panhandle`
 - `ocd-division/country:us/state:tx/place:parker`
@@ -181,6 +197,9 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/place:perryton`
 - `ocd-division/country:us/state:tx/place:pleasanton`
 - `ocd-division/country:us/state:tx/place:prairie_view`
+- `ocd-division/country:us/state:tx/place:ranger`
+- `ocd-division/country:us/state:tx/place:rhome`
+- `ocd-division/country:us/state:tx/place:rio_bravo`
 - `ocd-division/country:us/state:tx/place:rowlett`
 - `ocd-division/country:us/state:tx/place:sachse`
 - `ocd-division/country:us/state:tx/place:san_angelo`
@@ -209,11 +228,31 @@ within may be out of date.
 
 - `ocd-division/country:us/state:md`
 - `ocd-division/country:us/state:ne`
+- `ocd-division/country:us/state:nj/county:essex/place:irvington`
+- `ocd-division/country:us/state:nj/county:essex/place:nutley`
+- `ocd-division/country:us/state:nj/place:keansburg`
+- `ocd-division/country:us/state:nj/place:medford_lakes`
+- `ocd-division/country:us/state:nj/place:ocean_city`
+- `ocd-division/country:us/state:nj/place:paterson`
+- `ocd-division/country:us/state:nj/place:ridgefield_park`
+- `ocd-division/country:us/state:nj/place:ventnor_city`
 - `ocd-division/country:us/state:wv`
 
 ## 2024-05-21
 
+- `ocd-division/country:us/state:az/place:goodyear`
+- `ocd-division/country:us/state:az/place:san_luis`
+- `ocd-division/country:us/state:ca/cd:20`
 - `ocd-division/country:us/state:ga`
 - `ocd-division/country:us/state:id`
 - `ocd-division/country:us/state:ky`
 - `ocd-division/country:us/state:or`
+
+## 2024-06-04
+
+- `ocd-division/country:us/district:dc`
+- `ocd-division/country:us/state:ia`
+- `ocd-division/country:us/state:mt`
+- `ocd-division/country:us/state:nj`
+- `ocd-division/country:us/state:nm`
+- `ocd-division/country:us/state:sd`

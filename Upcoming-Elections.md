@@ -8,23 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-04-23
-
-- `ocd-division/country:us/state:ma/place:groton`
-- `ocd-division/country:us/state:ma/place:wakefield`
-- `ocd-division/country:us/state:pa`
-- `ocd-division/country:us/state:sc/county:jasper`
-- `ocd-division/country:us/state:wa/county:clark/school_district:ridgefield_school_district`
-- `ocd-division/country:us/state:wa/county:douglas/school_district:eastmont_school_district`
-- `ocd-division/country:us/state:wa/county:king/school_district:kent_school_district`
-- `ocd-division/country:us/state:wa/county:king/school_district:tahoma_school_district`
-- `ocd-division/country:us/state:wa/county:kitsap/school_district:central_kitsap_school_district`
-- `ocd-division/country:us/state:wa/county:kittitas`
-- `ocd-division/country:us/state:wa/county:skagit`
-- `ocd-division/country:us/state:wa/place:camas`
-- `ocd-division/country:us/state:wa/place:enumclaw`
-- `ocd-division/country:us/state:wa/place:gig_harbor`
-
 ## 2024-04-27
 
 - `ocd-division/country:us/state:de/place:milford`
@@ -75,6 +58,8 @@ within may be out of date.
 
 ## 2024-05-04
 
+- `ocd-division/country:us/state:ma/place:charlton`
+- `ocd-division/country:us/state:ma/place:dracut`
 - `ocd-division/country:us/state:tx/county:bastrop`
 - `ocd-division/country:us/state:tx/county:bexar`
 - `ocd-division/country:us/state:tx/county:brazoria`
@@ -220,9 +205,27 @@ within may be out of date.
 - `ocd-division/country:us/state:tx/place:wylie`
 - `ocd-division/country:us/state:tx/place:yoakum`
 
+## 2024-05-06
+
+- `ocd-division/country:us/state:ma/place:lenox`
+- `ocd-division/country:us/state:ma/place:winchendon`
+
 ## 2024-05-07
 
 - `ocd-division/country:us/state:in`
+- `ocd-division/country:us/state:ks/place:haysville`
+- `ocd-division/country:us/state:ma/place:brookline`
+- `ocd-division/country:us/state:ma/place:danvers`
+- `ocd-division/country:us/state:ma/place:maynard`
+- `ocd-division/country:us/state:ma/place:north_reading`
+- `ocd-division/country:us/state:ma/place:shrewsbury`
+- `ocd-division/country:us/state:ma/place:upton`
+- `ocd-division/country:us/state:ma/place:wayland`
+- `ocd-division/country:us/state:mi/county:jackson/place:napoleon`
+- `ocd-division/country:us/state:mi/county:ogemaw`
+- `ocd-division/country:us/state:mi/county:ottawa/place:holland_charter`
+- `ocd-division/country:us/state:mi/place:kentwood`
+- `ocd-division/country:us/state:mi/place:port_huron`
 
 ## 2024-05-14
 

@@ -8,44 +8,9 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-04-27
-
-- `ocd-division/country:us/state:de/place:milford`
-- `ocd-division/country:us/state:la/parish:ascension`
-- `ocd-division/country:us/state:la/parish:beauregard`
-- `ocd-division/country:us/state:la/parish:bienville`
-- `ocd-division/country:us/state:la/parish:bossier`
-- `ocd-division/country:us/state:la/parish:claiborne`
-- `ocd-division/country:us/state:la/parish:de_soto`
-- `ocd-division/country:us/state:la/parish:iberia`
-- `ocd-division/country:us/state:la/parish:jackson`
-- `ocd-division/country:us/state:la/parish:jefferson`
-- `ocd-division/country:us/state:la/parish:jefferson_davis`
-- `ocd-division/country:us/state:la/parish:madison`
-- `ocd-division/country:us/state:la/parish:richland`
-- `ocd-division/country:us/state:la/parish:st_bernard`
-- `ocd-division/country:us/state:la/parish:st_james`
-- `ocd-division/country:us/state:la/parish:st_john_the_baptist`
-- `ocd-division/country:us/state:la/parish:st_martin`
-- `ocd-division/country:us/state:la/parish:vermilion`
-- `ocd-division/country:us/state:la/parish:webster`
-- `ocd-division/country:us/state:la/parish:west_feliciana`
-- `ocd-division/country:us/state:la/parish:winn`
-- `ocd-division/country:us/state:la/place:natchitoches`
-- `ocd-division/country:us/state:la/place:shreveport`
-- `ocd-division/country:us/state:la/place:slidell`
-- `ocd-division/country:us/state:la/place:walker`
-- `ocd-division/country:us/state:la/place:west_monroe`
-- `ocd-division/country:us/state:ma/place:bridgewater`
-- `ocd-division/country:us/state:ma/place:carver`
-- `ocd-division/country:us/state:ma/place:hingham`
-- `ocd-division/country:us/state:ma/place:marshfield`
-- `ocd-division/country:us/state:ma/place:norton`
-- `ocd-division/country:us/state:ma/place:raynham`
-- `ocd-division/country:us/state:ma/place:wilmington`
-
 ## 2024-04-30
 
+- `ocd-division/country:us/state:al/sldl:27`
 - `ocd-division/country:us/state:ia/place:washington`
 - `ocd-division/country:us/state:ma/place:acton`
 - `ocd-division/country:us/state:ma/place:millbury`
@@ -55,6 +20,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:westwood`
 - `ocd-division/country:us/state:mn/county:hennepin/council_district:6`
 - `ocd-division/country:us/state:ny/cd:26`
+- `ocd-division/country:us/state:sd/place:sioux_falls`
 
 ## 2024-05-04
 
@@ -207,6 +173,8 @@ within may be out of date.
 
 ## 2024-05-06
 
+- `ocd-division/country:us/state:ma/place:adams`
+- `ocd-division/country:us/state:ma/place:groveland`
 - `ocd-division/country:us/state:ma/place:lenox`
 - `ocd-division/country:us/state:ma/place:winchendon`
 
@@ -218,6 +186,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:danvers`
 - `ocd-division/country:us/state:ma/place:maynard`
 - `ocd-division/country:us/state:ma/place:north_reading`
+- `ocd-division/country:us/state:ma/place:shirley`
 - `ocd-division/country:us/state:ma/place:shrewsbury`
 - `ocd-division/country:us/state:ma/place:upton`
 - `ocd-division/country:us/state:ma/place:wayland`
@@ -225,13 +194,43 @@ within may be out of date.
 - `ocd-division/country:us/state:mi/county:ogemaw`
 - `ocd-division/country:us/state:mi/county:ottawa/place:holland_charter`
 - `ocd-division/country:us/state:mi/place:kentwood`
+- `ocd-division/country:us/state:mi/place:lansing`
+- `ocd-division/country:us/state:mi/place:muskegon_heights`
 - `ocd-division/country:us/state:mi/place:port_huron`
+
+## 2024-05-11
+
+- `ocd-division/country:us/state:ma/place:berkley`
+- `ocd-division/country:us/state:ma/place:littleton`
+- `ocd-division/country:us/state:ma/place:mashpee`
+
+## 2024-05-13
+
+- `ocd-division/country:us/state:ma/place:georgetown`
+- `ocd-division/country:us/state:ma/place:holden`
+- `ocd-division/country:us/state:ma/place:hudson`
+- `ocd-division/country:us/state:ma/place:lancaster`
+- `ocd-division/country:us/state:ma/place:millis`
+- `ocd-division/country:us/state:ma/place:paxton`
+- `ocd-division/country:us/state:ma/place:rutland`
+- `ocd-division/country:us/state:ma/place:sterling`
 
 ## 2024-05-14
 
+- `ocd-division/country:us/state:ma/place:ayer`
+- `ocd-division/country:us/state:ma/place:dennis`
+- `ocd-division/country:us/state:ma/place:great_barrington`
+- `ocd-division/country:us/state:ma/place:hopedale`
+- `ocd-division/country:us/state:ma/place:newbury`
+- `ocd-division/country:us/state:ma/place:northborough`
+- `ocd-division/country:us/state:ma/place:salisbury`
+- `ocd-division/country:us/state:ma/place:williamstown`
 - `ocd-division/country:us/state:md`
 - `ocd-division/country:us/state:ne`
+- `ocd-division/country:us/state:nj/county:essex/place:belleville`
+- `ocd-division/country:us/state:nj/county:essex/place:city_of_orange`
 - `ocd-division/country:us/state:nj/county:essex/place:irvington`
+- `ocd-division/country:us/state:nj/county:essex/place:montclair`
 - `ocd-division/country:us/state:nj/county:essex/place:nutley`
 - `ocd-division/country:us/state:nj/place:keansburg`
 - `ocd-division/country:us/state:nj/place:medford_lakes`
@@ -249,6 +248,8 @@ within may be out of date.
 - `ocd-division/country:us/state:ga`
 - `ocd-division/country:us/state:id`
 - `ocd-division/country:us/state:ky`
+- `ocd-division/country:us/state:ma/place:auburn`
+- `ocd-division/country:us/state:ma/place:oxford`
 - `ocd-division/country:us/state:or`
 
 ## 2024-06-04

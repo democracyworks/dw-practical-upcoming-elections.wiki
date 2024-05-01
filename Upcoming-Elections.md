@@ -11,6 +11,7 @@ within may be out of date.
 ## 2024-04-30
 
 - `ocd-division/country:us/state:al/sldl:27`
+- `ocd-division/country:us/state:fl/place:miami_lakes`
 - `ocd-division/country:us/state:ia/place:washington`
 - `ocd-division/country:us/state:ma/place:acton`
 - `ocd-division/country:us/state:ma/place:millbury`
@@ -26,6 +27,7 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ma/place:charlton`
 - `ocd-division/country:us/state:ma/place:dracut`
+- `ocd-division/country:us/state:ma/place:weston`
 - `ocd-division/country:us/state:tx/county:bastrop`
 - `ocd-division/country:us/state:tx/county:bexar`
 - `ocd-division/country:us/state:tx/county:brazoria`
@@ -174,12 +176,16 @@ within may be out of date.
 ## 2024-05-06
 
 - `ocd-division/country:us/state:ma/place:adams`
+- `ocd-division/country:us/state:ma/place:deerfield`
+- `ocd-division/country:us/state:ma/place:foxborough`
 - `ocd-division/country:us/state:ma/place:groveland`
 - `ocd-division/country:us/state:ma/place:lenox`
+- `ocd-division/country:us/state:ma/place:webster`
 - `ocd-division/country:us/state:ma/place:winchendon`
 
 ## 2024-05-07
 
+- `ocd-division/country:us/state:ca/county:contra_costa/school_district:san_ramon_valley_unified`
 - `ocd-division/country:us/state:in`
 - `ocd-division/country:us/state:ks/place:haysville`
 - `ocd-division/country:us/state:ma/place:brookline`
@@ -189,6 +195,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:shirley`
 - `ocd-division/country:us/state:ma/place:shrewsbury`
 - `ocd-division/country:us/state:ma/place:upton`
+- `ocd-division/country:us/state:ma/place:wareham`
 - `ocd-division/country:us/state:ma/place:wayland`
 - `ocd-division/country:us/state:mi/county:jackson/place:napoleon`
 - `ocd-division/country:us/state:mi/county:ogemaw`
@@ -197,6 +204,11 @@ within may be out of date.
 - `ocd-division/country:us/state:mi/place:lansing`
 - `ocd-division/country:us/state:mi/place:muskegon_heights`
 - `ocd-division/country:us/state:mi/place:port_huron`
+
+## 2024-05-09
+
+- `ocd-division/country:us/state:ma/place:sandwich`
+- `ocd-division/country:us/state:ma/place:topsfield`
 
 ## 2024-05-11
 
@@ -227,6 +239,10 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:williamstown`
 - `ocd-division/country:us/state:md`
 - `ocd-division/country:us/state:ne`
+- `ocd-division/country:us/state:nh/place:chester`
+- `ocd-division/country:us/state:nh/place:hanover`
+- `ocd-division/country:us/state:nh/place:newport`
+- `ocd-division/country:us/state:nh/place:peterborough`
 - `ocd-division/country:us/state:nj/county:essex/place:belleville`
 - `ocd-division/country:us/state:nj/county:essex/place:city_of_orange`
 - `ocd-division/country:us/state:nj/county:essex/place:irvington`

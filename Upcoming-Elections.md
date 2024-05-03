@@ -8,21 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-04-30
-
-- `ocd-division/country:us/state:al/sldl:27`
-- `ocd-division/country:us/state:fl/place:miami_lakes`
-- `ocd-division/country:us/state:ia/place:washington`
-- `ocd-division/country:us/state:ma/place:acton`
-- `ocd-division/country:us/state:ma/place:millbury`
-- `ocd-division/country:us/state:ma/place:milton`
-- `ocd-division/country:us/state:ma/place:swampscott`
-- `ocd-division/country:us/state:ma/place:westminster`
-- `ocd-division/country:us/state:ma/place:westwood`
-- `ocd-division/country:us/state:mn/county:hennepin/council_district:6`
-- `ocd-division/country:us/state:ny/cd:26`
-- `ocd-division/country:us/state:sd/place:sioux_falls`
-
 ## 2024-05-04
 
 - `ocd-division/country:us/state:ma/place:charlton`
@@ -180,6 +165,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:foxborough`
 - `ocd-division/country:us/state:ma/place:groveland`
 - `ocd-division/country:us/state:ma/place:lenox`
+- `ocd-division/country:us/state:ma/place:merrimac`
 - `ocd-division/country:us/state:ma/place:webster`
 - `ocd-division/country:us/state:ma/place:winchendon`
 
@@ -191,12 +177,15 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:brookline`
 - `ocd-division/country:us/state:ma/place:danvers`
 - `ocd-division/country:us/state:ma/place:maynard`
+- `ocd-division/country:us/state:ma/place:norfolk`
 - `ocd-division/country:us/state:ma/place:north_reading`
 - `ocd-division/country:us/state:ma/place:shirley`
 - `ocd-division/country:us/state:ma/place:shrewsbury`
 - `ocd-division/country:us/state:ma/place:upton`
 - `ocd-division/country:us/state:ma/place:wareham`
 - `ocd-division/country:us/state:ma/place:wayland`
+- `ocd-division/country:us/state:ma/place:westford`
+- `ocd-division/country:us/state:md/place:havre_de_grace`
 - `ocd-division/country:us/state:mi/county:jackson/place:napoleon`
 - `ocd-division/country:us/state:mi/county:ogemaw`
 - `ocd-division/country:us/state:mi/county:ottawa/place:holland_charter`
@@ -212,6 +201,7 @@ within may be out of date.
 
 ## 2024-05-11
 
+- `ocd-division/country:us/state:de/place:georgetown`
 - `ocd-division/country:us/state:ma/place:berkley`
 - `ocd-division/country:us/state:ma/place:littleton`
 - `ocd-division/country:us/state:ma/place:mashpee`
@@ -231,11 +221,16 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ma/place:ayer`
 - `ocd-division/country:us/state:ma/place:dennis`
+- `ocd-division/country:us/state:ma/place:douglas`
 - `ocd-division/country:us/state:ma/place:great_barrington`
 - `ocd-division/country:us/state:ma/place:hopedale`
+- `ocd-division/country:us/state:ma/place:mansfield`
+- `ocd-division/country:us/state:ma/place:mendon`
 - `ocd-division/country:us/state:ma/place:newbury`
 - `ocd-division/country:us/state:ma/place:northborough`
 - `ocd-division/country:us/state:ma/place:salisbury`
+- `ocd-division/country:us/state:ma/place:southwick`
+- `ocd-division/country:us/state:ma/place:spencer`
 - `ocd-division/country:us/state:ma/place:williamstown`
 - `ocd-division/country:us/state:md`
 - `ocd-division/country:us/state:ne`

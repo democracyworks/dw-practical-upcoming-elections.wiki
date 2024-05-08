@@ -8,17 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-05-06
-
-- `ocd-division/country:us/state:ma/place:adams`
-- `ocd-division/country:us/state:ma/place:deerfield`
-- `ocd-division/country:us/state:ma/place:foxborough`
-- `ocd-division/country:us/state:ma/place:groveland`
-- `ocd-division/country:us/state:ma/place:lenox`
-- `ocd-division/country:us/state:ma/place:merrimac`
-- `ocd-division/country:us/state:ma/place:webster`
-- `ocd-division/country:us/state:ma/place:winchendon`
-
 ## 2024-05-07
 
 - `ocd-division/country:us/state:ca/county:contra_costa/school_district:san_ramon_valley_unified`
@@ -29,6 +18,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:maynard`
 - `ocd-division/country:us/state:ma/place:norfolk`
 - `ocd-division/country:us/state:ma/place:north_reading`
+- `ocd-division/country:us/state:ma/place:rockport`
 - `ocd-division/country:us/state:ma/place:shirley`
 - `ocd-division/country:us/state:ma/place:shrewsbury`
 - `ocd-division/country:us/state:ma/place:upton`
@@ -58,10 +48,12 @@ within may be out of date.
 
 ## 2024-05-13
 
+- `ocd-division/country:us/state:ma/place:bolton`
 - `ocd-division/country:us/state:ma/place:georgetown`
 - `ocd-division/country:us/state:ma/place:holden`
 - `ocd-division/country:us/state:ma/place:hudson`
 - `ocd-division/country:us/state:ma/place:lancaster`
+- `ocd-division/country:us/state:ma/place:lee`
 - `ocd-division/country:us/state:ma/place:millis`
 - `ocd-division/country:us/state:ma/place:paxton`
 - `ocd-division/country:us/state:ma/place:rutland`
@@ -78,7 +70,9 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:mendon`
 - `ocd-division/country:us/state:ma/place:newbury`
 - `ocd-division/country:us/state:ma/place:northborough`
+- `ocd-division/country:us/state:ma/place:rowley`
 - `ocd-division/country:us/state:ma/place:salisbury`
+- `ocd-division/country:us/state:ma/place:southborough`
 - `ocd-division/country:us/state:ma/place:southwick`
 - `ocd-division/country:us/state:ma/place:spencer`
 - `ocd-division/country:us/state:ma/place:williamstown`
@@ -101,6 +95,31 @@ within may be out of date.
 - `ocd-division/country:us/state:nj/place:ventnor_city`
 - `ocd-division/country:us/state:wv`
 
+## 2024-05-17
+
+- `ocd-division/country:us/state:ma/place:marion`
+
+## 2024-05-18
+
+- `ocd-division/country:us/state:ma/place:acushnet`
+- `ocd-division/country:us/state:ma/place:east_bridgewater`
+- `ocd-division/country:us/state:ma/place:halifax`
+- `ocd-division/country:us/state:ma/place:hanover`
+- `ocd-division/country:us/state:ma/place:hanson`
+- `ocd-division/country:us/state:ma/place:pembroke`
+- `ocd-division/country:us/state:ma/place:plymouth`
+- `ocd-division/country:us/state:ma/place:scituate`
+- `ocd-division/country:us/state:ma/place:whitman`
+- `ocd-division/country:us/state:ma/place:wilbraham`
+
+## 2024-05-20
+
+- `ocd-division/country:us/state:ma/place:belchertown`
+- `ocd-division/country:us/state:ma/place:granby`
+- `ocd-division/country:us/state:ma/place:hopkinton`
+- `ocd-division/country:us/state:ma/place:hull`
+- `ocd-division/country:us/state:ma/place:templeton`
+
 ## 2024-05-21
 
 - `ocd-division/country:us/state:az/place:goodyear`
@@ -110,8 +129,29 @@ within may be out of date.
 - `ocd-division/country:us/state:id`
 - `ocd-division/country:us/state:ky`
 - `ocd-division/country:us/state:ma/place:auburn`
+- `ocd-division/country:us/state:ma/place:boxborough`
+- `ocd-division/country:us/state:ma/place:boxford`
+- `ocd-division/country:us/state:ma/place:eastham`
+- `ocd-division/country:us/state:ma/place:falmouth`
+- `ocd-division/country:us/state:ma/place:grafton`
+- `ocd-division/country:us/state:ma/place:holliston`
+- `ocd-division/country:us/state:ma/place:ipswich`
+- `ocd-division/country:us/state:ma/place:manchester-by-the-sea`
+- `ocd-division/country:us/state:ma/place:mattapoisett`
+- `ocd-division/country:us/state:ma/place:middleton`
+- `ocd-division/country:us/state:ma/place:nantucket`
+- `ocd-division/country:us/state:ma/place:northbridge`
+- `ocd-division/country:us/state:ma/place:orleans`
 - `ocd-division/country:us/state:ma/place:oxford`
+- `ocd-division/country:us/state:ma/place:sharon`
+- `ocd-division/country:us/state:ma/place:tyngsborough`
+- `ocd-division/country:us/state:ma/place:uxbridge`
+- `ocd-division/country:us/state:ma/place:yarmouth`
 - `ocd-division/country:us/state:or`
+
+## 2024-05-22
+
+- `ocd-division/country:us/state:ma/place:rochester`
 
 ## 2024-06-04
 

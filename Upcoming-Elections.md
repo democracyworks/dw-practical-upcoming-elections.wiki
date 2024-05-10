@@ -8,32 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-05-07
-
-- `ocd-division/country:us/state:ca/county:contra_costa/school_district:san_ramon_valley_unified`
-- `ocd-division/country:us/state:in`
-- `ocd-division/country:us/state:ks/place:haysville`
-- `ocd-division/country:us/state:ma/place:brookline`
-- `ocd-division/country:us/state:ma/place:danvers`
-- `ocd-division/country:us/state:ma/place:maynard`
-- `ocd-division/country:us/state:ma/place:norfolk`
-- `ocd-division/country:us/state:ma/place:north_reading`
-- `ocd-division/country:us/state:ma/place:rockport`
-- `ocd-division/country:us/state:ma/place:shirley`
-- `ocd-division/country:us/state:ma/place:shrewsbury`
-- `ocd-division/country:us/state:ma/place:upton`
-- `ocd-division/country:us/state:ma/place:wareham`
-- `ocd-division/country:us/state:ma/place:wayland`
-- `ocd-division/country:us/state:ma/place:westford`
-- `ocd-division/country:us/state:md/place:havre_de_grace`
-- `ocd-division/country:us/state:mi/county:jackson/place:napoleon`
-- `ocd-division/country:us/state:mi/county:ogemaw`
-- `ocd-division/country:us/state:mi/county:ottawa/place:holland_charter`
-- `ocd-division/country:us/state:mi/place:kentwood`
-- `ocd-division/country:us/state:mi/place:lansing`
-- `ocd-division/country:us/state:mi/place:muskegon_heights`
-- `ocd-division/country:us/state:mi/place:port_huron`
-
 ## 2024-05-09
 
 - `ocd-division/country:us/state:ma/place:sandwich`
@@ -61,6 +35,7 @@ within may be out of date.
 
 ## 2024-05-14
 
+- `ocd-division/country:us/state:ak/borough:anchorage`
 - `ocd-division/country:us/state:ma/place:ayer`
 - `ocd-division/country:us/state:ma/place:dennis`
 - `ocd-division/country:us/state:ma/place:douglas`
@@ -77,6 +52,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:spencer`
 - `ocd-division/country:us/state:ma/place:williamstown`
 - `ocd-division/country:us/state:md`
+- `ocd-division/country:us/state:nc`
 - `ocd-division/country:us/state:ne`
 - `ocd-division/country:us/state:nh/place:chester`
 - `ocd-division/country:us/state:nh/place:hanover`
@@ -153,11 +129,39 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ma/place:rochester`
 
+## 2024-05-28
+
+- `ocd-division/country:us/state:sc/county:hampton`
+
+## 2024-06-01
+
+- `ocd-division/country:us/state:ma/place:walpole`
+
 ## 2024-06-04
 
 - `ocd-division/country:us/district:dc`
 - `ocd-division/country:us/state:ia`
+- `ocd-division/country:us/state:ma/place:east_longmeadow`
+- `ocd-division/country:us/state:ma/place:west_boylston`
 - `ocd-division/country:us/state:mt`
 - `ocd-division/country:us/state:nj`
 - `ocd-division/country:us/state:nm`
 - `ocd-division/country:us/state:sd`
+
+## 2024-06-10
+
+- `ocd-division/country:us/state:ma/place:dudley`
+
+## 2024-06-11
+
+- `ocd-division/country:us/state:ma/place:monson`
+- `ocd-division/country:us/state:ma/place:palmer_town`
+- `ocd-division/country:us/state:ma/place:southbridge_town`
+- `ocd-division/country:us/state:me`
+- `ocd-division/country:us/state:nv`
+- `ocd-division/country:us/state:oh/cd:6`
+- `ocd-division/country:us/state:sc`
+
+## 2024-06-17
+
+- `ocd-division/country:us/state:ma/place:belchertown`

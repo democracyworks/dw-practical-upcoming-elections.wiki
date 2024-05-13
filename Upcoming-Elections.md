@@ -8,18 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-05-09
-
-- `ocd-division/country:us/state:ma/place:sandwich`
-- `ocd-division/country:us/state:ma/place:topsfield`
-
-## 2024-05-11
-
-- `ocd-division/country:us/state:de/place:georgetown`
-- `ocd-division/country:us/state:ma/place:berkley`
-- `ocd-division/country:us/state:ma/place:littleton`
-- `ocd-division/country:us/state:ma/place:mashpee`
-
 ## 2024-05-13
 
 - `ocd-division/country:us/state:ma/place:bolton`

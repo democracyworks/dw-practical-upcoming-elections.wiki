@@ -8,19 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-05-13
-
-- `ocd-division/country:us/state:ma/place:bolton`
-- `ocd-division/country:us/state:ma/place:georgetown`
-- `ocd-division/country:us/state:ma/place:holden`
-- `ocd-division/country:us/state:ma/place:hudson`
-- `ocd-division/country:us/state:ma/place:lancaster`
-- `ocd-division/country:us/state:ma/place:lee`
-- `ocd-division/country:us/state:ma/place:millis`
-- `ocd-division/country:us/state:ma/place:paxton`
-- `ocd-division/country:us/state:ma/place:rutland`
-- `ocd-division/country:us/state:ma/place:sterling`
-
 ## 2024-05-14
 
 - `ocd-division/country:us/state:ak/borough:anchorage`
@@ -40,6 +27,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:spencer`
 - `ocd-division/country:us/state:ma/place:williamstown`
 - `ocd-division/country:us/state:md`
+- `ocd-division/country:us/state:mn/county:hennepin/council_district:6`
 - `ocd-division/country:us/state:nc`
 - `ocd-division/country:us/state:ne`
 - `ocd-division/country:us/state:nh/place:chester`
@@ -59,6 +47,10 @@ within may be out of date.
 - `ocd-division/country:us/state:nj/place:ventnor_city`
 - `ocd-division/country:us/state:wv`
 
+## 2024-05-16
+
+- `ocd-division/country:us/state:ma/place:chatham`
+
 ## 2024-05-17
 
 - `ocd-division/country:us/state:ma/place:marion`
@@ -70,9 +62,13 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:halifax`
 - `ocd-division/country:us/state:ma/place:hanover`
 - `ocd-division/country:us/state:ma/place:hanson`
+- `ocd-division/country:us/state:ma/place:kingston`
+- `ocd-division/country:us/state:ma/place:lunenburg`
+- `ocd-division/country:us/state:ma/place:norwell`
 - `ocd-division/country:us/state:ma/place:pembroke`
 - `ocd-division/country:us/state:ma/place:plymouth`
 - `ocd-division/country:us/state:ma/place:scituate`
+- `ocd-division/country:us/state:ma/place:stow`
 - `ocd-division/country:us/state:ma/place:whitman`
 - `ocd-division/country:us/state:ma/place:wilbraham`
 
@@ -119,6 +115,8 @@ within may be out of date.
 
 ## 2024-05-28
 
+- `ocd-division/country:us/state:ma/place:brewster`
+- `ocd-division/country:us/state:ma/place:sutton`
 - `ocd-division/country:us/state:sc/county:hampton`
 
 ## 2024-06-01
@@ -134,14 +132,17 @@ within may be out of date.
 - `ocd-division/country:us/state:mt`
 - `ocd-division/country:us/state:nj`
 - `ocd-division/country:us/state:nm`
+- `ocd-division/country:us/state:ri/place:cranston`
 - `ocd-division/country:us/state:sd`
 
 ## 2024-06-10
 
+- `ocd-division/country:us/state:ma/place:clinton`
 - `ocd-division/country:us/state:ma/place:dudley`
 
 ## 2024-06-11
 
+- `ocd-division/country:us/state:ma/place:longmeadow`
 - `ocd-division/country:us/state:ma/place:monson`
 - `ocd-division/country:us/state:ma/place:palmer_town`
 - `ocd-division/country:us/state:ma/place:southbridge_town`

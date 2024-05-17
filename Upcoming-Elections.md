@@ -8,45 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-05-14
-
-- `ocd-division/country:us/state:ak/borough:anchorage`
-- `ocd-division/country:us/state:ma/place:ayer`
-- `ocd-division/country:us/state:ma/place:dennis`
-- `ocd-division/country:us/state:ma/place:douglas`
-- `ocd-division/country:us/state:ma/place:great_barrington`
-- `ocd-division/country:us/state:ma/place:hopedale`
-- `ocd-division/country:us/state:ma/place:mansfield`
-- `ocd-division/country:us/state:ma/place:mendon`
-- `ocd-division/country:us/state:ma/place:newbury`
-- `ocd-division/country:us/state:ma/place:northborough`
-- `ocd-division/country:us/state:ma/place:rowley`
-- `ocd-division/country:us/state:ma/place:salisbury`
-- `ocd-division/country:us/state:ma/place:southborough`
-- `ocd-division/country:us/state:ma/place:southwick`
-- `ocd-division/country:us/state:ma/place:spencer`
-- `ocd-division/country:us/state:ma/place:williamstown`
-- `ocd-division/country:us/state:md`
-- `ocd-division/country:us/state:mn/county:hennepin/council_district:6`
-- `ocd-division/country:us/state:nc`
-- `ocd-division/country:us/state:ne`
-- `ocd-division/country:us/state:nh/place:chester`
-- `ocd-division/country:us/state:nh/place:hanover`
-- `ocd-division/country:us/state:nh/place:newport`
-- `ocd-division/country:us/state:nh/place:peterborough`
-- `ocd-division/country:us/state:nj/county:essex/place:belleville`
-- `ocd-division/country:us/state:nj/county:essex/place:city_of_orange`
-- `ocd-division/country:us/state:nj/county:essex/place:irvington`
-- `ocd-division/country:us/state:nj/county:essex/place:montclair`
-- `ocd-division/country:us/state:nj/county:essex/place:nutley`
-- `ocd-division/country:us/state:nj/place:keansburg`
-- `ocd-division/country:us/state:nj/place:medford_lakes`
-- `ocd-division/country:us/state:nj/place:ocean_city`
-- `ocd-division/country:us/state:nj/place:paterson`
-- `ocd-division/country:us/state:nj/place:ridgefield_park`
-- `ocd-division/country:us/state:nj/place:ventnor_city`
-- `ocd-division/country:us/state:wv`
-
 ## 2024-05-16
 
 - `ocd-division/country:us/state:ma/place:chatham`
@@ -154,3 +115,8 @@ within may be out of date.
 ## 2024-06-17
 
 - `ocd-division/country:us/state:ma/place:belchertown`
+
+## 2024-06-18
+
+- `ocd-division/country:us/state:ok`
+- `ocd-division/country:us/state:va`

@@ -8,34 +8,10 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-05-16
-
-- `ocd-division/country:us/state:ma/place:chatham`
-
-## 2024-05-17
-
-- `ocd-division/country:us/state:ma/place:marion`
-
-## 2024-05-18
-
-- `ocd-division/country:us/state:ma/place:acushnet`
-- `ocd-division/country:us/state:ma/place:east_bridgewater`
-- `ocd-division/country:us/state:ma/place:halifax`
-- `ocd-division/country:us/state:ma/place:hanover`
-- `ocd-division/country:us/state:ma/place:hanson`
-- `ocd-division/country:us/state:ma/place:kingston`
-- `ocd-division/country:us/state:ma/place:lunenburg`
-- `ocd-division/country:us/state:ma/place:norwell`
-- `ocd-division/country:us/state:ma/place:pembroke`
-- `ocd-division/country:us/state:ma/place:plymouth`
-- `ocd-division/country:us/state:ma/place:scituate`
-- `ocd-division/country:us/state:ma/place:stow`
-- `ocd-division/country:us/state:ma/place:whitman`
-- `ocd-division/country:us/state:ma/place:wilbraham`
-
 ## 2024-05-20
 
 - `ocd-division/country:us/state:ma/place:belchertown`
+- `ocd-division/country:us/state:ma/place:dover`
 - `ocd-division/country:us/state:ma/place:granby`
 - `ocd-division/country:us/state:ma/place:hopkinton`
 - `ocd-division/country:us/state:ma/place:hull`
@@ -49,17 +25,23 @@ within may be out of date.
 - `ocd-division/country:us/state:ga`
 - `ocd-division/country:us/state:id`
 - `ocd-division/country:us/state:ky`
+- `ocd-division/country:us/state:ma/place:ashland`
 - `ocd-division/country:us/state:ma/place:auburn`
+- `ocd-division/country:us/state:ma/place:bourne`
 - `ocd-division/country:us/state:ma/place:boxborough`
 - `ocd-division/country:us/state:ma/place:boxford`
 - `ocd-division/country:us/state:ma/place:eastham`
 - `ocd-division/country:us/state:ma/place:falmouth`
 - `ocd-division/country:us/state:ma/place:grafton`
+- `ocd-division/country:us/state:ma/place:hadley`
+- `ocd-division/country:us/state:ma/place:harwich`
 - `ocd-division/country:us/state:ma/place:holliston`
 - `ocd-division/country:us/state:ma/place:ipswich`
 - `ocd-division/country:us/state:ma/place:manchester-by-the-sea`
 - `ocd-division/country:us/state:ma/place:mattapoisett`
+- `ocd-division/country:us/state:ma/place:medway`
 - `ocd-division/country:us/state:ma/place:middleton`
+- `ocd-division/country:us/state:ma/place:montague`
 - `ocd-division/country:us/state:ma/place:nantucket`
 - `ocd-division/country:us/state:ma/place:northbridge`
 - `ocd-division/country:us/state:ma/place:orleans`
@@ -90,6 +72,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ia`
 - `ocd-division/country:us/state:ma/place:east_longmeadow`
 - `ocd-division/country:us/state:ma/place:west_boylston`
+- `ocd-division/country:us/state:md/place:frostburg`
 - `ocd-division/country:us/state:mt`
 - `ocd-division/country:us/state:nj`
 - `ocd-division/country:us/state:nm`
@@ -103,6 +86,7 @@ within may be out of date.
 
 ## 2024-06-11
 
+- `ocd-division/country:us/state:ma/place:franklin`
 - `ocd-division/country:us/state:ma/place:longmeadow`
 - `ocd-division/country:us/state:ma/place:monson`
 - `ocd-division/country:us/state:ma/place:palmer_town`

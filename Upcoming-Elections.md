@@ -8,45 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-05-21
-
-- `ocd-division/country:us/state:az/place:goodyear`
-- `ocd-division/country:us/state:az/place:san_luis`
-- `ocd-division/country:us/state:ca/cd:20`
-- `ocd-division/country:us/state:ga`
-- `ocd-division/country:us/state:id`
-- `ocd-division/country:us/state:ky`
-- `ocd-division/country:us/state:ma/place:ashland`
-- `ocd-division/country:us/state:ma/place:auburn`
-- `ocd-division/country:us/state:ma/place:bourne`
-- `ocd-division/country:us/state:ma/place:boxborough`
-- `ocd-division/country:us/state:ma/place:boxford`
-- `ocd-division/country:us/state:ma/place:eastham`
-- `ocd-division/country:us/state:ma/place:falmouth`
-- `ocd-division/country:us/state:ma/place:grafton`
-- `ocd-division/country:us/state:ma/place:hadley`
-- `ocd-division/country:us/state:ma/place:harwich`
-- `ocd-division/country:us/state:ma/place:holliston`
-- `ocd-division/country:us/state:ma/place:ipswich`
-- `ocd-division/country:us/state:ma/place:manchester-by-the-sea`
-- `ocd-division/country:us/state:ma/place:mattapoisett`
-- `ocd-division/country:us/state:ma/place:medway`
-- `ocd-division/country:us/state:ma/place:middleton`
-- `ocd-division/country:us/state:ma/place:montague`
-- `ocd-division/country:us/state:ma/place:nantucket`
-- `ocd-division/country:us/state:ma/place:northbridge`
-- `ocd-division/country:us/state:ma/place:orleans`
-- `ocd-division/country:us/state:ma/place:oxford`
-- `ocd-division/country:us/state:ma/place:sharon`
-- `ocd-division/country:us/state:ma/place:tyngsborough`
-- `ocd-division/country:us/state:ma/place:uxbridge`
-- `ocd-division/country:us/state:ma/place:yarmouth`
-- `ocd-division/country:us/state:or`
-
-## 2024-05-22
-
-- `ocd-division/country:us/state:ma/place:rochester`
-
 ## 2024-05-28
 
 - `ocd-division/country:us/state:ma/place:brewster`
@@ -83,6 +44,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:palmer_town`
 - `ocd-division/country:us/state:ma/place:southbridge_town`
 - `ocd-division/country:us/state:me`
+- `ocd-division/country:us/state:nd`
 - `ocd-division/country:us/state:nv`
 - `ocd-division/country:us/state:oh/cd:6`
 - `ocd-division/country:us/state:sc`

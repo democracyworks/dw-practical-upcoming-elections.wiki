@@ -8,14 +8,11 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-06-01
-
-- `ocd-division/country:us/state:ma/place:walpole`
-
 ## 2024-06-04
 
 - `ocd-division/country:us/district:dc`
 - `ocd-division/country:us/state:ia`
+- `ocd-division/country:us/state:ma/place:bellingham`
 - `ocd-division/country:us/state:ma/place:east_longmeadow`
 - `ocd-division/country:us/state:ma/place:west_boylston`
 - `ocd-division/country:us/state:md/place:frostburg`
@@ -33,7 +30,9 @@ within may be out of date.
 ## 2024-06-11
 
 - `ocd-division/country:us/state:ma/place:franklin`
+- `ocd-division/country:us/state:ma/place:leicester`
 - `ocd-division/country:us/state:ma/place:longmeadow`
+- `ocd-division/country:us/state:ma/place:marblehead`
 - `ocd-division/country:us/state:ma/place:monson`
 - `ocd-division/country:us/state:ma/place:palmer_town`
 - `ocd-division/country:us/state:ma/place:southbridge_town`
@@ -42,6 +41,7 @@ within may be out of date.
 - `ocd-division/country:us/state:nv`
 - `ocd-division/country:us/state:oh/cd:6`
 - `ocd-division/country:us/state:sc`
+- `ocd-division/country:us/state:wv/place:martinsburg`
 
 ## 2024-06-17
 
@@ -55,5 +55,4 @@ within may be out of date.
 ## 2024-06-25
 
 - `ocd-division/country:us/state:co`
-- `ocd-division/country:us/state:ny`
 - `ocd-division/country:us/state:ut`

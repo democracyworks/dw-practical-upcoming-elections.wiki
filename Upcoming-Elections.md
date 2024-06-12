@@ -8,13 +8,9 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-06-10
-
-- `ocd-division/country:us/state:ma/place:clinton`
-- `ocd-division/country:us/state:ma/place:dudley`
-
 ## 2024-06-11
 
+- `ocd-division/country:us/state:ma/place:agawam_town`
 - `ocd-division/country:us/state:ma/place:franklin`
 - `ocd-division/country:us/state:ma/place:leicester`
 - `ocd-division/country:us/state:ma/place:longmeadow`

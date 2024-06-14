@@ -8,22 +8,31 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-06-11
+## 2024-06-15
 
-- `ocd-division/country:us/state:ma/place:agawam_town`
-- `ocd-division/country:us/state:ma/place:franklin`
-- `ocd-division/country:us/state:ma/place:leicester`
-- `ocd-division/country:us/state:ma/place:longmeadow`
-- `ocd-division/country:us/state:ma/place:marblehead`
-- `ocd-division/country:us/state:ma/place:monson`
-- `ocd-division/country:us/state:ma/place:palmer_town`
-- `ocd-division/country:us/state:ma/place:southbridge_town`
-- `ocd-division/country:us/state:me`
-- `ocd-division/country:us/state:nd`
-- `ocd-division/country:us/state:nv`
-- `ocd-division/country:us/state:oh/cd:6`
-- `ocd-division/country:us/state:sc`
-- `ocd-division/country:us/state:wv/place:martinsburg`
+- `ocd-division/country:us/state:tx/county:bexar`
+- `ocd-division/country:us/state:tx/county:cameron`
+- `ocd-division/country:us/state:tx/county:ellis`
+- `ocd-division/country:us/state:tx/county:harris`
+- `ocd-division/country:us/state:tx/county:lubbock`
+- `ocd-division/country:us/state:tx/county:nueces`
+- `ocd-division/country:us/state:tx/place:allen`
+- `ocd-division/country:us/state:tx/place:angleton`
+- `ocd-division/country:us/state:tx/place:anna`
+- `ocd-division/country:us/state:tx/place:conroe`
+- `ocd-division/country:us/state:tx/place:copperas_cove`
+- `ocd-division/country:us/state:tx/place:del_rio`
+- `ocd-division/country:us/state:tx/place:euless`
+- `ocd-division/country:us/state:tx/place:fate`
+- `ocd-division/country:us/state:tx/place:kennedale`
+- `ocd-division/country:us/state:tx/place:leander`
+- `ocd-division/country:us/state:tx/place:lewisville`
+- `ocd-division/country:us/state:tx/place:north_richland_hills`
+- `ocd-division/country:us/state:tx/place:palmview`
+- `ocd-division/country:us/state:tx/place:progreso`
+- `ocd-division/country:us/state:tx/place:rosenberg`
+- `ocd-division/country:us/state:tx/place:san_angelo`
+- `ocd-division/country:us/state:tx/place:yoakum`
 
 ## 2024-06-17
 
@@ -31,6 +40,7 @@ within may be out of date.
 
 ## 2024-06-18
 
+- `ocd-division/country:us/state:mo/place:willard`
 - `ocd-division/country:us/state:ok`
 - `ocd-division/country:us/state:va`
 

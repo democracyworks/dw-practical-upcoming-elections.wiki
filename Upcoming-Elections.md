@@ -16,6 +16,11 @@ within may be out of date.
 
 - `ocd-division/country:us/state:nj/cd:10`
 
+## 2024-07-30
+
+- `ocd-division/country:us/state:az`
+- `ocd-division/country:us/state:sc/county:hampton`
+
 ## 2024-08-01
 
 - `ocd-division/country:us/state:tn`

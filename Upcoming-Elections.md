@@ -39,6 +39,8 @@ within may be out of date.
 ## 2024-08-13
 
 - `ocd-division/country:us/state:mn`
+- `ocd-division/country:us/state:vt`
+- `ocd-division/country:us/state:wi`
 
 ## 2024-08-20
 

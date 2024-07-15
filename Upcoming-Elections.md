@@ -10,12 +10,14 @@ within may be out of date.
 
 ## 2024-07-16
 
+- `ocd-division/country:us/state:al/sldl:52`
 - `ocd-division/country:us/state:nj/cd:10`
 
 ## 2024-07-30
 
 - `ocd-division/country:us/state:az`
 - `ocd-division/country:us/state:sc/county:hampton`
+- `ocd-division/country:us/state:wi/sldu:4`
 
 ## 2024-08-01
 
@@ -35,6 +37,7 @@ within may be out of date.
 ## 2024-08-13
 
 - `ocd-division/country:us/state:mn`
+- `ocd-division/country:us/state:sc/place:gaffney`
 - `ocd-division/country:us/state:vt`
 - `ocd-division/country:us/state:wi`
 

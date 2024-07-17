@@ -36,6 +36,7 @@ within may be out of date.
 
 ## 2024-08-13
 
+- `ocd-division/country:us/state:ct`
 - `ocd-division/country:us/state:mn`
 - `ocd-division/country:us/state:sc/place:gaffney`
 - `ocd-division/country:us/state:vt`

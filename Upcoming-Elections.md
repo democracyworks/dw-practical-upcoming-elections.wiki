@@ -11,6 +11,7 @@ within may be out of date.
 ## 2024-07-30
 
 - `ocd-division/country:us/state:az`
+- `ocd-division/country:us/state:or/place:cottage_grove`
 - `ocd-division/country:us/state:sc/county:hampton`
 - `ocd-division/country:us/state:wi/sldu:4`
 
@@ -40,3 +41,31 @@ within may be out of date.
 ## 2024-08-20
 
 - `ocd-division/country:us/state:fl`
+
+## 2024-08-27
+
+- `ocd-division/country:us/state:ok/county:garvin`
+- `ocd-division/country:us/state:ok/place:alva`
+- `ocd-division/country:us/state:ok/place:lawton`
+- `ocd-division/country:us/state:ok/place:mcalester`
+- `ocd-division/country:us/state:ok/place:oklahoma_city`
+- `ocd-division/country:us/state:ok/place:piedmont`
+- `ocd-division/country:us/state:ok/place:poteau`
+- `ocd-division/country:us/state:ok/place:sand_springs`
+- `ocd-division/country:us/state:ok/place:tulsa`
+- `ocd-division/country:us/state:ok/place:weatherford`
+- `ocd-division/country:us/state:ok/place:woodward`
+
+## 2024-09-03
+
+- `ocd-division/country:us/state:ma`
+
+## 2024-09-10
+
+- `ocd-division/country:us/state:de`
+- `ocd-division/country:us/state:nh`
+- `ocd-division/country:us/state:ri`
+
+## 2024-09-24
+
+- `ocd-division/country:us/state:al/place:tuscaloosa`

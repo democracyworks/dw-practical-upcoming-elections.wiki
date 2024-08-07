@@ -11,9 +11,12 @@ within may be out of date.
 ## 2024-08-06
 
 - `ocd-division/country:us/state:ks`
+- `ocd-division/country:us/state:md/county:prince_george~s`
+- `ocd-division/country:us/state:md/place:brunswick`
 - `ocd-division/country:us/state:mi`
 - `ocd-division/country:us/state:mo`
 - `ocd-division/country:us/state:ri/place:glocester`
+- `ocd-division/country:us/state:sc/county:kershaw`
 - `ocd-division/country:us/state:wa`
 
 ## 2024-08-10

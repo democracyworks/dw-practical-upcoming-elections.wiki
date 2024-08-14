@@ -35,6 +35,8 @@ within may be out of date.
 - `ocd-division/country:us/state:ok/place:tulsa`
 - `ocd-division/country:us/state:ok/place:weatherford`
 - `ocd-division/country:us/state:ok/place:woodward`
+- `ocd-division/country:us/state:sc/county:hampton`
+- `ocd-division/country:us/state:sc/county:jasper`
 
 ## 2024-09-03
 
@@ -45,6 +47,10 @@ within may be out of date.
 - `ocd-division/country:us/state:de`
 - `ocd-division/country:us/state:nh`
 - `ocd-division/country:us/state:ri`
+
+## 2024-09-14
+
+- `ocd-division/country:us/state:tx/place:sherman`
 
 ## 2024-09-24
 

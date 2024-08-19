@@ -49,6 +49,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ok/sldu:47`
 - `ocd-division/country:us/state:sc/county:hampton`
 - `ocd-division/country:us/state:sc/county:jasper`
+- `ocd-division/country:us/state:sc/place:gaffney`
 
 ## 2024-09-03
 

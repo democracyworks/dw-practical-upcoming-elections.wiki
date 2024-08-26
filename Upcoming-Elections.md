@@ -68,6 +68,7 @@ within may be out of date.
 ## 2024-09-10
 
 - `ocd-division/country:us/state:de`
+- `ocd-division/country:us/state:ia/place:fort_dodge`
 - `ocd-division/country:us/state:nh`
 - `ocd-division/country:us/state:ri`
 
@@ -79,7 +80,10 @@ within may be out of date.
 
 - `ocd-division/country:us/state:nj/county:morris/place:randolph`
 - `ocd-division/country:us/state:nj/county:ocean/place:stafford`
+- `ocd-division/country:us/state:nj/place:collingswood`
+- `ocd-division/country:us/state:nj/place:hillsdale`
 - `ocd-division/country:us/state:nj/place:little_silver`
+- `ocd-division/country:us/state:nj/place:tenafly`
 
 ## 2024-09-18
 
@@ -92,3 +96,11 @@ within may be out of date.
 ## 2024-10-01
 
 - `ocd-division/country:us/state:al/sldl:52`
+
+## 2024-10-08
+
+- `ocd-division/country:us/state:sc/county:kershaw`
+
+## 2024-10-29
+
+- `ocd-division/country:us/state:sc/county:hampton`

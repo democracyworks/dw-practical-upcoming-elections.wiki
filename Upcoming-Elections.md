@@ -69,6 +69,7 @@ within may be out of date.
 
 - `ocd-division/country:us/state:de`
 - `ocd-division/country:us/state:ia/place:fort_dodge`
+- `ocd-division/country:us/state:ia/place:ottumwa`
 - `ocd-division/country:us/state:nh`
 - `ocd-division/country:us/state:ri`
 
@@ -78,6 +79,8 @@ within may be out of date.
 
 ## 2024-09-17
 
+- `ocd-division/country:us/state:nj/county:cape_may/place:dennis`
+- `ocd-division/country:us/state:nj/county:cape_may/place:middle`
 - `ocd-division/country:us/state:nj/county:morris/place:randolph`
 - `ocd-division/country:us/state:nj/county:ocean/place:stafford`
 - `ocd-division/country:us/state:nj/place:collingswood`

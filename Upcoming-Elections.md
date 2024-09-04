@@ -19,6 +19,7 @@ within may be out of date.
 ## 2024-09-10
 
 - `ocd-division/country:us/state:de`
+- `ocd-division/country:us/state:ia/county:henry`
 - `ocd-division/country:us/state:ia/place:fort_dodge`
 - `ocd-division/country:us/state:ia/place:ottumwa`
 - `ocd-division/country:us/state:nh`
@@ -37,6 +38,7 @@ within may be out of date.
 - `ocd-division/country:us/state:nj/place:collingswood`
 - `ocd-division/country:us/state:nj/place:hillsdale`
 - `ocd-division/country:us/state:nj/place:little_silver`
+- `ocd-division/country:us/state:nj/place:northfield`
 - `ocd-division/country:us/state:nj/place:tenafly`
 
 ## 2024-09-18

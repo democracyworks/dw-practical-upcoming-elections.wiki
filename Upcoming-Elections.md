@@ -8,55 +8,60 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-09-03
-
-- `ocd-division/country:us/state:ma`
-
-## 2024-09-09
-
-- `ocd-division/country:us/state:md/place:walkersville`
-
-## 2024-09-10
-
-- `ocd-division/country:us/state:de`
-- `ocd-division/country:us/state:ia/county:henry`
-- `ocd-division/country:us/state:ia/place:fort_dodge`
-- `ocd-division/country:us/state:ia/place:ottumwa`
-- `ocd-division/country:us/state:nh`
-- `ocd-division/country:us/state:ri`
-
-## 2024-09-14
-
-- `ocd-division/country:us/state:tx/place:sherman`
-
-## 2024-09-17
-
-- `ocd-division/country:us/state:nj/county:cape_may/place:dennis`
-- `ocd-division/country:us/state:nj/county:cape_may/place:middle`
-- `ocd-division/country:us/state:nj/county:morris/place:randolph`
-- `ocd-division/country:us/state:nj/county:ocean/place:stafford`
-- `ocd-division/country:us/state:nj/place:collingswood`
-- `ocd-division/country:us/state:nj/place:hillsdale`
-- `ocd-division/country:us/state:nj/place:little_silver`
-- `ocd-division/country:us/state:nj/place:northfield`
-- `ocd-division/country:us/state:nj/place:tenafly`
-
-## 2024-09-18
-
-- `ocd-division/country:us/state:nj/cd:10`
-
-## 2024-09-24
-
-- `ocd-division/country:us/state:al/place:tuscaloosa`
-
-## 2024-10-01
-
-- `ocd-division/country:us/state:al/sldl:52`
-
-## 2024-10-08
-
-- `ocd-division/country:us/state:sc/county:kershaw`
-
 ## 2024-10-29
 
 - `ocd-division/country:us/state:sc/county:hampton`
+
+## 2024-11-05
+
+- `ocd-division/country:us/district:dc`
+- `ocd-division/country:us/state:ak`
+- `ocd-division/country:us/state:al`
+- `ocd-division/country:us/state:ar`
+- `ocd-division/country:us/state:az`
+- `ocd-division/country:us/state:ca`
+- `ocd-division/country:us/state:co`
+- `ocd-division/country:us/state:ct`
+- `ocd-division/country:us/state:de`
+- `ocd-division/country:us/state:fl`
+- `ocd-division/country:us/state:ga`
+- `ocd-division/country:us/state:hi`
+- `ocd-division/country:us/state:ia`
+- `ocd-division/country:us/state:id`
+- `ocd-division/country:us/state:il`
+- `ocd-division/country:us/state:in`
+- `ocd-division/country:us/state:ks`
+- `ocd-division/country:us/state:ky`
+- `ocd-division/country:us/state:la`
+- `ocd-division/country:us/state:ma`
+- `ocd-division/country:us/state:md`
+- `ocd-division/country:us/state:me`
+- `ocd-division/country:us/state:mi`
+- `ocd-division/country:us/state:mn`
+- `ocd-division/country:us/state:mo`
+- `ocd-division/country:us/state:ms`
+- `ocd-division/country:us/state:mt`
+- `ocd-division/country:us/state:nc`
+- `ocd-division/country:us/state:nd`
+- `ocd-division/country:us/state:ne`
+- `ocd-division/country:us/state:nh`
+- `ocd-division/country:us/state:nj`
+- `ocd-division/country:us/state:nm`
+- `ocd-division/country:us/state:nv`
+- `ocd-division/country:us/state:ny`
+- `ocd-division/country:us/state:oh`
+- `ocd-division/country:us/state:ok`
+- `ocd-division/country:us/state:or`
+- `ocd-division/country:us/state:pa`
+- `ocd-division/country:us/state:ri`
+- `ocd-division/country:us/state:sc`
+- `ocd-division/country:us/state:sd`
+- `ocd-division/country:us/state:tn`
+- `ocd-division/country:us/state:tx`
+- `ocd-division/country:us/state:ut`
+- `ocd-division/country:us/state:va`
+- `ocd-division/country:us/state:vt`
+- `ocd-division/country:us/state:wa`
+- `ocd-division/country:us/state:wi`
+- `ocd-division/country:us/state:wv`
+- `ocd-division/country:us/state:wy`

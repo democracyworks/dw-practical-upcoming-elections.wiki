@@ -7,3 +7,11 @@ You can use the OCD IDs in your testing as you work through the practical.
 
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
+
+## 2024-12-07
+
+- `ocd-division/country:us/state:la`
+
+## 2024-12-14
+
+- `ocd-division/country:us/state:tx/place:schertz`

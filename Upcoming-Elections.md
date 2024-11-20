@@ -14,12 +14,18 @@ within may be out of date.
 - `ocd-division/country:us/state:sc/place:isle_of_palms`
 - `ocd-division/country:us/state:sc/place:pickens`
 
+## 2024-11-21
+
+- `ocd-division/country:us/state:wi/county:racine`
+
 ## 2024-11-26
 
 - `ocd-division/country:us/state:fl/place:miami_lakes`
 
 ## 2024-12-03
 
+- `ocd-division/country:us/state:fl/place:north_miami`
+- `ocd-division/country:us/state:fl/place:sunny_isles_beach`
 - `ocd-division/country:us/state:ma/place:brewster`
 - `ocd-division/country:us/state:sd/county:davison`
 
@@ -31,6 +37,8 @@ within may be out of date.
 
 - `ocd-division/country:us/state:co/place:superior`
 - `ocd-division/country:us/state:ia/place:decorah`
+- `ocd-division/country:us/state:nj/county:burlington/place:burlington`
+- `ocd-division/country:us/state:nj/place:haddonfield`
 
 ## 2024-12-14
 

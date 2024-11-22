@@ -8,12 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-11-19
-
-- `ocd-division/country:us/state:fl/place:north_miami_beach`
-- `ocd-division/country:us/state:sc/place:isle_of_palms`
-- `ocd-division/country:us/state:sc/place:pickens`
-
 ## 2024-11-21
 
 - `ocd-division/country:us/state:wi/county:racine`

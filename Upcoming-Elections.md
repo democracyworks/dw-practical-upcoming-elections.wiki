@@ -8,18 +8,21 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-11-21
-
-- `ocd-division/country:us/state:wi/county:racine`
-
 ## 2024-11-26
 
 - `ocd-division/country:us/state:fl/place:miami_lakes`
+- `ocd-division/country:us/state:ms/county:benton`
+- `ocd-division/country:us/state:ms/county:leflore`
+- `ocd-division/country:us/state:ms/county:panola`
 
 ## 2024-12-03
 
 - `ocd-division/country:us/state:fl/place:north_miami`
 - `ocd-division/country:us/state:fl/place:sunny_isles_beach`
+- `ocd-division/country:us/state:ga/place:atlanta`
+- `ocd-division/country:us/state:ga/place:east_point`
+- `ocd-division/country:us/state:ga/place:kingsland`
+- `ocd-division/country:us/state:ga/place:st_marys`
 - `ocd-division/country:us/state:ma/place:brewster`
 - `ocd-division/country:us/state:sd/county:davison`
 
@@ -41,3 +44,8 @@ within may be out of date.
 ## 2024-12-31
 
 - `ocd-division/country:us/state:sc/place:bennettsville`
+
+## 2025-01-07
+
+- `ocd-division/country:us/state:va/sldl:26`
+- `ocd-division/country:us/state:va/sldu:32`

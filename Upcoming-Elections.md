@@ -17,8 +17,24 @@ within may be out of date.
 
 ## 2024-12-03
 
+- `ocd-division/country:us/state:ar/place:bella_vista`
+- `ocd-division/country:us/state:ar/place:centerton`
+- `ocd-division/country:us/state:ar/place:fayetteville`
+- `ocd-division/country:us/state:ar/place:harrison`
+- `ocd-division/country:us/state:ar/place:helena-west_helena`
+- `ocd-division/country:us/state:ar/place:jacksonville`
+- `ocd-division/country:us/state:ar/place:jonesboro`
+- `ocd-division/country:us/state:ar/place:lavaca`
+- `ocd-division/country:us/state:ar/place:marion`
+- `ocd-division/country:us/state:ar/place:pea_ridge`
+- `ocd-division/country:us/state:ar/place:prairie_grove`
+- `ocd-division/country:us/state:ar/place:rogers`
+- `ocd-division/country:us/state:ar/place:siloam_springs`
 - `ocd-division/country:us/state:fl/place:north_miami`
 - `ocd-division/country:us/state:fl/place:sunny_isles_beach`
+- `ocd-division/country:us/state:ga/county:dekalb/council_district:3`
+- `ocd-division/country:us/state:ga/county:henry/council_district:4`
+- `ocd-division/country:us/state:ga/county:monroe/council_district:4`
 - `ocd-division/country:us/state:ga/place:atlanta`
 - `ocd-division/country:us/state:ga/place:east_point`
 - `ocd-division/country:us/state:ga/place:kingsland`

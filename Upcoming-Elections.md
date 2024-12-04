@@ -42,9 +42,11 @@ within may be out of date.
 ## 2024-12-10
 
 - `ocd-division/country:us/state:co/place:superior`
+- `ocd-division/country:us/state:fl/place:doral`
 - `ocd-division/country:us/state:ia/place:decorah`
 - `ocd-division/country:us/state:nj/county:burlington/place:burlington`
 - `ocd-division/country:us/state:nj/place:haddonfield`
+- `ocd-division/country:us/state:tn/place:collierville`
 
 ## 2024-12-14
 

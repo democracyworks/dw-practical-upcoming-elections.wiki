@@ -8,33 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-12-03
-
-- `ocd-division/country:us/state:ar/place:bella_vista`
-- `ocd-division/country:us/state:ar/place:centerton`
-- `ocd-division/country:us/state:ar/place:fayetteville`
-- `ocd-division/country:us/state:ar/place:harrison`
-- `ocd-division/country:us/state:ar/place:helena-west_helena`
-- `ocd-division/country:us/state:ar/place:jacksonville`
-- `ocd-division/country:us/state:ar/place:jonesboro`
-- `ocd-division/country:us/state:ar/place:lavaca`
-- `ocd-division/country:us/state:ar/place:marion`
-- `ocd-division/country:us/state:ar/place:pea_ridge`
-- `ocd-division/country:us/state:ar/place:prairie_grove`
-- `ocd-division/country:us/state:ar/place:rogers`
-- `ocd-division/country:us/state:ar/place:siloam_springs`
-- `ocd-division/country:us/state:fl/place:north_miami`
-- `ocd-division/country:us/state:fl/place:sunny_isles_beach`
-- `ocd-division/country:us/state:ga/county:dekalb/council_district:3`
-- `ocd-division/country:us/state:ga/county:henry/council_district:4`
-- `ocd-division/country:us/state:ga/county:monroe/council_district:4`
-- `ocd-division/country:us/state:ga/place:atlanta`
-- `ocd-division/country:us/state:ga/place:east_point`
-- `ocd-division/country:us/state:ga/place:kingsland`
-- `ocd-division/country:us/state:ga/place:st_marys`
-- `ocd-division/country:us/state:ma/place:brewster`
-- `ocd-division/country:us/state:sd/county:davison`
-
 ## 2024-12-07
 
 - `ocd-division/country:us/state:la`
@@ -50,7 +23,27 @@ within may be out of date.
 
 ## 2024-12-14
 
+- `ocd-division/country:us/state:tx/place:austin/council_district:7`
+- `ocd-division/country:us/state:tx/place:baytown`
+- `ocd-division/country:us/state:tx/place:cibolo`
+- `ocd-division/country:us/state:tx/place:copperas_cove`
+- `ocd-division/country:us/state:tx/place:corpus_christi`
+- `ocd-division/country:us/state:tx/place:el_paso`
+- `ocd-division/country:us/state:tx/place:glenn_heights`
+- `ocd-division/country:us/state:tx/place:groves`
+- `ocd-division/country:us/state:tx/place:kyle`
+- `ocd-division/country:us/state:tx/place:manor`
+- `ocd-division/country:us/state:tx/place:princeton`
+- `ocd-division/country:us/state:tx/place:san_marcos`
 - `ocd-division/country:us/state:tx/place:schertz`
+- `ocd-division/country:us/state:tx/place:uvalde`
+- `ocd-division/country:us/state:tx/place:weslaco`
+- `ocd-division/country:us/state:tx/place:white_settlement`
+- `ocd-division/country:us/state:tx/place:wichita_falls`
+
+## 2024-12-19
+
+- `ocd-division/country:us/state:wi/county:racine`
 
 ## 2024-12-31
 

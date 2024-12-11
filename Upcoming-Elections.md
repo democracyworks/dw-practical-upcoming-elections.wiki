@@ -16,6 +16,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:methuen_town`
 - `ocd-division/country:us/state:nj/county:burlington/place:burlington`
 - `ocd-division/country:us/state:nj/place:haddonfield`
+- `ocd-division/country:us/state:sd/place:north_sioux_city`
 - `ocd-division/country:us/state:tn/place:collierville`
 
 ## 2024-12-14
@@ -50,3 +51,13 @@ within may be out of date.
 
 - `ocd-division/country:us/state:va/sldl:26`
 - `ocd-division/country:us/state:va/sldu:32`
+
+## 2025-01-21
+
+- `ocd-division/country:us/state:sc/sldl:113`
+
+## 2025-01-28
+
+- `ocd-division/country:us/state:fl/cd:1`
+- `ocd-division/country:us/state:fl/cd:6`
+- `ocd-division/country:us/state:ia/county:black_hawk`

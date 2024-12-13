@@ -8,17 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-12-10
-
-- `ocd-division/country:us/state:co/place:superior`
-- `ocd-division/country:us/state:fl/place:doral`
-- `ocd-division/country:us/state:ia/place:decorah`
-- `ocd-division/country:us/state:ma/place:methuen_town`
-- `ocd-division/country:us/state:nj/county:burlington/place:burlington`
-- `ocd-division/country:us/state:nj/place:haddonfield`
-- `ocd-division/country:us/state:sd/place:north_sioux_city`
-- `ocd-division/country:us/state:tn/place:collierville`
-
 ## 2024-12-14
 
 - `ocd-division/country:us/state:tx/place:austin/council_district:7`

@@ -8,26 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2024-12-14
-
-- `ocd-division/country:us/state:tx/place:austin/council_district:7`
-- `ocd-division/country:us/state:tx/place:baytown`
-- `ocd-division/country:us/state:tx/place:cibolo`
-- `ocd-division/country:us/state:tx/place:copperas_cove`
-- `ocd-division/country:us/state:tx/place:corpus_christi`
-- `ocd-division/country:us/state:tx/place:el_paso`
-- `ocd-division/country:us/state:tx/place:glenn_heights`
-- `ocd-division/country:us/state:tx/place:groves`
-- `ocd-division/country:us/state:tx/place:kyle`
-- `ocd-division/country:us/state:tx/place:manor`
-- `ocd-division/country:us/state:tx/place:princeton`
-- `ocd-division/country:us/state:tx/place:san_marcos`
-- `ocd-division/country:us/state:tx/place:schertz`
-- `ocd-division/country:us/state:tx/place:uvalde`
-- `ocd-division/country:us/state:tx/place:weslaco`
-- `ocd-division/country:us/state:tx/place:white_settlement`
-- `ocd-division/country:us/state:tx/place:wichita_falls`
-
 ## 2024-12-19
 
 - `ocd-division/country:us/state:wi/county:racine`
@@ -36,10 +16,25 @@ within may be out of date.
 
 - `ocd-division/country:us/state:sc/place:bennettsville`
 
+## 2025-01-06
+
+- `ocd-division/country:us/state:ma/place:lynnfield`
+
 ## 2025-01-07
 
+- `ocd-division/country:us/state:oh/place:brookville`
 - `ocd-division/country:us/state:va/sldl:26`
 - `ocd-division/country:us/state:va/sldu:32`
+
+## 2025-01-14
+
+- `ocd-division/country:us/state:ok/county:cotton`
+- `ocd-division/country:us/state:ok/county:tillman`
+- `ocd-division/country:us/state:ok/place:clinton`
+- `ocd-division/country:us/state:ok/place:elk_city`
+- `ocd-division/country:us/state:ok/place:kingfisher`
+- `ocd-division/country:us/state:ok/place:muskogee`
+- `ocd-division/country:us/state:ok/place:noble`
 
 ## 2025-01-21
 

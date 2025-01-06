@@ -14,6 +14,7 @@ within may be out of date.
 
 ## 2025-01-07
 
+- `ocd-division/country:us/state:ia/place:decorah`
 - `ocd-division/country:us/state:oh/place:brookville`
 - `ocd-division/country:us/state:va/sldl:26`
 - `ocd-division/country:us/state:va/sldu:10`
@@ -21,6 +22,8 @@ within may be out of date.
 
 ## 2025-01-14
 
+- `ocd-division/country:us/state:mn/sldl:40b`
+- `ocd-division/country:us/state:mn/sldu:60`
 - `ocd-division/country:us/state:ok/county:cotton`
 - `ocd-division/country:us/state:ok/county:tillman`
 - `ocd-division/country:us/state:ok/place:clinton`
@@ -39,7 +42,12 @@ within may be out of date.
 - `ocd-division/country:us/state:fl/cd:1`
 - `ocd-division/country:us/state:fl/cd:6`
 - `ocd-division/country:us/state:ia/county:black_hawk`
+- `ocd-division/country:us/state:ia/sldu:35`
 - `ocd-division/country:us/state:nj/place:mendham`
 - `ocd-division/country:us/state:nj/place:pitman`
 - `ocd-division/country:us/state:nj/place:princeton`
 - `ocd-division/country:us/state:ny/place:saratoga_springs`
+
+## 2025-02-04
+
+- `ocd-division/country:us/state:mo/place:maryville`

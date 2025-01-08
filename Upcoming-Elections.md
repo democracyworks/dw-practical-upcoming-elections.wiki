@@ -8,10 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-01-06
-
-- `ocd-division/country:us/state:ma/place:lynnfield`
-
 ## 2025-01-07
 
 - `ocd-division/country:us/state:ia/place:decorah`
@@ -22,7 +18,6 @@ within may be out of date.
 
 ## 2025-01-14
 
-- `ocd-division/country:us/state:mn/sldl:40b`
 - `ocd-division/country:us/state:mn/sldu:60`
 - `ocd-division/country:us/state:ok/county:cotton`
 - `ocd-division/country:us/state:ok/county:tillman`

@@ -30,14 +30,23 @@ within may be out of date.
 - `ocd-division/country:us/state:fl/cd:6`
 - `ocd-division/country:us/state:ia/county:black_hawk`
 - `ocd-division/country:us/state:ia/sldu:35`
+- `ocd-division/country:us/state:ma/place:holyoke`
 - `ocd-division/country:us/state:nj/place:mendham`
 - `ocd-division/country:us/state:nj/place:pitman`
 - `ocd-division/country:us/state:nj/place:princeton`
 - `ocd-division/country:us/state:ny/place:saratoga_springs`
 
+## 2025-02-03
+
+- `ocd-division/country:us/state:ma/place:dalton`
+
 ## 2025-02-04
 
 - `ocd-division/country:us/state:mo/place:maryville`
+
+## 2025-02-08
+
+- `ocd-division/country:us/state:ma/place:dedham`
 
 ## 2025-02-11
 

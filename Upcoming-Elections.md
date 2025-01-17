@@ -8,18 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-01-14
-
-- `ocd-division/country:us/state:mn/sldu:60`
-- `ocd-division/country:us/state:ok/county:cotton`
-- `ocd-division/country:us/state:ok/county:tillman`
-- `ocd-division/country:us/state:ok/place:clinton`
-- `ocd-division/country:us/state:ok/place:elk_city`
-- `ocd-division/country:us/state:ok/place:kingfisher`
-- `ocd-division/country:us/state:ok/place:muskogee`
-- `ocd-division/country:us/state:ok/place:noble`
-- `ocd-division/country:us/state:sc/county:mccormick`
-
 ## 2025-01-21
 
 - `ocd-division/country:us/state:sc/sldl:113`
@@ -31,6 +19,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ia/county:black_hawk`
 - `ocd-division/country:us/state:ia/sldu:35`
 - `ocd-division/country:us/state:ma/place:holyoke`
+- `ocd-division/country:us/state:mn/sldu:60`
 - `ocd-division/country:us/state:nj/place:mendham`
 - `ocd-division/country:us/state:nj/place:pitman`
 - `ocd-division/country:us/state:nj/place:princeton`
@@ -59,3 +48,7 @@ within may be out of date.
 
 - `ocd-division/country:us/state:la/sldu:14`
 - `ocd-division/country:us/state:la/sldu:23`
+
+## 2025-02-18
+
+- `ocd-division/country:us/state:wi`

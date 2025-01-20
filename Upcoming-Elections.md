@@ -31,6 +31,7 @@ within may be out of date.
 
 ## 2025-02-04
 
+- `ocd-division/country:us/state:ia/county:page`
 - `ocd-division/country:us/state:mo/place:maryville`
 
 ## 2025-02-08
@@ -41,8 +42,22 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ga/county:cobb/council_district:2`
 - `ocd-division/country:us/state:ga/county:cobb/council_district:4`
+- `ocd-division/country:us/state:ks/place:gardner`
 - `ocd-division/country:us/state:mn/county:itasca/council_district:4`
 - `ocd-division/country:us/state:mn/county:ramsey/council_district:3`
+- `ocd-division/country:us/state:ok/county:garvin`
+- `ocd-division/country:us/state:ok/county:major`
+- `ocd-division/country:us/state:ok/county:sequoyah`
+- `ocd-division/country:us/state:ok/county:wagoner`
+- `ocd-division/country:us/state:ok/place:bethany`
+- `ocd-division/country:us/state:ok/place:choctaw`
+- `ocd-division/country:us/state:ok/place:cushing`
+- `ocd-division/country:us/state:ok/place:edmond`
+- `ocd-division/country:us/state:ok/place:okmulgee`
+- `ocd-division/country:us/state:ok/place:owasso`
+- `ocd-division/country:us/state:ok/place:ponca_city`
+- `ocd-division/country:us/state:ok/place:purcell`
+- `ocd-division/country:us/state:ok/place:warr_acres`
 
 ## 2025-02-15
 
@@ -52,3 +67,8 @@ within may be out of date.
 ## 2025-02-18
 
 - `ocd-division/country:us/state:wi`
+
+## 2025-03-25
+
+- `ocd-division/country:us/state:sc/place:mount_pleasant`
+- `ocd-division/country:us/state:sc/sldl:113`

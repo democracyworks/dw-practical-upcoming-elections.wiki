@@ -47,26 +47,49 @@ within may be out of date.
 - `ocd-division/country:us/state:mn/county:ramsey/council_district:3`
 - `ocd-division/country:us/state:ok/county:garvin`
 - `ocd-division/country:us/state:ok/county:major`
+- `ocd-division/country:us/state:ok/county:oklahoma/council_district:1`
+- `ocd-division/country:us/state:ok/county:okmulgee/council_district:1`
 - `ocd-division/country:us/state:ok/county:sequoyah`
 - `ocd-division/country:us/state:ok/county:wagoner`
 - `ocd-division/country:us/state:ok/place:bethany`
 - `ocd-division/country:us/state:ok/place:choctaw`
 - `ocd-division/country:us/state:ok/place:cushing`
 - `ocd-division/country:us/state:ok/place:edmond`
+- `ocd-division/country:us/state:ok/place:oklahoma_city/ward:3`
+- `ocd-division/country:us/state:ok/place:oklahoma_city/ward:7`
 - `ocd-division/country:us/state:ok/place:okmulgee`
 - `ocd-division/country:us/state:ok/place:owasso`
 - `ocd-division/country:us/state:ok/place:ponca_city`
 - `ocd-division/country:us/state:ok/place:purcell`
 - `ocd-division/country:us/state:ok/place:warr_acres`
+- `ocd-division/country:us/state:wa/place:burien`
+- `ocd-division/country:us/state:wa/place:camas`
+- `ocd-division/country:us/state:wa/place:seattle`
 
 ## 2025-02-15
 
+- `ocd-division/country:us/state:de/sldu:1`
+- `ocd-division/country:us/state:de/sldu:5`
 - `ocd-division/country:us/state:la/sldu:14`
 - `ocd-division/country:us/state:la/sldu:23`
 
 ## 2025-02-18
 
 - `ocd-division/country:us/state:wi`
+
+## 2025-02-25
+
+- `ocd-division/country:us/state:me/sldl:24`
+
+## 2025-03-11
+
+- `ocd-division/country:us/state:nj/county:gloucester/place:west_deptford`
+- `ocd-division/country:us/state:nj/county:mercer/place:lawrence`
+- `ocd-division/country:us/state:nj/county:ocean/place:lacey`
+- `ocd-division/country:us/state:nj/place:bloomingdale`
+- `ocd-division/country:us/state:nj/place:glassboro`
+- `ocd-division/country:us/state:nj/place:manville`
+- `ocd-division/country:us/state:nj/place:somerville`
 
 ## 2025-03-25
 

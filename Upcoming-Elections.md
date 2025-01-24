@@ -8,10 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-01-21
-
-- `ocd-division/country:us/state:sc/sldl:113`
-
 ## 2025-01-28
 
 - `ocd-division/country:us/state:fl/cd:1`
@@ -45,6 +41,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ks/place:gardner`
 - `ocd-division/country:us/state:mn/county:itasca/council_district:4`
 - `ocd-division/country:us/state:mn/county:ramsey/council_district:3`
+- `ocd-division/country:us/state:ny/county:westchester`
 - `ocd-division/country:us/state:ok/county:garvin`
 - `ocd-division/country:us/state:ok/county:major`
 - `ocd-division/country:us/state:ok/county:oklahoma/council_district:1`
@@ -81,15 +78,21 @@ within may be out of date.
 
 - `ocd-division/country:us/state:me/sldl:24`
 
+## 2025-03-04
+
+- `ocd-division/country:us/state:ia/place:iowa_city`
+
 ## 2025-03-11
 
 - `ocd-division/country:us/state:nj/county:gloucester/place:west_deptford`
 - `ocd-division/country:us/state:nj/county:mercer/place:lawrence`
+- `ocd-division/country:us/state:nj/county:middlesex/place:north_brunswick`
+- `ocd-division/country:us/state:nj/county:monmouth/place:freehold`
 - `ocd-division/country:us/state:nj/county:ocean/place:lacey`
 - `ocd-division/country:us/state:nj/place:bloomingdale`
-- `ocd-division/country:us/state:nj/place:glassboro`
 - `ocd-division/country:us/state:nj/place:manville`
 - `ocd-division/country:us/state:nj/place:somerville`
+- `ocd-division/country:us/state:nj/place:south_amboy`
 
 ## 2025-03-25
 

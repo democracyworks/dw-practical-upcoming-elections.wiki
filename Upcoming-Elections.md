@@ -76,6 +76,36 @@ within may be out of date.
 
 ## 2025-02-25
 
+- `ocd-division/country:us/state:ca/sldl:32`
+- `ocd-division/country:us/state:ca/sldu:36`
+- `ocd-division/country:us/state:il/county:boone/place:belvidere`
+- `ocd-division/country:us/state:il/county:dupage/place:lisle`
+- `ocd-division/country:us/state:il/county:mchenry/place:algonquin`
+- `ocd-division/country:us/state:il/county:mchenry/place:grafton`
+- `ocd-division/country:us/state:il/county:mchenry/place:nunda`
+- `ocd-division/country:us/state:il/county:rock_island/place:moline`
+- `ocd-division/country:us/state:il/county:will/place:homer`
+- `ocd-division/country:us/state:il/county:winnebago/place:rockford`
+- `ocd-division/country:us/state:il/place:aurora`
+- `ocd-division/country:us/state:il/place:belvidere`
+- `ocd-division/country:us/state:il/place:berwyn`
+- `ocd-division/country:us/state:il/place:bourbonnais`
+- `ocd-division/country:us/state:il/place:calumet_city`
+- `ocd-division/country:us/state:il/place:cicero`
+- `ocd-division/country:us/state:il/place:dekalb`
+- `ocd-division/country:us/state:il/place:dolton`
+- `ocd-division/country:us/state:il/place:lincoln`
+- `ocd-division/country:us/state:il/place:lynwood`
+- `ocd-division/country:us/state:il/place:morris`
+- `ocd-division/country:us/state:il/place:north_chicago`
+- `ocd-division/country:us/state:il/place:oswego`
+- `ocd-division/country:us/state:il/place:peoria`
+- `ocd-division/country:us/state:il/place:pontiac`
+- `ocd-division/country:us/state:il/place:quincy`
+- `ocd-division/country:us/state:il/place:riverdale`
+- `ocd-division/country:us/state:il/place:silvis`
+- `ocd-division/country:us/state:il/place:urbana`
+- `ocd-division/country:us/state:il/place:waukegan`
 - `ocd-division/country:us/state:me/sldl:24`
 
 ## 2025-03-04
@@ -98,3 +128,7 @@ within may be out of date.
 
 - `ocd-division/country:us/state:sc/place:mount_pleasant`
 - `ocd-division/country:us/state:sc/sldl:113`
+
+## 2025-03-29
+
+- `ocd-division/country:us/state:la`

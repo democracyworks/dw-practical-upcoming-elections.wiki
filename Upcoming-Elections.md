@@ -106,6 +106,7 @@ within may be out of date.
 - `ocd-division/country:us/state:al/place:tuscaloosa`
 - `ocd-division/country:us/state:co/place:aspen`
 - `ocd-division/country:us/state:ia/place:iowa_city`
+- `ocd-division/country:us/state:md/county:prince_george~s`
 - `ocd-division/country:us/state:mo/place:st_louis`
 - `ocd-division/country:us/state:ok/sldu:8`
 - `ocd-division/country:us/state:tn/place:chattanooga`
@@ -116,6 +117,7 @@ within may be out of date.
 
 ## 2025-03-11
 
+- `ocd-division/country:us/state:ma/place:westborough`
 - `ocd-division/country:us/state:nj/county:gloucester/place:west_deptford`
 - `ocd-division/country:us/state:nj/county:mercer/place:lawrence`
 - `ocd-division/country:us/state:nj/county:middlesex/place:north_brunswick`

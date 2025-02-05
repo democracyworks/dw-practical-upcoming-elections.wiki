@@ -8,10 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-02-03
-
-- `ocd-division/country:us/state:ma/place:dalton`
-
 ## 2025-02-04
 
 - `ocd-division/country:us/state:ia/county:page`
@@ -100,16 +96,44 @@ within may be out of date.
 ## 2025-03-03
 
 - `ocd-division/country:us/state:ma/place:lexington`
+- `ocd-division/country:us/state:ma/place:orange`
 
 ## 2025-03-04
 
 - `ocd-division/country:us/state:al/place:tuscaloosa`
 - `ocd-division/country:us/state:co/place:aspen`
+- `ocd-division/country:us/state:fl/place:flagler_beach`
+- `ocd-division/country:us/state:fl/place:sanibel`
 - `ocd-division/country:us/state:ia/place:iowa_city`
+- `ocd-division/country:us/state:ma/place:wellesley`
 - `ocd-division/country:us/state:md/county:prince_george~s`
 - `ocd-division/country:us/state:mo/place:st_louis`
 - `ocd-division/country:us/state:ok/sldu:8`
 - `ocd-division/country:us/state:tn/place:chattanooga`
+- `ocd-division/country:us/state:vt/place:bennington`
+- `ocd-division/country:us/state:vt/place:brattleboro`
+- `ocd-division/country:us/state:vt/place:burlington`
+- `ocd-division/country:us/state:vt/place:colchester`
+- `ocd-division/country:us/state:vt/place:essex`
+- `ocd-division/country:us/state:vt/place:hartford`
+- `ocd-division/country:us/state:vt/place:jericho_town`
+- `ocd-division/country:us/state:vt/place:lyndon`
+- `ocd-division/country:us/state:vt/place:milton`
+- `ocd-division/country:us/state:vt/place:montpelier`
+- `ocd-division/country:us/state:vt/place:morristown`
+- `ocd-division/country:us/state:vt/place:northfield_town`
+- `ocd-division/country:us/state:vt/place:rutland_city`
+- `ocd-division/country:us/state:vt/place:shelburne`
+- `ocd-division/country:us/state:vt/place:south_burlington`
+- `ocd-division/country:us/state:vt/place:springfield`
+- `ocd-division/country:us/state:vt/place:st_albans_city`
+- `ocd-division/country:us/state:vt/place:st_albans_town`
+- `ocd-division/country:us/state:vt/place:st_johnsbury`
+- `ocd-division/country:us/state:vt/place:stowe`
+- `ocd-division/country:us/state:vt/place:swanton_town`
+- `ocd-division/country:us/state:vt/place:waterbury_town`
+- `ocd-division/country:us/state:vt/place:williston`
+- `ocd-division/country:us/state:vt/place:winooski`
 
 ## 2025-03-08
 
@@ -117,12 +141,20 @@ within may be out of date.
 
 ## 2025-03-11
 
+- `ocd-division/country:us/state:az/place:tucson`
+- `ocd-division/country:us/state:fl/place:coconut_creek`
+- `ocd-division/country:us/state:fl/place:deerfield_beach`
+- `ocd-division/country:us/state:fl/place:longboat_key`
+- `ocd-division/country:us/state:fl/place:miramar`
+- `ocd-division/country:us/state:fl/place:pembroke_pines`
 - `ocd-division/country:us/state:ma/place:westborough`
+- `ocd-division/country:us/state:nj/county:burlington/place:willingboro`
 - `ocd-division/country:us/state:nj/county:gloucester/place:west_deptford`
 - `ocd-division/country:us/state:nj/county:mercer/place:lawrence`
 - `ocd-division/country:us/state:nj/county:middlesex/place:north_brunswick`
 - `ocd-division/country:us/state:nj/county:monmouth/place:freehold`
 - `ocd-division/country:us/state:nj/county:ocean/place:lacey`
+- `ocd-division/country:us/state:nj/county:somerset/place:warren`
 - `ocd-division/country:us/state:nj/place:bloomingdale`
 - `ocd-division/country:us/state:nj/place:manville`
 - `ocd-division/country:us/state:nj/place:somerville`

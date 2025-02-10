@@ -8,10 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-02-08
-
-- `ocd-division/country:us/state:ma/place:dedham`
-
 ## 2025-02-11
 
 - `ocd-division/country:us/state:ga/county:cobb/council_district:2`
@@ -97,6 +93,7 @@ within may be out of date.
 
 - `ocd-division/country:us/state:al/place:tuscaloosa`
 - `ocd-division/country:us/state:ca/county:san_mateo`
+- `ocd-division/country:us/state:ca/place:dos_palos`
 - `ocd-division/country:us/state:co/place:aspen`
 - `ocd-division/country:us/state:fl/place:flagler_beach`
 - `ocd-division/country:us/state:fl/place:sanibel`
@@ -173,6 +170,8 @@ within may be out of date.
 - `ocd-division/country:us/state:nh/place:bedford`
 - `ocd-division/country:us/state:nh/place:belmont`
 - `ocd-division/country:us/state:nh/place:bow`
+- `ocd-division/country:us/state:nh/place:brookline`
+- `ocd-division/country:us/state:nh/place:durham`
 - `ocd-division/country:us/state:nh/place:epping`
 - `ocd-division/country:us/state:nh/place:exeter`
 - `ocd-division/country:us/state:nh/place:farmington`
@@ -186,6 +185,7 @@ within may be out of date.
 - `ocd-division/country:us/state:nh/place:hooksett`
 - `ocd-division/country:us/state:nh/place:hopkinton`
 - `ocd-division/country:us/state:nh/place:hudson`
+- `ocd-division/country:us/state:nh/place:jaffrey`
 - `ocd-division/country:us/state:nh/place:kingston`
 - `ocd-division/country:us/state:nh/place:litchfield`
 - `ocd-division/country:us/state:nh/place:littleton`
@@ -226,6 +226,37 @@ within may be out of date.
 ## 2025-03-18
 
 - `ocd-division/country:us/state:ca/place:fresno/council_district:5`
+- `ocd-division/country:us/state:ga/county:baldwin`
+- `ocd-division/country:us/state:ga/county:berrien`
+- `ocd-division/country:us/state:ga/county:bibb`
+- `ocd-division/country:us/state:ga/county:bryan`
+- `ocd-division/country:us/state:ga/county:bulloch`
+- `ocd-division/country:us/state:ga/county:butts`
+- `ocd-division/country:us/state:ga/county:camden`
+- `ocd-division/country:us/state:ga/county:carroll`
+- `ocd-division/country:us/state:ga/county:chatham`
+- `ocd-division/country:us/state:ga/county:chattooga`
+- `ocd-division/country:us/state:ga/county:clayton`
+- `ocd-division/country:us/state:ga/county:dooly`
+- `ocd-division/country:us/state:ga/county:floyd`
+- `ocd-division/country:us/state:ga/county:greene`
+- `ocd-division/country:us/state:ga/county:heard`
+- `ocd-division/country:us/state:ga/county:jackson`
+- `ocd-division/country:us/state:ga/county:liberty`
+- `ocd-division/country:us/state:ga/county:lumpkin`
+- `ocd-division/country:us/state:ga/county:macon`
+- `ocd-division/country:us/state:ga/county:miller`
+- `ocd-division/country:us/state:ga/county:montgomery`
+- `ocd-division/country:us/state:ga/county:pickens`
+- `ocd-division/country:us/state:ga/county:pierce`
+- `ocd-division/country:us/state:ga/county:pike`
+- `ocd-division/country:us/state:ga/county:polk`
+- `ocd-division/country:us/state:ga/county:stewart`
+- `ocd-division/country:us/state:ga/county:telfair`
+- `ocd-division/country:us/state:ga/county:thomas`
+- `ocd-division/country:us/state:ga/county:walker`
+- `ocd-division/country:us/state:ga/county:washington`
+- `ocd-division/country:us/state:ga/place:leesburg`
 
 ## 2025-03-24
 

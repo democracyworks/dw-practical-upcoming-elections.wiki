@@ -8,10 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-04-19
-
-- `ocd-division/country:us/state:de/place:seaford`
-
 ## 2025-04-22
 
 - `ocd-division/country:us/state:ct/sldl:113`
@@ -68,6 +64,7 @@ within may be out of date.
 
 ## 2025-04-29
 
+- `ocd-division/country:us/state:de/place:smyrna`
 - `ocd-division/country:us/state:fl/place:haines_city`
 - `ocd-division/country:us/state:ga/county:cobb/council_district:2`
 - `ocd-division/country:us/state:ga/county:cobb/council_district:4`
@@ -392,6 +389,7 @@ within may be out of date.
 - `ocd-division/country:us/state:mi/place:clawson`
 - `ocd-division/country:us/state:mi/place:ferndale`
 - `ocd-division/country:us/state:mi/place:wyandotte`
+- `ocd-division/country:us/state:mt/county:broadwater`
 - `ocd-division/country:us/state:mt/county:madison`
 - `ocd-division/country:us/state:ne/place:lincoln`
 - `ocd-division/country:us/state:nh/sldl:strafford_12`
@@ -448,6 +446,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:southwick`
 - `ocd-division/country:us/state:ma/place:spencer`
 - `ocd-division/country:us/state:ma/place:williamstown`
+- `ocd-division/country:us/state:ma/sldl:3rd_bristol`
 - `ocd-division/country:us/state:ma/sldl:6th_essex`
 - `ocd-division/country:us/state:ne/place:omaha`
 - `ocd-division/country:us/state:nh/place:chester`
@@ -512,6 +511,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:middleton`
 - `ocd-division/country:us/state:ma/place:northbridge`
 - `ocd-division/country:us/state:ma/place:orleans`
+- `ocd-division/country:us/state:ma/place:oxford`
 - `ocd-division/country:us/state:ma/place:sharon`
 - `ocd-division/country:us/state:ma/place:tyngsborough`
 - `ocd-division/country:us/state:ma/place:walpole`
@@ -533,6 +533,7 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ma/place:carlisle`
 - `ocd-division/country:us/state:ma/place:east_longmeadow`
+- `ocd-division/country:us/state:sc/place:irmo`
 
 ## 2025-06-09
 

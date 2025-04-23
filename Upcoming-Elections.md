@@ -480,6 +480,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:east_bridgewater`
 - `ocd-division/country:us/state:ma/place:hanover`
 - `ocd-division/country:us/state:ma/place:hanson`
+- `ocd-division/country:us/state:ma/place:kingston`
 - `ocd-division/country:us/state:ma/place:lunenburg`
 - `ocd-division/country:us/state:ma/place:norwell`
 - `ocd-division/country:us/state:ma/place:pembroke`
@@ -491,21 +492,36 @@ within may be out of date.
 ## 2025-05-19
 
 - `ocd-division/country:us/state:ma/place:belchertown`
+- `ocd-division/country:us/state:ma/place:dover`
+- `ocd-division/country:us/state:ma/place:granby`
 - `ocd-division/country:us/state:ma/place:hopkinton`
+- `ocd-division/country:us/state:ma/place:hull`
 - `ocd-division/country:us/state:ma/place:templeton`
 
 ## 2025-05-20
 
 - `ocd-division/country:us/state:az/place:glendale`
 - `ocd-division/country:us/state:az/place:goodyear`
+- `ocd-division/country:us/state:id/county:bingham`
+- `ocd-division/country:us/state:id/county:boundary`
+- `ocd-division/country:us/state:id/county:canyon`
+- `ocd-division/country:us/state:id/county:fremont`
+- `ocd-division/country:us/state:id/county:gooding`
+- `ocd-division/country:us/state:id/county:kootenai`
+- `ocd-division/country:us/state:id/place:burley`
+- `ocd-division/country:us/state:id/place:lewiston`
 - `ocd-division/country:us/state:ma/place:ashland`
 - `ocd-division/country:us/state:ma/place:auburn`
 - `ocd-division/country:us/state:ma/place:boxborough`
 - `ocd-division/country:us/state:ma/place:brewster`
 - `ocd-division/country:us/state:ma/place:eastham`
+- `ocd-division/country:us/state:ma/place:falmouth`
 - `ocd-division/country:us/state:ma/place:grafton`
 - `ocd-division/country:us/state:ma/place:groton`
+- `ocd-division/country:us/state:ma/place:hadley`
+- `ocd-division/country:us/state:ma/place:harwich`
 - `ocd-division/country:us/state:ma/place:holliston`
+- `ocd-division/country:us/state:ma/place:ipswich`
 - `ocd-division/country:us/state:ma/place:manchester-by-the-sea`
 - `ocd-division/country:us/state:ma/place:mattapoisett`
 - `ocd-division/country:us/state:ma/place:middleton`
@@ -514,6 +530,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:oxford`
 - `ocd-division/country:us/state:ma/place:sharon`
 - `ocd-division/country:us/state:ma/place:tyngsborough`
+- `ocd-division/country:us/state:ma/place:uxbridge`
 - `ocd-division/country:us/state:ma/place:walpole`
 - `ocd-division/country:us/state:ny/sldu:22`
 - `ocd-division/country:us/state:or`
@@ -524,6 +541,10 @@ within may be out of date.
 ## 2025-05-27
 
 - `ocd-division/country:us/state:ma/place:sutton`
+
+## 2025-05-28
+
+- `ocd-division/country:us/state:ma/place:rochester`
 
 ## 2025-05-31
 
@@ -543,6 +564,11 @@ within may be out of date.
 
 - `ocd-division/country:us/state:nj`
 
+## 2025-06-12
+
+- `ocd-division/country:us/state:tn/place:sweetwater`
+
 ## 2025-06-17
 
+- `ocd-division/country:us/state:ga`
 - `ocd-division/country:us/state:va`

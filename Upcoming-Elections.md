@@ -8,41 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-04-22
-
-- `ocd-division/country:us/state:ct/sldl:113`
-- `ocd-division/country:us/state:fl/place:coral_gables`
-- `ocd-division/country:us/state:fl/place:lynn_haven`
-- `ocd-division/country:us/state:fl/place:panama_city`
-- `ocd-division/country:us/state:ma/place:acushnet`
-- `ocd-division/country:us/state:ma/place:wakefield`
-- `ocd-division/country:us/state:ms/place:bay_st_louis`
-- `ocd-division/country:us/state:ms/place:canton`
-- `ocd-division/country:us/state:ms/place:clarksdale`
-- `ocd-division/country:us/state:ms/place:greenwood`
-- `ocd-division/country:us/state:ms/place:hernando`
-- `ocd-division/country:us/state:ms/place:holly_springs`
-- `ocd-division/country:us/state:ms/place:horn_lake`
-- `ocd-division/country:us/state:ms/place:jackson`
-- `ocd-division/country:us/state:ms/place:philadelphia`
-- `ocd-division/country:us/state:sc/place:walhalla`
-- `ocd-division/country:us/state:wa/county:clark/school_district:battle_ground_school_district`
-- `ocd-division/country:us/state:wa/county:clark/school_district:hockinson_school_district`
-- `ocd-division/country:us/state:wa/county:island`
-- `ocd-division/country:us/state:wa/county:king`
-- `ocd-division/country:us/state:wa/county:lewis/school_district:onalaska_school_district`
-- `ocd-division/country:us/state:wa/county:lewis/school_district:winlock_school_district`
-- `ocd-division/country:us/state:wa/county:pierce/school_district:puyallup_school_district`
-- `ocd-division/country:us/state:wa/county:skamania`
-- `ocd-division/country:us/state:wa/county:whatcom/school_district:meridian_school_district`
-- `ocd-division/country:us/state:wa/county:yakima`
-- `ocd-division/country:us/state:wa/place:brier`
-- `ocd-division/country:us/state:wa/place:camas`
-- `ocd-division/country:us/state:wa/place:edmonds`
-- `ocd-division/country:us/state:wa/place:tacoma`
-- `ocd-division/country:us/state:wa/place:tumwater`
-- `ocd-division/country:us/state:wa/place:washougal`
-
 ## 2025-04-24
 
 - `ocd-division/country:us/state:ma/place:gloucester`

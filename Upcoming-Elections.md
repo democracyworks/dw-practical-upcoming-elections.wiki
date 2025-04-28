@@ -8,21 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-04-24
-
-- `ocd-division/country:us/state:ma/place:gloucester`
-
-## 2025-04-26
-
-- `ocd-division/country:us/state:de/place:milford`
-- `ocd-division/country:us/state:ma/place:abington`
-- `ocd-division/country:us/state:ma/place:bridgewater`
-- `ocd-division/country:us/state:ma/place:carver`
-- `ocd-division/country:us/state:ma/place:easton`
-- `ocd-division/country:us/state:ma/place:norton`
-- `ocd-division/country:us/state:ma/place:raynham`
-- `ocd-division/country:us/state:ma/place:wilmington`
-
 ## 2025-04-28
 
 - `ocd-division/country:us/state:ma/place:townsend`
@@ -321,12 +306,17 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ma/place:adams`
 - `ocd-division/country:us/state:ma/place:deerfield`
+- `ocd-division/country:us/state:ma/place:foxborough`
 - `ocd-division/country:us/state:ma/place:groveland`
 - `ocd-division/country:us/state:ma/place:lenox`
 - `ocd-division/country:us/state:ma/place:merrimac`
 - `ocd-division/country:us/state:ma/place:north_brookfield`
 - `ocd-division/country:us/state:ma/place:webster`
 - `ocd-division/country:us/state:ma/place:winchendon`
+- `ocd-division/country:us/state:md/place:cheverly`
+- `ocd-division/country:us/state:md/place:new_carrollton`
+- `ocd-division/country:us/state:md/place:riverdale_park`
+- `ocd-division/country:us/state:md/place:taneytown`
 
 ## 2025-05-06
 
@@ -342,6 +332,10 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:upton`
 - `ocd-division/country:us/state:ma/place:wareham`
 - `ocd-division/country:us/state:ma/place:westford`
+- `ocd-division/country:us/state:md/place:havre_de_grace`
+- `ocd-division/country:us/state:md/place:la_plata`
+- `ocd-division/country:us/state:md/place:mount_airy`
+- `ocd-division/country:us/state:md/place:sykesville`
 - `ocd-division/country:us/state:mi/county:chippewa/place:kinross_charter`
 - `ocd-division/country:us/state:mi/county:clare/place:hayes`
 - `ocd-division/country:us/state:mi/county:eaton`
@@ -470,14 +464,20 @@ within may be out of date.
 - `ocd-division/country:us/state:id/county:bingham`
 - `ocd-division/country:us/state:id/county:boundary`
 - `ocd-division/country:us/state:id/county:canyon`
+- `ocd-division/country:us/state:id/county:clearwater`
 - `ocd-division/country:us/state:id/county:fremont`
 - `ocd-division/country:us/state:id/county:gooding`
 - `ocd-division/country:us/state:id/county:kootenai`
+- `ocd-division/country:us/state:id/county:latah`
+- `ocd-division/country:us/state:id/county:power`
+- `ocd-division/country:us/state:id/county:teton`
 - `ocd-division/country:us/state:id/place:burley`
+- `ocd-division/country:us/state:id/place:fruitland`
 - `ocd-division/country:us/state:id/place:lewiston`
 - `ocd-division/country:us/state:ma/place:ashland`
 - `ocd-division/country:us/state:ma/place:auburn`
 - `ocd-division/country:us/state:ma/place:boxborough`
+- `ocd-division/country:us/state:ma/place:boxford`
 - `ocd-division/country:us/state:ma/place:brewster`
 - `ocd-division/country:us/state:ma/place:eastham`
 - `ocd-division/country:us/state:ma/place:falmouth`
@@ -490,10 +490,12 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:manchester-by-the-sea`
 - `ocd-division/country:us/state:ma/place:mattapoisett`
 - `ocd-division/country:us/state:ma/place:middleton`
+- `ocd-division/country:us/state:ma/place:montague`
 - `ocd-division/country:us/state:ma/place:northbridge`
 - `ocd-division/country:us/state:ma/place:orleans`
 - `ocd-division/country:us/state:ma/place:oxford`
 - `ocd-division/country:us/state:ma/place:sharon`
+- `ocd-division/country:us/state:ma/place:southampton`
 - `ocd-division/country:us/state:ma/place:tyngsborough`
 - `ocd-division/country:us/state:ma/place:uxbridge`
 - `ocd-division/country:us/state:ma/place:walpole`
@@ -519,7 +521,9 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ma/place:carlisle`
 - `ocd-division/country:us/state:ma/place:east_longmeadow`
+- `ocd-division/country:us/state:md/county:prince_george~s`
 - `ocd-division/country:us/state:sc/place:irmo`
+- `ocd-division/country:us/state:sc/sldl:50`
 
 ## 2025-06-09
 

@@ -8,10 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-04-28
-
-- `ocd-division/country:us/state:ma/place:townsend`
-
 ## 2025-04-29
 
 - `ocd-division/country:us/state:de/place:smyrna`
@@ -522,8 +518,36 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:carlisle`
 - `ocd-division/country:us/state:ma/place:east_longmeadow`
 - `ocd-division/country:us/state:md/county:prince_george~s`
+- `ocd-division/country:us/state:ms/place:amory`
+- `ocd-division/country:us/state:ms/place:biloxi`
+- `ocd-division/country:us/state:ms/place:brookhaven`
+- `ocd-division/country:us/state:ms/place:byram`
+- `ocd-division/country:us/state:ms/place:clarksdale`
+- `ocd-division/country:us/state:ms/place:clinton`
+- `ocd-division/country:us/state:ms/place:columbus`
+- `ocd-division/country:us/state:ms/place:ellisville`
+- `ocd-division/country:us/state:ms/place:gautier`
+- `ocd-division/country:us/state:ms/place:greenwood`
+- `ocd-division/country:us/state:ms/place:gulfport`
+- `ocd-division/country:us/state:ms/place:iuka`
+- `ocd-division/country:us/state:ms/place:jackson`
+- `ocd-division/country:us/state:ms/place:laurel`
+- `ocd-division/country:us/state:ms/place:meridian`
+- `ocd-division/country:us/state:ms/place:moss_point`
+- `ocd-division/country:us/state:ms/place:ocean_springs`
+- `ocd-division/country:us/state:ms/place:pearl`
+- `ocd-division/country:us/state:ms/place:picayune`
+- `ocd-division/country:us/state:ms/place:richland`
+- `ocd-division/country:us/state:ms/place:ridgeland`
+- `ocd-division/country:us/state:ms/place:ripley`
+- `ocd-division/country:us/state:ms/place:ruleville`
+- `ocd-division/country:us/state:ms/place:senatobia`
+- `ocd-division/country:us/state:ms/place:starkville`
+- `ocd-division/country:us/state:ms/place:tupelo`
+- `ocd-division/country:us/state:ms/place:vicksburg`
 - `ocd-division/country:us/state:sc/place:irmo`
 - `ocd-division/country:us/state:sc/sldl:50`
+- `ocd-division/country:us/state:sd/place:pierre`
 
 ## 2025-06-09
 
@@ -541,3 +565,8 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ga`
 - `ocd-division/country:us/state:va`
+
+## 2025-06-24
+
+- `ocd-division/country:us/state:al/sldu:5`
+- `ocd-division/country:us/state:nh/sldl:strafford_12`

@@ -8,23 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-05-05
-
-- `ocd-division/country:us/state:ma/place:adams`
-- `ocd-division/country:us/state:ma/place:deerfield`
-- `ocd-division/country:us/state:ma/place:foxborough`
-- `ocd-division/country:us/state:ma/place:groveland`
-- `ocd-division/country:us/state:ma/place:lenox`
-- `ocd-division/country:us/state:ma/place:merrimac`
-- `ocd-division/country:us/state:ma/place:north_brookfield`
-- `ocd-division/country:us/state:ma/place:webster`
-- `ocd-division/country:us/state:ma/place:winchendon`
-- `ocd-division/country:us/state:md/place:cheverly`
-- `ocd-division/country:us/state:md/place:glenarden`
-- `ocd-division/country:us/state:md/place:new_carrollton`
-- `ocd-division/country:us/state:md/place:riverdale_park`
-- `ocd-division/country:us/state:md/place:taneytown`
-
 ## 2025-05-06
 
 - `ocd-division/country:us/state:co/place:pueblo`
@@ -238,34 +221,60 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:west_boylston`
 - `ocd-division/country:us/state:md/county:prince_george~s`
 - `ocd-division/country:us/state:ms/place:amory`
+- `ocd-division/country:us/state:ms/place:batesville`
+- `ocd-division/country:us/state:ms/place:bay_st_louis`
 - `ocd-division/country:us/state:ms/place:biloxi`
 - `ocd-division/country:us/state:ms/place:brookhaven`
 - `ocd-division/country:us/state:ms/place:byram`
+- `ocd-division/country:us/state:ms/place:canton`
 - `ocd-division/country:us/state:ms/place:clarksdale`
 - `ocd-division/country:us/state:ms/place:clinton`
+- `ocd-division/country:us/state:ms/place:collins`
 - `ocd-division/country:us/state:ms/place:columbus`
+- `ocd-division/country:us/state:ms/place:crystal_springs`
 - `ocd-division/country:us/state:ms/place:ellisville`
+- `ocd-division/country:us/state:ms/place:florence`
+- `ocd-division/country:us/state:ms/place:flowood`
+- `ocd-division/country:us/state:ms/place:forest`
 - `ocd-division/country:us/state:ms/place:gautier`
 - `ocd-division/country:us/state:ms/place:greenwood`
 - `ocd-division/country:us/state:ms/place:gulfport`
+- `ocd-division/country:us/state:ms/place:guntown`
+- `ocd-division/country:us/state:ms/place:hollandale`
+- `ocd-division/country:us/state:ms/place:holly_springs`
 - `ocd-division/country:us/state:ms/place:horn_lake`
+- `ocd-division/country:us/state:ms/place:houston`
+- `ocd-division/country:us/state:ms/place:itta_bena`
 - `ocd-division/country:us/state:ms/place:iuka`
 - `ocd-division/country:us/state:ms/place:jackson`
+- `ocd-division/country:us/state:ms/place:kosciusko`
 - `ocd-division/country:us/state:ms/place:laurel`
+- `ocd-division/country:us/state:ms/place:leland`
+- `ocd-division/country:us/state:ms/place:lexington`
+- `ocd-division/country:us/state:ms/place:lumberton`
+- `ocd-division/country:us/state:ms/place:magee`
 - `ocd-division/country:us/state:ms/place:meridian`
+- `ocd-division/country:us/state:ms/place:morton`
 - `ocd-division/country:us/state:ms/place:moss_point`
 - `ocd-division/country:us/state:ms/place:new_albany`
 - `ocd-division/country:us/state:ms/place:ocean_springs`
 - `ocd-division/country:us/state:ms/place:pearl`
+- `ocd-division/country:us/state:ms/place:philadelphia`
 - `ocd-division/country:us/state:ms/place:picayune`
+- `ocd-division/country:us/state:ms/place:pontotoc`
+- `ocd-division/country:us/state:ms/place:poplarville`
 - `ocd-division/country:us/state:ms/place:richland`
 - `ocd-division/country:us/state:ms/place:ridgeland`
 - `ocd-division/country:us/state:ms/place:ripley`
 - `ocd-division/country:us/state:ms/place:ruleville`
 - `ocd-division/country:us/state:ms/place:senatobia`
+- `ocd-division/country:us/state:ms/place:shannon`
 - `ocd-division/country:us/state:ms/place:starkville`
 - `ocd-division/country:us/state:ms/place:tupelo`
 - `ocd-division/country:us/state:ms/place:vicksburg`
+- `ocd-division/country:us/state:ms/place:water_valley`
+- `ocd-division/country:us/state:ms/place:wiggins`
+- `ocd-division/country:us/state:ms/place:winona`
 - `ocd-division/country:us/state:sc/place:irmo`
 - `ocd-division/country:us/state:sc/sldl:50`
 - `ocd-division/country:us/state:sd/place:pierre`

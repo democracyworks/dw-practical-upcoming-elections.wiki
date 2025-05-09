@@ -8,43 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-05-06
-
-- `ocd-division/country:us/state:co/place:pueblo`
-- `ocd-division/country:us/state:ma/place:brookline`
-- `ocd-division/country:us/state:ma/place:danvers`
-- `ocd-division/country:us/state:ma/place:harvard`
-- `ocd-division/country:us/state:ma/place:maynard`
-- `ocd-division/country:us/state:ma/place:norfolk`
-- `ocd-division/country:us/state:ma/place:north_reading`
-- `ocd-division/country:us/state:ma/place:shirley`
-- `ocd-division/country:us/state:ma/place:shrewsbury`
-- `ocd-division/country:us/state:ma/place:upton`
-- `ocd-division/country:us/state:ma/place:wareham`
-- `ocd-division/country:us/state:ma/place:westford`
-- `ocd-division/country:us/state:md/place:havre_de_grace`
-- `ocd-division/country:us/state:md/place:la_plata`
-- `ocd-division/country:us/state:md/place:mount_airy`
-- `ocd-division/country:us/state:md/place:sykesville`
-- `ocd-division/country:us/state:mi/county:chippewa/place:kinross_charter`
-- `ocd-division/country:us/state:mi/county:clare/place:hayes`
-- `ocd-division/country:us/state:mi/county:eaton`
-- `ocd-division/country:us/state:mi/county:jackson/place:leoni`
-- `ocd-division/country:us/state:mi/county:muskegon`
-- `ocd-division/country:us/state:mi/county:ottawa/place:grand_haven_charter`
-- `ocd-division/country:us/state:mi/county:ottawa/place:port_sheldon`
-- `ocd-division/country:us/state:mi/county:washtenaw/place:pittsfield_charter`
-- `ocd-division/country:us/state:mi/place:burton`
-- `ocd-division/country:us/state:mi/place:clawson`
-- `ocd-division/country:us/state:mi/place:ferndale`
-- `ocd-division/country:us/state:mi/place:wyandotte`
-- `ocd-division/country:us/state:mt/county:broadwater`
-- `ocd-division/country:us/state:mt/county:madison`
-- `ocd-division/country:us/state:ne/place:lincoln`
-- `ocd-division/country:us/state:nh/sldl:strafford_12`
-- `ocd-division/country:us/state:oh`
-- `ocd-division/country:us/state:tn/place:brentwood`
-
 ## 2025-05-08
 
 - `ocd-division/country:us/state:ma/place:sandwich`
@@ -65,10 +28,12 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:holden`
 - `ocd-division/country:us/state:ma/place:hudson`
 - `ocd-division/country:us/state:ma/place:lancaster`
+- `ocd-division/country:us/state:ma/place:lee`
 - `ocd-division/country:us/state:ma/place:millis`
 - `ocd-division/country:us/state:ma/place:paxton`
 - `ocd-division/country:us/state:ma/place:rutland`
 - `ocd-division/country:us/state:ma/place:sterling`
+- `ocd-division/country:us/state:me/place:hancock`
 
 ## 2025-05-13
 
@@ -87,10 +52,12 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:douglas`
 - `ocd-division/country:us/state:ma/place:great_barrington`
 - `ocd-division/country:us/state:ma/place:hopedale`
+- `ocd-division/country:us/state:ma/place:mansfield`
 - `ocd-division/country:us/state:ma/place:mendon`
 - `ocd-division/country:us/state:ma/place:newbury`
 - `ocd-division/country:us/state:ma/place:northborough`
 - `ocd-division/country:us/state:ma/place:rockport`
+- `ocd-division/country:us/state:ma/place:rowley`
 - `ocd-division/country:us/state:ma/place:salisbury`
 - `ocd-division/country:us/state:ma/place:southborough`
 - `ocd-division/country:us/state:ma/place:southwick`
@@ -101,6 +68,7 @@ within may be out of date.
 - `ocd-division/country:us/state:md/place:hampstead`
 - `ocd-division/country:us/state:md/place:hyattsville`
 - `ocd-division/country:us/state:md/place:westminster`
+- `ocd-division/country:us/state:me/place:lewiston`
 - `ocd-division/country:us/state:mn/place:orono`
 - `ocd-division/country:us/state:ne/place:omaha`
 - `ocd-division/country:us/state:nh/place:chester`
@@ -144,6 +112,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:stow`
 - `ocd-division/country:us/state:ma/place:whitman`
 - `ocd-division/country:us/state:ma/place:wilbraham`
+- `ocd-division/country:us/state:me/place:york`
 
 ## 2025-05-19
 
@@ -173,6 +142,7 @@ within may be out of date.
 - `ocd-division/country:us/state:id/place:lewiston`
 - `ocd-division/country:us/state:ma/place:ashland`
 - `ocd-division/country:us/state:ma/place:auburn`
+- `ocd-division/country:us/state:ma/place:bourne`
 - `ocd-division/country:us/state:ma/place:boxborough`
 - `ocd-division/country:us/state:ma/place:boxford`
 - `ocd-division/country:us/state:ma/place:brewster`
@@ -186,6 +156,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:ipswich`
 - `ocd-division/country:us/state:ma/place:manchester-by-the-sea`
 - `ocd-division/country:us/state:ma/place:mattapoisett`
+- `ocd-division/country:us/state:ma/place:medway`
 - `ocd-division/country:us/state:ma/place:middleton`
 - `ocd-division/country:us/state:ma/place:montague`
 - `ocd-division/country:us/state:ma/place:northbridge`
@@ -196,6 +167,8 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:tyngsborough`
 - `ocd-division/country:us/state:ma/place:uxbridge`
 - `ocd-division/country:us/state:ma/place:walpole`
+- `ocd-division/country:us/state:md/place:manchester`
+- `ocd-division/country:us/state:me/place:millinocket`
 - `ocd-division/country:us/state:ny/sldu:22`
 - `ocd-division/country:us/state:or`
 - `ocd-division/country:us/state:pa`
@@ -240,6 +213,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ms/place:greenwood`
 - `ocd-division/country:us/state:ms/place:gulfport`
 - `ocd-division/country:us/state:ms/place:guntown`
+- `ocd-division/country:us/state:ms/place:hattiesburg`
 - `ocd-division/country:us/state:ms/place:hollandale`
 - `ocd-division/country:us/state:ms/place:holly_springs`
 - `ocd-division/country:us/state:ms/place:horn_lake`
@@ -258,6 +232,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ms/place:moss_point`
 - `ocd-division/country:us/state:ms/place:new_albany`
 - `ocd-division/country:us/state:ms/place:ocean_springs`
+- `ocd-division/country:us/state:ms/place:oxford`
 - `ocd-division/country:us/state:ms/place:pearl`
 - `ocd-division/country:us/state:ms/place:philadelphia`
 - `ocd-division/country:us/state:ms/place:picayune`
@@ -277,6 +252,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ms/place:winona`
 - `ocd-division/country:us/state:sc/place:irmo`
 - `ocd-division/country:us/state:sc/sldl:50`
+- `ocd-division/country:us/state:sd/county:fall_river/school_district:hot_springs_school_district_23-2`
 - `ocd-division/country:us/state:sd/place:pierre`
 
 ## 2025-06-09
@@ -285,6 +261,9 @@ within may be out of date.
 
 ## 2025-06-10
 
+- `ocd-division/country:us/state:ma/place:marblehead`
+- `ocd-division/country:us/state:ma/place:monson`
+- `ocd-division/country:us/state:ma/place:palmer_town`
 - `ocd-division/country:us/state:nj`
 
 ## 2025-06-12

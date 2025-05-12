@@ -8,17 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-05-08
-
-- `ocd-division/country:us/state:ma/place:sandwich`
-- `ocd-division/country:us/state:ma/place:topsfield`
-
-## 2025-05-10
-
-- `ocd-division/country:us/state:ma/place:berkley`
-- `ocd-division/country:us/state:ma/place:littleton`
-- `ocd-division/country:us/state:ma/place:mashpee`
-
 ## 2025-05-12
 
 - `ocd-division/country:us/state:ma/place:bolton`
@@ -189,6 +178,7 @@ within may be out of date.
 
 ## 2025-06-03
 
+- `ocd-division/country:us/state:fl/place:miami/council_district:4`
 - `ocd-division/country:us/state:ma/place:carlisle`
 - `ocd-division/country:us/state:ma/place:east_longmeadow`
 - `ocd-division/country:us/state:ma/place:west_boylston`
@@ -261,6 +251,9 @@ within may be out of date.
 
 ## 2025-06-10
 
+- `ocd-division/country:us/state:fl/sldl:3`
+- `ocd-division/country:us/state:fl/sldl:32`
+- `ocd-division/country:us/state:fl/sldu:19`
 - `ocd-division/country:us/state:ma/place:marblehead`
 - `ocd-division/country:us/state:ma/place:monson`
 - `ocd-division/country:us/state:ma/place:palmer_town`

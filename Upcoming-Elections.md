@@ -8,22 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-05-12
-
-- `ocd-division/country:us/state:ma/place:bolton`
-- `ocd-division/country:us/state:ma/place:boylston`
-- `ocd-division/country:us/state:ma/place:dalton`
-- `ocd-division/country:us/state:ma/place:georgetown`
-- `ocd-division/country:us/state:ma/place:holden`
-- `ocd-division/country:us/state:ma/place:hudson`
-- `ocd-division/country:us/state:ma/place:lancaster`
-- `ocd-division/country:us/state:ma/place:lee`
-- `ocd-division/country:us/state:ma/place:millis`
-- `ocd-division/country:us/state:ma/place:paxton`
-- `ocd-division/country:us/state:ma/place:rutland`
-- `ocd-division/country:us/state:ma/place:sterling`
-- `ocd-division/country:us/state:me/place:hancock`
-
 ## 2025-05-13
 
 - `ocd-division/country:us/state:al/sldl:11`

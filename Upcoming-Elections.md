@@ -8,61 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-05-13
-
-- `ocd-division/country:us/state:al/sldl:11`
-- `ocd-division/country:us/state:ar/county:howard`
-- `ocd-division/country:us/state:ar/county:nevada`
-- `ocd-division/country:us/state:ar/county:pope`
-- `ocd-division/country:us/state:ar/place:berryville`
-- `ocd-division/country:us/state:ar/place:bryant`
-- `ocd-division/country:us/state:ar/place:dardanelle`
-- `ocd-division/country:us/state:ar/place:hamburg`
-- `ocd-division/country:us/state:fl/place:north_port`
-- `ocd-division/country:us/state:fl/place:sweetwater`
-- `ocd-division/country:us/state:ma/place:ayer`
-- `ocd-division/country:us/state:ma/place:dennis`
-- `ocd-division/country:us/state:ma/place:douglas`
-- `ocd-division/country:us/state:ma/place:great_barrington`
-- `ocd-division/country:us/state:ma/place:hopedale`
-- `ocd-division/country:us/state:ma/place:mansfield`
-- `ocd-division/country:us/state:ma/place:mendon`
-- `ocd-division/country:us/state:ma/place:newbury`
-- `ocd-division/country:us/state:ma/place:northborough`
-- `ocd-division/country:us/state:ma/place:rockport`
-- `ocd-division/country:us/state:ma/place:rowley`
-- `ocd-division/country:us/state:ma/place:salisbury`
-- `ocd-division/country:us/state:ma/place:southborough`
-- `ocd-division/country:us/state:ma/place:southwick`
-- `ocd-division/country:us/state:ma/place:spencer`
-- `ocd-division/country:us/state:ma/place:williamstown`
-- `ocd-division/country:us/state:ma/sldl:3rd_bristol`
-- `ocd-division/country:us/state:ma/sldl:6th_essex`
-- `ocd-division/country:us/state:md/place:hampstead`
-- `ocd-division/country:us/state:md/place:hyattsville`
-- `ocd-division/country:us/state:md/place:westminster`
-- `ocd-division/country:us/state:me/place:lewiston`
-- `ocd-division/country:us/state:mn/place:orono`
-- `ocd-division/country:us/state:ne/place:omaha`
-- `ocd-division/country:us/state:nh/place:chester`
-- `ocd-division/country:us/state:nh/place:hanover`
-- `ocd-division/country:us/state:nh/place:newport`
-- `ocd-division/country:us/state:nh/place:peterborough`
-- `ocd-division/country:us/state:nj/county:bergen/place:lyndhurst`
-- `ocd-division/country:us/state:nj/county:essex/place:cedar_grove`
-- `ocd-division/country:us/state:nj/place:audubon`
-- `ocd-division/country:us/state:nj/place:collingswood`
-- `ocd-division/country:us/state:nj/place:hackensack`
-- `ocd-division/country:us/state:nj/place:haddonfield`
-- `ocd-division/country:us/state:nj/place:passaic`
-- `ocd-division/country:us/state:ok/place:bristow`
-- `ocd-division/country:us/state:ok/place:tahlequah`
-- `ocd-division/country:us/state:ok/sldl:71`
-- `ocd-division/country:us/state:ok/sldl:74`
-- `ocd-division/country:us/state:ok/sldu:8`
-- `ocd-division/country:us/state:sc/place:forest_acres`
-- `ocd-division/country:us/state:tn/place:pigeon_forge`
-
 ## 2025-05-15
 
 - `ocd-division/country:us/state:ma/place:chatham`
@@ -147,6 +92,10 @@ within may be out of date.
 - `ocd-division/country:us/state:pa`
 - `ocd-division/country:us/state:tn/place:bolivar`
 - `ocd-division/country:us/state:tn/place:gatlinburg`
+
+## 2025-05-22
+
+- `ocd-division/country:us/state:wv/place:charles_town`
 
 ## 2025-05-27
 
@@ -235,12 +184,14 @@ within may be out of date.
 
 ## 2025-06-10
 
+- `ocd-division/country:us/state:ca/place:huntington_beach`
 - `ocd-division/country:us/state:fl/sldl:3`
 - `ocd-division/country:us/state:fl/sldl:32`
 - `ocd-division/country:us/state:fl/sldu:19`
 - `ocd-division/country:us/state:ma/place:marblehead`
 - `ocd-division/country:us/state:ma/place:monson`
 - `ocd-division/country:us/state:ma/place:palmer_town`
+- `ocd-division/country:us/state:ma/sldl:3rd_bristol`
 - `ocd-division/country:us/state:nj`
 
 ## 2025-06-12
@@ -255,4 +206,9 @@ within may be out of date.
 ## 2025-06-24
 
 - `ocd-division/country:us/state:al/sldu:5`
+- `ocd-division/country:us/state:ca/sldl:63`
 - `ocd-division/country:us/state:nh/sldl:strafford_12`
+
+## 2025-07-15
+
+- `ocd-division/country:us/state:sc/place:honea_path`

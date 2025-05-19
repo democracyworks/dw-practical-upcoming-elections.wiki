@@ -8,30 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-05-15
-
-- `ocd-division/country:us/state:ma/place:chatham`
-
-## 2025-05-16
-
-- `ocd-division/country:us/state:ma/place:marion`
-
-## 2025-05-17
-
-- `ocd-division/country:us/state:ma/place:cohasset`
-- `ocd-division/country:us/state:ma/place:east_bridgewater`
-- `ocd-division/country:us/state:ma/place:hanover`
-- `ocd-division/country:us/state:ma/place:hanson`
-- `ocd-division/country:us/state:ma/place:kingston`
-- `ocd-division/country:us/state:ma/place:lunenburg`
-- `ocd-division/country:us/state:ma/place:norwell`
-- `ocd-division/country:us/state:ma/place:pembroke`
-- `ocd-division/country:us/state:ma/place:plymouth`
-- `ocd-division/country:us/state:ma/place:stow`
-- `ocd-division/country:us/state:ma/place:whitman`
-- `ocd-division/country:us/state:ma/place:wilbraham`
-- `ocd-division/country:us/state:me/place:york`
-
 ## 2025-05-19
 
 - `ocd-division/country:us/state:ma/place:belchertown`
@@ -43,6 +19,7 @@ within may be out of date.
 
 ## 2025-05-20
 
+- `ocd-division/country:us/state:ak/place:palmer`
 - `ocd-division/country:us/state:az/place:glendale`
 - `ocd-division/country:us/state:az/place:goodyear`
 - `ocd-division/country:us/state:id/county:bingham`

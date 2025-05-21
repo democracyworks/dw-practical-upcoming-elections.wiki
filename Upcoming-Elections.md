@@ -8,15 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-05-19
-
-- `ocd-division/country:us/state:ma/place:belchertown`
-- `ocd-division/country:us/state:ma/place:dover`
-- `ocd-division/country:us/state:ma/place:granby`
-- `ocd-division/country:us/state:ma/place:hopkinton`
-- `ocd-division/country:us/state:ma/place:hull`
-- `ocd-division/country:us/state:ma/place:templeton`
-
 ## 2025-05-20
 
 - `ocd-division/country:us/state:ak/place:palmer`
@@ -80,6 +71,7 @@ within may be out of date.
 
 ## 2025-05-28
 
+- `ocd-division/country:us/state:ak/borough:sitka`
 - `ocd-division/country:us/state:ma/place:rochester`
 
 ## 2025-05-31
@@ -170,6 +162,12 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:palmer_town`
 - `ocd-division/country:us/state:ma/sldl:3rd_bristol`
 - `ocd-division/country:us/state:nj`
+- `ocd-division/country:us/state:ok/county:seminole`
+- `ocd-division/country:us/state:ok/place:clinton`
+- `ocd-division/country:us/state:ok/place:ponca_city`
+- `ocd-division/country:us/state:ok/sldl:71`
+- `ocd-division/country:us/state:ok/sldl:74`
+- `ocd-division/country:us/state:ok/sldl:97`
 
 ## 2025-06-12
 
@@ -178,6 +176,7 @@ within may be out of date.
 ## 2025-06-17
 
 - `ocd-division/country:us/state:ga`
+- `ocd-division/country:us/state:sd/place:watertown`
 - `ocd-division/country:us/state:va`
 
 ## 2025-06-24

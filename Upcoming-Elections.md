@@ -8,59 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-05-20
-
-- `ocd-division/country:us/state:ak/place:palmer`
-- `ocd-division/country:us/state:az/place:glendale`
-- `ocd-division/country:us/state:az/place:goodyear`
-- `ocd-division/country:us/state:id/county:bingham`
-- `ocd-division/country:us/state:id/county:boundary`
-- `ocd-division/country:us/state:id/county:canyon`
-- `ocd-division/country:us/state:id/county:clearwater`
-- `ocd-division/country:us/state:id/county:fremont`
-- `ocd-division/country:us/state:id/county:gooding`
-- `ocd-division/country:us/state:id/county:kootenai`
-- `ocd-division/country:us/state:id/county:latah`
-- `ocd-division/country:us/state:id/county:power`
-- `ocd-division/country:us/state:id/county:teton`
-- `ocd-division/country:us/state:id/place:burley`
-- `ocd-division/country:us/state:id/place:fruitland`
-- `ocd-division/country:us/state:id/place:lewiston`
-- `ocd-division/country:us/state:ma/place:ashland`
-- `ocd-division/country:us/state:ma/place:auburn`
-- `ocd-division/country:us/state:ma/place:bourne`
-- `ocd-division/country:us/state:ma/place:boxborough`
-- `ocd-division/country:us/state:ma/place:boxford`
-- `ocd-division/country:us/state:ma/place:brewster`
-- `ocd-division/country:us/state:ma/place:eastham`
-- `ocd-division/country:us/state:ma/place:falmouth`
-- `ocd-division/country:us/state:ma/place:grafton`
-- `ocd-division/country:us/state:ma/place:groton`
-- `ocd-division/country:us/state:ma/place:hadley`
-- `ocd-division/country:us/state:ma/place:harwich`
-- `ocd-division/country:us/state:ma/place:holliston`
-- `ocd-division/country:us/state:ma/place:ipswich`
-- `ocd-division/country:us/state:ma/place:manchester-by-the-sea`
-- `ocd-division/country:us/state:ma/place:mattapoisett`
-- `ocd-division/country:us/state:ma/place:medway`
-- `ocd-division/country:us/state:ma/place:middleton`
-- `ocd-division/country:us/state:ma/place:montague`
-- `ocd-division/country:us/state:ma/place:northbridge`
-- `ocd-division/country:us/state:ma/place:orleans`
-- `ocd-division/country:us/state:ma/place:oxford`
-- `ocd-division/country:us/state:ma/place:sharon`
-- `ocd-division/country:us/state:ma/place:southampton`
-- `ocd-division/country:us/state:ma/place:tyngsborough`
-- `ocd-division/country:us/state:ma/place:uxbridge`
-- `ocd-division/country:us/state:ma/place:walpole`
-- `ocd-division/country:us/state:md/place:manchester`
-- `ocd-division/country:us/state:me/place:millinocket`
-- `ocd-division/country:us/state:ny/sldu:22`
-- `ocd-division/country:us/state:or`
-- `ocd-division/country:us/state:pa`
-- `ocd-division/country:us/state:tn/place:bolivar`
-- `ocd-division/country:us/state:tn/place:gatlinburg`
-
 ## 2025-05-22
 
 - `ocd-division/country:us/state:wv/place:charles_town`
@@ -184,6 +131,14 @@ within may be out of date.
 - `ocd-division/country:us/state:al/sldu:5`
 - `ocd-division/country:us/state:ca/sldl:63`
 - `ocd-division/country:us/state:nh/sldl:strafford_12`
+- `ocd-division/country:us/state:ny/county:dutchess/council_district:22`
+- `ocd-division/country:us/state:ny/county:onondaga/council_district:8`
+- `ocd-division/country:us/state:ny/county:putnam/council_district:5`
+- `ocd-division/country:us/state:ny/county:suffolk/council_district:13`
+- `ocd-division/country:us/state:ny/county:ulster/council_district:2`
+- `ocd-division/country:us/state:ny/county:ulster/council_district:20`
+- `ocd-division/country:us/state:ny/county:westchester/council_district:5`
+- `ocd-division/country:us/state:ny/place:new_york`
 
 ## 2025-07-15
 

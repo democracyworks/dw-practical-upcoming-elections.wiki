@@ -8,15 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-05-27
-
-- `ocd-division/country:us/state:ma/place:sutton`
-
-## 2025-05-28
-
-- `ocd-division/country:us/state:ak/borough:sitka`
-- `ocd-division/country:us/state:ma/place:rochester`
-
 ## 2025-05-31
 
 - `ocd-division/country:us/state:ma/place:scituate`
@@ -89,6 +80,47 @@ within may be out of date.
 - `ocd-division/country:us/state:sc/sldl:50`
 - `ocd-division/country:us/state:sd/county:fall_river/school_district:hot_springs_school_district_23-2`
 - `ocd-division/country:us/state:sd/place:pierre`
+- `ocd-division/country:us/state:wv/place:bluefield`
+- `ocd-division/country:us/state:wv/place:princeton`
+- `ocd-division/country:us/state:wv/place:ranson`
+
+## 2025-06-07
+
+- `ocd-division/country:us/state:tx/place:abilene`
+- `ocd-division/country:us/state:tx/place:amarillo`
+- `ocd-division/country:us/state:tx/place:anna`
+- `ocd-division/country:us/state:tx/place:bastrop`
+- `ocd-division/country:us/state:tx/place:beaumont`
+- `ocd-division/country:us/state:tx/place:brownsville`
+- `ocd-division/country:us/state:tx/place:crockett`
+- `ocd-division/country:us/state:tx/place:dallas/council_district:11`
+- `ocd-division/country:us/state:tx/place:dallas/council_district:8`
+- `ocd-division/country:us/state:tx/place:de_leon`
+- `ocd-division/country:us/state:tx/place:desoto`
+- `ocd-division/country:us/state:tx/place:eagle_pass`
+- `ocd-division/country:us/state:tx/place:fort_worth/council_district:6`
+- `ocd-division/country:us/state:tx/place:frisco`
+- `ocd-division/country:us/state:tx/place:fulshear`
+- `ocd-division/country:us/state:tx/place:garland`
+- `ocd-division/country:us/state:tx/place:hutto`
+- `ocd-division/country:us/state:tx/place:irving`
+- `ocd-division/country:us/state:tx/place:kennedale`
+- `ocd-division/country:us/state:tx/place:la_marque`
+- `ocd-division/country:us/state:tx/place:lewisville`
+- `ocd-division/country:us/state:tx/place:madisonville`
+- `ocd-division/country:us/state:tx/place:mansfield`
+- `ocd-division/country:us/state:tx/place:manvel`
+- `ocd-division/country:us/state:tx/place:mckinney`
+- `ocd-division/country:us/state:tx/place:pampa`
+- `ocd-division/country:us/state:tx/place:pasadena`
+- `ocd-division/country:us/state:tx/place:pilot_point`
+- `ocd-division/country:us/state:tx/place:port_arthur`
+- `ocd-division/country:us/state:tx/place:primera`
+- `ocd-division/country:us/state:tx/place:rowlett`
+- `ocd-division/country:us/state:tx/place:san_antonio`
+- `ocd-division/country:us/state:tx/place:san_juan`
+- `ocd-division/country:us/state:tx/place:sugar_land`
+- `ocd-division/country:us/state:tx/place:sullivan_city`
 
 ## 2025-06-09
 
@@ -104,6 +136,28 @@ within may be out of date.
 - `ocd-division/country:us/state:ma/place:monson`
 - `ocd-division/country:us/state:ma/place:palmer_town`
 - `ocd-division/country:us/state:ma/sldl:3rd_bristol`
+- `ocd-division/country:us/state:me/place:augusta`
+- `ocd-division/country:us/state:me/place:bar_harbor`
+- `ocd-division/country:us/state:me/place:biddeford`
+- `ocd-division/country:us/state:me/place:brunswick`
+- `ocd-division/country:us/state:me/place:cape_elizabeth`
+- `ocd-division/country:us/state:me/place:ellsworth`
+- `ocd-division/country:us/state:me/place:falmouth`
+- `ocd-division/country:us/state:me/place:glenburn`
+- `ocd-division/country:us/state:me/place:gorham`
+- `ocd-division/country:us/state:me/place:hermon`
+- `ocd-division/country:us/state:me/place:kittery`
+- `ocd-division/country:us/state:me/place:portland`
+- `ocd-division/country:us/state:me/place:saco`
+- `ocd-division/country:us/state:me/place:sanford`
+- `ocd-division/country:us/state:me/place:scarborough`
+- `ocd-division/country:us/state:me/place:south_portland`
+- `ocd-division/country:us/state:me/place:vassalboro`
+- `ocd-division/country:us/state:me/place:veazie`
+- `ocd-division/country:us/state:me/place:westbrook`
+- `ocd-division/country:us/state:me/place:winslow`
+- `ocd-division/country:us/state:me/place:wiscasset`
+- `ocd-division/country:us/state:me/place:yarmouth`
 - `ocd-division/country:us/state:nj`
 - `ocd-division/country:us/state:ok/county:seminole`
 - `ocd-division/country:us/state:ok/place:clinton`
@@ -111,6 +165,9 @@ within may be out of date.
 - `ocd-division/country:us/state:ok/sldl:71`
 - `ocd-division/country:us/state:ok/sldl:74`
 - `ocd-division/country:us/state:ok/sldl:97`
+- `ocd-division/country:us/state:wv/place:bridgeport`
+- `ocd-division/country:us/state:wv/place:elkins`
+- `ocd-division/country:us/state:wv/place:harpers_ferry`
 
 ## 2025-06-12
 
@@ -121,6 +178,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ga`
 - `ocd-division/country:us/state:sd/place:watertown`
 - `ocd-division/country:us/state:va`
+- `ocd-division/country:us/state:wi/county:dane/council_district:1`
 
 ## 2025-06-24
 
@@ -228,7 +286,13 @@ within may be out of date.
 - `ocd-division/country:us/state:ny/place:white_plains`
 - `ocd-division/country:us/state:ny/place:yonkers`
 
+## 2025-07-01
+
+- `ocd-division/country:us/state:ca/county:san_diego/council_district:1`
+
 ## 2025-07-15
 
+- `ocd-division/country:us/district:dc/ward:8`
+- `ocd-division/country:us/state:al/sldl:12`
 - `ocd-division/country:us/state:az/cd:7`
 - `ocd-division/country:us/state:sc/place:honea_path`

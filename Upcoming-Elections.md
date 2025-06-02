@@ -8,10 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-05-31
-
-- `ocd-division/country:us/state:ma/place:scituate`
-
 ## 2025-06-03
 
 - `ocd-division/country:us/state:fl/place:miami/council_district:4`
@@ -78,6 +74,7 @@ within may be out of date.
 - `ocd-division/country:us/state:ms/place:winona`
 - `ocd-division/country:us/state:sc/place:irmo`
 - `ocd-division/country:us/state:sc/sldl:50`
+- `ocd-division/country:us/state:sd/county:davison/school_district:mitchell_school_district_17-2`
 - `ocd-division/country:us/state:sd/county:fall_river/school_district:hot_springs_school_district_23-2`
 - `ocd-division/country:us/state:sd/place:pierre`
 - `ocd-division/country:us/state:wv/place:bluefield`
@@ -185,6 +182,8 @@ within may be out of date.
 - `ocd-division/country:us/state:al/sldu:5`
 - `ocd-division/country:us/state:ca/sldl:63`
 - `ocd-division/country:us/state:co/county:douglas`
+- `ocd-division/country:us/state:fl/sldl:40`
+- `ocd-division/country:us/state:fl/sldu:15`
 - `ocd-division/country:us/state:nh/sldl:strafford_12`
 - `ocd-division/country:us/state:ny/county:albany/place:colonie`
 - `ocd-division/country:us/state:ny/county:allegany`

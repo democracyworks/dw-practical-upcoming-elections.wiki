@@ -8,79 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-06-03
-
-- `ocd-division/country:us/state:fl/place:miami/council_district:4`
-- `ocd-division/country:us/state:ma/place:carlisle`
-- `ocd-division/country:us/state:ma/place:east_longmeadow`
-- `ocd-division/country:us/state:ma/place:west_boylston`
-- `ocd-division/country:us/state:md/county:prince_george~s`
-- `ocd-division/country:us/state:ms/place:amory`
-- `ocd-division/country:us/state:ms/place:batesville`
-- `ocd-division/country:us/state:ms/place:bay_st_louis`
-- `ocd-division/country:us/state:ms/place:biloxi`
-- `ocd-division/country:us/state:ms/place:brookhaven`
-- `ocd-division/country:us/state:ms/place:byram`
-- `ocd-division/country:us/state:ms/place:canton`
-- `ocd-division/country:us/state:ms/place:clarksdale`
-- `ocd-division/country:us/state:ms/place:clinton`
-- `ocd-division/country:us/state:ms/place:collins`
-- `ocd-division/country:us/state:ms/place:columbus`
-- `ocd-division/country:us/state:ms/place:crystal_springs`
-- `ocd-division/country:us/state:ms/place:ellisville`
-- `ocd-division/country:us/state:ms/place:florence`
-- `ocd-division/country:us/state:ms/place:flowood`
-- `ocd-division/country:us/state:ms/place:forest`
-- `ocd-division/country:us/state:ms/place:gautier`
-- `ocd-division/country:us/state:ms/place:greenwood`
-- `ocd-division/country:us/state:ms/place:gulfport`
-- `ocd-division/country:us/state:ms/place:guntown`
-- `ocd-division/country:us/state:ms/place:hattiesburg`
-- `ocd-division/country:us/state:ms/place:hollandale`
-- `ocd-division/country:us/state:ms/place:holly_springs`
-- `ocd-division/country:us/state:ms/place:horn_lake`
-- `ocd-division/country:us/state:ms/place:houston`
-- `ocd-division/country:us/state:ms/place:itta_bena`
-- `ocd-division/country:us/state:ms/place:iuka`
-- `ocd-division/country:us/state:ms/place:jackson`
-- `ocd-division/country:us/state:ms/place:kosciusko`
-- `ocd-division/country:us/state:ms/place:laurel`
-- `ocd-division/country:us/state:ms/place:leland`
-- `ocd-division/country:us/state:ms/place:lexington`
-- `ocd-division/country:us/state:ms/place:lumberton`
-- `ocd-division/country:us/state:ms/place:magee`
-- `ocd-division/country:us/state:ms/place:meridian`
-- `ocd-division/country:us/state:ms/place:morton`
-- `ocd-division/country:us/state:ms/place:moss_point`
-- `ocd-division/country:us/state:ms/place:new_albany`
-- `ocd-division/country:us/state:ms/place:ocean_springs`
-- `ocd-division/country:us/state:ms/place:oxford`
-- `ocd-division/country:us/state:ms/place:pearl`
-- `ocd-division/country:us/state:ms/place:philadelphia`
-- `ocd-division/country:us/state:ms/place:picayune`
-- `ocd-division/country:us/state:ms/place:pontotoc`
-- `ocd-division/country:us/state:ms/place:poplarville`
-- `ocd-division/country:us/state:ms/place:richland`
-- `ocd-division/country:us/state:ms/place:ridgeland`
-- `ocd-division/country:us/state:ms/place:ripley`
-- `ocd-division/country:us/state:ms/place:ruleville`
-- `ocd-division/country:us/state:ms/place:senatobia`
-- `ocd-division/country:us/state:ms/place:shannon`
-- `ocd-division/country:us/state:ms/place:starkville`
-- `ocd-division/country:us/state:ms/place:tupelo`
-- `ocd-division/country:us/state:ms/place:vicksburg`
-- `ocd-division/country:us/state:ms/place:water_valley`
-- `ocd-division/country:us/state:ms/place:wiggins`
-- `ocd-division/country:us/state:ms/place:winona`
-- `ocd-division/country:us/state:sc/place:irmo`
-- `ocd-division/country:us/state:sc/sldl:50`
-- `ocd-division/country:us/state:sd/county:davison/school_district:mitchell_school_district_17-2`
-- `ocd-division/country:us/state:sd/county:fall_river/school_district:hot_springs_school_district_23-2`
-- `ocd-division/country:us/state:sd/place:pierre`
-- `ocd-division/country:us/state:wv/place:bluefield`
-- `ocd-division/country:us/state:wv/place:princeton`
-- `ocd-division/country:us/state:wv/place:ranson`
-
 ## 2025-06-07
 
 - `ocd-division/country:us/state:tx/place:abilene`
@@ -129,10 +56,13 @@ within may be out of date.
 - `ocd-division/country:us/state:fl/sldl:3`
 - `ocd-division/country:us/state:fl/sldl:32`
 - `ocd-division/country:us/state:fl/sldu:19`
+- `ocd-division/country:us/state:ma/place:leicester`
 - `ocd-division/country:us/state:ma/place:marblehead`
 - `ocd-division/country:us/state:ma/place:monson`
 - `ocd-division/country:us/state:ma/place:palmer_town`
+- `ocd-division/country:us/state:ma/place:southbridge_town`
 - `ocd-division/country:us/state:ma/sldl:3rd_bristol`
+- `ocd-division/country:us/state:me/place:auburn`
 - `ocd-division/country:us/state:me/place:augusta`
 - `ocd-division/country:us/state:me/place:bar_harbor`
 - `ocd-division/country:us/state:me/place:biddeford`
@@ -144,6 +74,7 @@ within may be out of date.
 - `ocd-division/country:us/state:me/place:gorham`
 - `ocd-division/country:us/state:me/place:hermon`
 - `ocd-division/country:us/state:me/place:kittery`
+- `ocd-division/country:us/state:me/place:madawaska`
 - `ocd-division/country:us/state:me/place:portland`
 - `ocd-division/country:us/state:me/place:saco`
 - `ocd-division/country:us/state:me/place:sanford`
@@ -170,9 +101,14 @@ within may be out of date.
 
 - `ocd-division/country:us/state:tn/place:sweetwater`
 
+## 2025-06-16
+
+- `ocd-division/country:us/state:ma/place:dudley`
+
 ## 2025-06-17
 
 - `ocd-division/country:us/state:ga`
+- `ocd-division/country:us/state:me/place:winthrop`
 - `ocd-division/country:us/state:sd/place:watertown`
 - `ocd-division/country:us/state:va`
 - `ocd-division/country:us/state:wi/county:dane/council_district:1`

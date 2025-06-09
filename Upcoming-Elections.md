@@ -8,44 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-06-07
-
-- `ocd-division/country:us/state:tx/place:abilene`
-- `ocd-division/country:us/state:tx/place:amarillo`
-- `ocd-division/country:us/state:tx/place:anna`
-- `ocd-division/country:us/state:tx/place:bastrop`
-- `ocd-division/country:us/state:tx/place:beaumont`
-- `ocd-division/country:us/state:tx/place:brownsville`
-- `ocd-division/country:us/state:tx/place:crockett`
-- `ocd-division/country:us/state:tx/place:dallas/council_district:11`
-- `ocd-division/country:us/state:tx/place:dallas/council_district:8`
-- `ocd-division/country:us/state:tx/place:de_leon`
-- `ocd-division/country:us/state:tx/place:desoto`
-- `ocd-division/country:us/state:tx/place:eagle_pass`
-- `ocd-division/country:us/state:tx/place:fort_worth/council_district:6`
-- `ocd-division/country:us/state:tx/place:frisco`
-- `ocd-division/country:us/state:tx/place:fulshear`
-- `ocd-division/country:us/state:tx/place:garland`
-- `ocd-division/country:us/state:tx/place:hutto`
-- `ocd-division/country:us/state:tx/place:irving`
-- `ocd-division/country:us/state:tx/place:kennedale`
-- `ocd-division/country:us/state:tx/place:la_marque`
-- `ocd-division/country:us/state:tx/place:lewisville`
-- `ocd-division/country:us/state:tx/place:madisonville`
-- `ocd-division/country:us/state:tx/place:mansfield`
-- `ocd-division/country:us/state:tx/place:manvel`
-- `ocd-division/country:us/state:tx/place:mckinney`
-- `ocd-division/country:us/state:tx/place:pampa`
-- `ocd-division/country:us/state:tx/place:pasadena`
-- `ocd-division/country:us/state:tx/place:pilot_point`
-- `ocd-division/country:us/state:tx/place:port_arthur`
-- `ocd-division/country:us/state:tx/place:primera`
-- `ocd-division/country:us/state:tx/place:rowlett`
-- `ocd-division/country:us/state:tx/place:san_antonio`
-- `ocd-division/country:us/state:tx/place:san_juan`
-- `ocd-division/country:us/state:tx/place:sugar_land`
-- `ocd-division/country:us/state:tx/place:sullivan_city`
-
 ## 2025-06-09
 
 - `ocd-division/country:us/state:ma/place:clinton`

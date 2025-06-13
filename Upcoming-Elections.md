@@ -8,53 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-06-10
-
-- `ocd-division/country:us/state:ca/place:huntington_beach`
-- `ocd-division/country:us/state:fl/sldl:3`
-- `ocd-division/country:us/state:fl/sldl:32`
-- `ocd-division/country:us/state:fl/sldu:19`
-- `ocd-division/country:us/state:ma/place:leicester`
-- `ocd-division/country:us/state:ma/place:marblehead`
-- `ocd-division/country:us/state:ma/place:monson`
-- `ocd-division/country:us/state:ma/place:palmer_town`
-- `ocd-division/country:us/state:ma/place:southbridge_town`
-- `ocd-division/country:us/state:ma/sldl:3rd_bristol`
-- `ocd-division/country:us/state:me/place:auburn`
-- `ocd-division/country:us/state:me/place:augusta`
-- `ocd-division/country:us/state:me/place:bar_harbor`
-- `ocd-division/country:us/state:me/place:biddeford`
-- `ocd-division/country:us/state:me/place:brunswick`
-- `ocd-division/country:us/state:me/place:cape_elizabeth`
-- `ocd-division/country:us/state:me/place:ellsworth`
-- `ocd-division/country:us/state:me/place:falmouth`
-- `ocd-division/country:us/state:me/place:glenburn`
-- `ocd-division/country:us/state:me/place:gorham`
-- `ocd-division/country:us/state:me/place:hermon`
-- `ocd-division/country:us/state:me/place:kittery`
-- `ocd-division/country:us/state:me/place:madawaska`
-- `ocd-division/country:us/state:me/place:portland`
-- `ocd-division/country:us/state:me/place:saco`
-- `ocd-division/country:us/state:me/place:sanford`
-- `ocd-division/country:us/state:me/place:scarborough`
-- `ocd-division/country:us/state:me/place:south_portland`
-- `ocd-division/country:us/state:me/place:vassalboro`
-- `ocd-division/country:us/state:me/place:veazie`
-- `ocd-division/country:us/state:me/place:westbrook`
-- `ocd-division/country:us/state:me/place:winslow`
-- `ocd-division/country:us/state:me/place:wiscasset`
-- `ocd-division/country:us/state:me/place:yarmouth`
-- `ocd-division/country:us/state:nj`
-- `ocd-division/country:us/state:ok/county:seminole`
-- `ocd-division/country:us/state:ok/place:clinton`
-- `ocd-division/country:us/state:ok/place:ponca_city`
-- `ocd-division/country:us/state:ok/sldl:71`
-- `ocd-division/country:us/state:ok/sldl:74`
-- `ocd-division/country:us/state:ok/sldl:97`
-- `ocd-division/country:us/state:wv/place:bridgeport`
-- `ocd-division/country:us/state:wv/place:elkins`
-- `ocd-division/country:us/state:wv/place:harpers_ferry`
-
 ## 2025-06-12
 
 - `ocd-division/country:us/state:tn/place:sweetwater`

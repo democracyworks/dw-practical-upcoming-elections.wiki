@@ -8,16 +8,13 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-06-12
-
-- `ocd-division/country:us/state:tn/place:sweetwater`
-
 ## 2025-06-16
 
 - `ocd-division/country:us/state:ma/place:dudley`
 
 ## 2025-06-17
 
+- `ocd-division/country:us/state:co/place:colorado_springs`
 - `ocd-division/country:us/state:ga`
 - `ocd-division/country:us/state:me/place:winthrop`
 - `ocd-division/country:us/state:sd/place:watertown`
@@ -27,6 +24,7 @@ within may be out of date.
 ## 2025-06-24
 
 - `ocd-division/country:us/state:al/sldu:5`
+- `ocd-division/country:us/state:ca/place:san_jose/council_district:3`
 - `ocd-division/country:us/state:ca/sldl:63`
 - `ocd-division/country:us/state:co/county:douglas`
 - `ocd-division/country:us/state:fl/sldl:40`
@@ -136,9 +134,22 @@ within may be out of date.
 
 - `ocd-division/country:us/state:ca/county:san_diego/council_district:1`
 
+## 2025-07-08
+
+- `ocd-division/country:us/state:ok/place:muskogee`
+- `ocd-division/country:us/state:ok/place:seminole`
+- `ocd-division/country:us/state:ri/sldu:4`
+
 ## 2025-07-15
 
 - `ocd-division/country:us/district:dc/ward:8`
 - `ocd-division/country:us/state:al/sldl:12`
 - `ocd-division/country:us/state:az/cd:7`
 - `ocd-division/country:us/state:sc/place:honea_path`
+
+## 2025-08-05
+
+- `ocd-division/country:us/state:ks/county:wyandotte`
+- `ocd-division/country:us/state:ks/place:abilene`
+- `ocd-division/country:us/state:ks/place:lawrence`
+- `ocd-division/country:us/state:ks/place:topeka`

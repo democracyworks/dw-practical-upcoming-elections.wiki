@@ -8,15 +8,6 @@ You can use the OCD IDs in your testing as you work through the practical.
 **Note:** this document is automatically generated, and the elections contained
 within may be out of date.
 
-## 2025-06-17
-
-- `ocd-division/country:us/state:co/place:colorado_springs`
-- `ocd-division/country:us/state:ga`
-- `ocd-division/country:us/state:me/place:winthrop`
-- `ocd-division/country:us/state:sd/place:watertown`
-- `ocd-division/country:us/state:va`
-- `ocd-division/country:us/state:wi/county:dane/council_district:1`
-
 ## 2025-06-24
 
 - `ocd-division/country:us/state:al/sldu:5`

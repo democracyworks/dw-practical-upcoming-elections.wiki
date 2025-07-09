@@ -32,6 +32,7 @@ within may be out of date.
 - `ocd-division/country:us/state:az/place:tucson/ward:3`
 - `ocd-division/country:us/state:az/place:tucson/ward:5`
 - `ocd-division/country:us/state:az/place:tucson/ward:6`
+- `ocd-division/country:us/state:de/sldl:20`
 - `ocd-division/country:us/state:ks/county:wyandotte`
 - `ocd-division/country:us/state:ks/place:abilene`
 - `ocd-division/country:us/state:ks/place:junction_city`
@@ -127,6 +128,69 @@ within may be out of date.
 
 - `ocd-division/country:us/state:tn/place:winchester`
 
+## 2025-08-12
+
+- `ocd-division/country:us/state:mn/place:isanti`
+- `ocd-division/country:us/state:mn/place:white_bear_lake`
+- `ocd-division/country:us/state:ut/place:alpine`
+- `ocd-division/country:us/state:ut/place:bluffdale`
+- `ocd-division/country:us/state:ut/place:brigham_city`
+- `ocd-division/country:us/state:ut/place:cedar_city`
+- `ocd-division/country:us/state:ut/place:clearfield`
+- `ocd-division/country:us/state:ut/place:clinton`
+- `ocd-division/country:us/state:ut/place:draper`
+- `ocd-division/country:us/state:ut/place:eagle_mountain`
+- `ocd-division/country:us/state:ut/place:enoch`
+- `ocd-division/country:us/state:ut/place:ephraim`
+- `ocd-division/country:us/state:ut/place:grantsville`
+- `ocd-division/country:us/state:ut/place:harrisville`
+- `ocd-division/country:us/state:ut/place:highland`
+- `ocd-division/country:us/state:ut/place:holladay`
+- `ocd-division/country:us/state:ut/place:hurricane`
+- `ocd-division/country:us/state:ut/place:hyrum`
+- `ocd-division/country:us/state:ut/place:ivins`
+- `ocd-division/country:us/state:ut/place:kaysville`
+- `ocd-division/country:us/state:ut/place:layton`
+- `ocd-division/country:us/state:ut/place:lehi`
+- `ocd-division/country:us/state:ut/place:logan`
+- `ocd-division/country:us/state:ut/place:mapleton`
+- `ocd-division/country:us/state:ut/place:murray`
+- `ocd-division/country:us/state:ut/place:nephi`
+- `ocd-division/country:us/state:ut/place:north_logan`
+- `ocd-division/country:us/state:ut/place:north_ogden`
+- `ocd-division/country:us/state:ut/place:north_salt_lake`
+- `ocd-division/country:us/state:ut/place:ogden`
+- `ocd-division/country:us/state:ut/place:orem`
+- `ocd-division/country:us/state:ut/place:park_city`
+- `ocd-division/country:us/state:ut/place:payson`
+- `ocd-division/country:us/state:ut/place:plain_city`
+- `ocd-division/country:us/state:ut/place:pleasant_view`
+- `ocd-division/country:us/state:ut/place:price`
+- `ocd-division/country:us/state:ut/place:providence`
+- `ocd-division/country:us/state:ut/place:provo`
+- `ocd-division/country:us/state:ut/place:riverdale`
+- `ocd-division/country:us/state:ut/place:riverton`
+- `ocd-division/country:us/state:ut/place:roy`
+- `ocd-division/country:us/state:ut/place:salem`
+- `ocd-division/country:us/state:ut/place:sandy`
+- `ocd-division/country:us/state:ut/place:saratoga_springs`
+- `ocd-division/country:us/state:ut/place:smithfield`
+- `ocd-division/country:us/state:ut/place:spanish_fork`
+- `ocd-division/country:us/state:ut/place:st_george`
+- `ocd-division/country:us/state:ut/place:sunset`
+- `ocd-division/country:us/state:ut/place:syracuse`
+- `ocd-division/country:us/state:ut/place:tooele`
+- `ocd-division/country:us/state:ut/place:tremonton`
+- `ocd-division/country:us/state:ut/place:vineyard`
+- `ocd-division/country:us/state:ut/place:west_bountiful`
+- `ocd-division/country:us/state:ut/place:west_jordan`
+- `ocd-division/country:us/state:ut/place:west_point`
+- `ocd-division/country:us/state:ut/place:west_valley_city`
+
 ## 2025-08-19
 
 - `ocd-division/country:us/state:fl/place:starke`
+
+## 2025-08-26
+
+- `ocd-division/country:us/state:al/sldl:11`
